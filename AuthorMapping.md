@@ -76,8 +76,8 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | bensobotta | Ben Sobotta | bensobotta<>users~sf~net |
 | bensobotta | Ben Sobotta | bensobotta_unknown<>boost~org |
 | bensobotta | Benjamin Sobotta | ben<>zwopi~com |
-| bernhard~reiter | Bernhard Reiter | ockham<>gmx~net |
-| bernhard_reiter | Bernhard Reiter | ockham<>gmx~net |
+| bernhard~reiter | Bernhard Reiter | **ockham<>gmx~net** |
+| bernhard_reiter | Bernhard Reiter | **ockham<>gmx~net** |
 | bgreen | Bryan Green | bgreen0<>gmail~com |
 | bgubenko | Boris Gubenko | Boris~Gubenko<>hp~com |
 | bgubenko | Boris Gubenko | boris~gubenko<>hp~com |
@@ -135,7 +135,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | cwagner | Christopher Wagner | c~alexander~wagner<>gmail~com |
 | dan_marsden | Dan Marsden | danmarsden<>yahoo~co~uk |
 | daniel | Daniel James | dnljms<>gmail~com |
-| daniel_egloff | Daniel Egloff | daniel~egloff<>zkb~ch |
+| daniel_egloff | Daniel Egloff | **daniel~egloff<>zkb~ch** |
 | daniel_frey | Daniel Frey | d~frey<>gmx~de |
 | daniel_wallin | Daniel Wallin | daniel<>boostpro~com |
 | danieljames | Daniel James | dnljms<>gmail~com |
@@ -154,8 +154,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | davidheld | David B~ Held | dheld<>codelogicconsulting~com |
 | dbarbosa | Davi de Melo Jorge Barbosa | dbarbosa<>gmail~com |
 | denis~arnaud | Denis Arnaud | denis~arnaud_boost<>m4x~org |
-| denis~arnaud | Denis~Arnaud | denis~arnaud<>users~sf~net |
-| denis~arnaud | Denis~Arnaud | denis~arnaud_unknown<>boost~org |
 | dfrey42 | Daniel Frey | d~frey<>gmx~de |
 | dgregor | Douglas Gregor | dgregor<>osl~iu~edu |
 | dgregor | Douglas Gregor | doug~gregor<>gmail~com |
@@ -229,7 +227,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | hugoduncan | Hugo Duncan | hugo~duncan<>alcan~com |
 | huseyinakcan | Huseyin Akcan | huseyinakcan<>gmail~com |
 | igaztanaga | Ion Gaztañaga | igaztanaga<>gmail~com |
-| imaman | Itay Maman | itay_maman<>yahoo~com |
+| imaman | Itay Maman | **itay_maman<>yahoo~com** |
 | imikejackson | Michael A~ Jackson | mike~jackson<>bluequartz~net |
 | jakevoytko | Jacob Voytko | JakeVoytko<>gmail~com |
 | james~widman | James Widman | widman<>gimpel~com |
@@ -243,8 +241,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | jdmoore99 | John D~ Moore | jdmoore99<>users~sourceforge~net |
 | jefffaust | Jeffrey Faust | jeff<>opticalres~com |
 | jeffflinn | Jeff Flinn | TriumphSprint2000<>hotmail~com |
-| jeffrey~hellrung | Jeffrey Hellrung | jeffrey<>users~sf~net |
-| jeffrey~hellrung | Jeffrey Hellrung | jeffrey_unknown<>boost~org |
+| jeffrey~hellrung | Jeffrey Hellrung | **jeffrey<>users~sf~net* |
 | jeffrey~hellrung | Jeffrey Lee Hellrung, Jr~ | jeffrey~hellrung<>gmail~com |
 | jeremypack | Jeremy Pack | oryol<>google~com |
 | jerrydy | Jerry Dy | jd2419<>sbc~com |
@@ -434,8 +431,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | steven_watanabe | Steven Watanabe | watanabesj<>gmail~com |
 | straszheim | Troy D~ Straszheim | troy<>resophonic~com |
 | studoot | Stuart Dootson | stuart~dootson<>gmail~com |
-| surerb | Unknown | surerb<>users~sf~net |
-| surerb | Unknown | surerb_unknown<>boost~org |
+| surerb | Unknown | **surerb<>users~sf~net** |
 | syl | Sylvain Pion | Sylvain~Pion<>sophia~inria~fr |
 | t_schwinger | Tobias Schwinger | tschwinger<>isonews2~com |
 | t_stange | Unknown | t_stange<>users~sf~net |
@@ -443,11 +439,8 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | thejcab | Juan Carlos Arevalo-Baeza | jcab<>JCABs-Rumblings~com |
 | theller | Thomas Heller | thom~heller<>googlemail~com |
 | thijs | Thijs van den Berg | thijs<>sitmo~com |
-| tibuleac~ioana | Unknown | tibuleac~ioana<>users~sf~net |
-| tibuleac~ioana | Unknown | tibuleac~ioana_unknown<>boost~org |
+| tibuleac~ioana | Unknown | **tibuleac~ioana<>users~sf~net** |
 | timblechmann | Tim Blechmann | tim<>klingt~org |
-| timblechmann | Unknown | timblechmann<>users~sf~net |
-| timblechmann | Unknown | timblechmann_unknown<>boost~org |
 | tknapen | Toon Knapen | toon~knapen<>fft~be |
 | tobias~loew | Tobias Loew | tobi<>die-loews~de |
 | trademark | Talbot Pierre | pierre~talbot~6114<>herslibramont~be |
@@ -477,8 +470,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | wash | wash | blelbach<>pathscale~com |
 | witt | Thomas Witt | witt<>acm~org |
 | wom-work | Ben Hutchings | ben<>decadentplace~org~uk |
-| xiaogang~zhang | Unknown | xiaogang~zhang<>users~sf~net |
-| xiaogang~zhang | Unknown | xiaogang~zhang_unknown<>boost~org |
+| xiaogang~zhang | Unknown | **xiaogang~zhang_unknown<>boost~org** |
 | xushiwei | xushiwei | xushiweizh<>gmail~com |
 | yigongliu | Yigong Liu | yigongliu<>gmail~com |
 | youjamaa | Youssef Oujamaa | youssef~oujamaa<>gmail~com |
