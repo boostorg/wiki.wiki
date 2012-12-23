@@ -143,7 +143,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | dannyh | Danny Havenith | danny<>havenith~net |
 | darinadler | Darin Adler | darin<>bentspoon~com |
 | das_g | Raphael Das Gupta | svn~boost~org<>raphael~dasgupta~ch |
-| dave | David Abrahams | dave<>boostpro~com |
+| dave | Dave Abrahams | dave<>boostpro~com |
 | davedeakins | David Deakins | DDeakins<>veeco~com |
 | davedeakins | David Deakins | ddeakins<>veeco~com |
 | daveedvdv | Daveed Vandevoorde | daveed<>vandevoorde~com |
