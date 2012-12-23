@@ -18,6 +18,8 @@ This list maps Subversion user names to email addresses for the Git conversion. 
   use in the table is associated with that account at
   https://github.com/settings/emails
 
+* This page is tracked by Git, so we'll be able to carefully inspect all revisions.
+
 ## Mappings
 
 | UserID ( _do NOT Edit!_ ) | Full Name ( _edit this_ ) | Email ( _edit this_ ) |
