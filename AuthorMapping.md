@@ -1,6 +1,8 @@
-This list maps Subversion User names to email addresses for the Git conversion
+This list maps Subversion User names to email addresses for the Git conversion.
 
-| SVN/Trac UserID | Full Name | Email |
+
+
+| SVN/Trac UserID ( _do NOT Edit!_ ) | Full Name | Email ( _edit this_ ) |
 |-----------------|-----------|-------|
 | aaron_windsor | Aaron Windsor | aaron~windsor<>gmail~com |
 | abrahams | Dave Abrahams | dave<>boostpro~com |
