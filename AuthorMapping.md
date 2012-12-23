@@ -1,8 +1,8 @@
-This list maps Subversion user names to email addresses for the Git conversion.  All Boost committers should make corrections to the table.
+This list maps Subversion userids to email addresses for the Git conversion.  All Boost committers should make corrections to the table.
 
 ## Important Notes
 
-* You may have several userids (e.g. I appear to have "dave,"
+* You may have several Subversion userids (e.g. I appear to have "dave,"
   "abrahams," and "david_abrahams" --- probably left over from the
   transition from SourceForge CVS to our own SVN).  Please look
   carefully to be sure that you have accounted for all your userids, and
@@ -16,7 +16,8 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 
 * If you have a GitHub account, please make sure the email address you
   use in the table is associated with that account at
-  https://github.com/settings/emails
+  https://github.com/settings/emails.  **Note:** your GitHub userid is
+  irrelevant to this table.
 
 * This page is tracked by Git, so we'll be able to carefully inspect all revisions.
 
