@@ -10,7 +10,9 @@ This list maps Subversion user names to email addresses for the Git conversion. 
   "abrahams," and "david_abrahams" --- probably left over from the
   transition from SourceForge CVS to our own SVN).  Please look
   carefully to be sure that you have accounted for all your userids, and
-  please use the same email address for each of them.
+  please use the same email address for each of them. Please make sure
+  that all non-duplicate userids stay in the table.  For example, all
+  three of my userids are still there.
 
 * If you have a GitHub account, please make sure the email address you
   use in the table is associated with that account at
