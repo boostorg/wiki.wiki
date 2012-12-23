@@ -7,7 +7,7 @@ This list maps Subversion user names to email addresses for the Git conversion. 
   transition from SourceForge CVS to our own SVN).  Please look
   carefully to be sure that you have accounted for all your userids, and
   please use the same name and email address for each of them. Please
-  *make sure that all non-duplicate userids stay in the table*.  For
+  **make sure that all non-duplicate userids stay in the table**.  For
   example, all three of my userids are still there.
 
 * A given userid may appear several times in the table.  If that userid
