@@ -20,6 +20,10 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 
 * This page is tracked by Git, so we'll be able to carefully inspect all revisions.
 
+* Email addresses that are bouncing will be deleted, unless they are the last
+  address we have in the table for a given userid, in which case the address
+  will be **bold**-ified.
+
 ## Mappings
 
 | UserID ( _do NOT Edit!_ ) | Full Name ( _edit this_ ) | Email ( _edit this_ ) |
