@@ -20,8 +20,8 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 
 ## Mappings
 
-| SVN/Trac UserID ( _do NOT Edit!_ ) | Full Name ( _edit this_ ) | Email ( _edit this_ ) |
-|----------------:|-----------|:------|
+| UserID ( _do NOT Edit!_ ) | Full Name ( _edit this_ ) | Email ( _edit this_ ) |
+|:----------------|-----------|:------|
 | aaron_windsor | Aaron Windsor | aaron~windsor<>gmail~com |
 | abrahams | Dave Abrahams | dave<>boostpro~com |
 | aconstantine | Al Constantine Ashford | constantine<>aconstantine~net |
