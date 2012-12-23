@@ -37,7 +37,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | akalin | Frederick Akalin | akalin<>akalin~cx |
 | alejandro | Alejandro Cabrera | cpp~cabrera<>gmail~com |
 | alejandro | Alejandro Murad | alejandro<>users~sf~net |
-| alejandro | Unknown | alejandro_unknown<>boost~org |
 | aliazarbayejani | Ali J~ Azarbayejani | ali<>merl~com |
 | alisdairm27386 | Alisdair Meredith | alisdair~meredith<>uk~renaultf1~com |
 | alkise | Alkis Evlogimenos | alkis<>routescience~com |
@@ -46,7 +45,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | amduser | Alexander Haro | amduser29<>gmail~com |
 | andre~bergner | André Bergner | andre~bergner~0<>googlemail~com |
 | andreas~donni | Andreas Donni | andreas~donni<>users~sf~net |
-| andreas~donni | Andreas Donni | andreas~donni_unknown<>boost~org |
 | andreas_huber69 | Andreas Huber | ahd6974-boostorg<>live~com |
 | andreas_huber69 | Andreas Huber | ahd6974-boostorg<>yahoo~com |
 | andreo | Andrey | andreytorba<>gmail~com |
@@ -54,13 +52,10 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | andysem | Andrey Semashev | andrey~semashev<>gmail~com |
 | ankitdaf | Ankit Daftery | ankitdaf<>gmail~com |
 | ankitdaf | Ankit Daftery | me<>ankitdaf~com |
-| ankitdaf | Unknown | ankitdaf_unknown<>boost~org |
 | anthonyw | Anthony Williams | anthony~ajw<>gmail~com |
 | anthonyw | Anthony Williams | anthony<>justsoftwaresolutions~co~uk |
 | apolukhin | Antony Polukhin | antoshkka<>gmail~com |
-| apolukhin | Unknown | apolukhin_unknown<>boost~org |
 | artyom | Artyom Beilis | artyomtnk<>yahoo~com |
-| artyom | Unknown | artyom_unknown<>boost~org |
 | asundman | Anders Sundman | sundman~anders<>gmail~com |
 | asutton | Andrew Sutton | andrew~n~sutton<>gmail~com |
 | asutton | Andrew Sutton | asutton<>cs~kent~edu |
@@ -78,7 +73,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | bemandawes | Beman Dawes | bdawes<>acm~org |
 | ben_hanson | Ben Hanson | jamin~hanson<>googlemail~com |
 | bensobotta | Ben Sobotta | bensobotta<>users~sf~net |
-| bensobotta | Ben Sobotta | bensobotta_unknown<>boost~org |
 | bensobotta | Benjamin Sobotta | ben<>zwopi~com |
 | bernhard~reiter | Bernhard Reiter | **ockham<>gmx~net** |
 | bernhard_reiter | Bernhard Reiter | **ockham<>gmx~net** |
@@ -100,11 +94,9 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | bpeabody | Brock Peabody | brock~peabody<>gmail~com |
 | brandon~kohn | Brandon Kohn | blkohn<>hotmail~com |
 | brandon~kohn | Brandon Kohn | brandon~kohn<>users~sf~net |
-| brandon~kohn | Brandon Kohn | brandon~kohn_unknown<>boost~org |
 | brett_calcott | Brett Calcott | brett~calcott<>gmail~com |
 | brian~smith | Brian Smith | bjs3141<>gmail~com |
 | brian~smith | Brian Smith | brian~smith<>users~sf~net |
-| brian~smith | Brian Smith | brian~smith_unknown<>boost~org |
 | bronf | Frederic Bron | frederic~bron<>alcan~com |
 | brook | Brook Milligan | brook<>biology~nmsu~edu |
 | bruno~lalande | Bruno Lalande | bruno~lalande<>gmail~com |
@@ -124,7 +116,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | chris_kohlhoff | Christopher Kohlhoff | chris<>kohlhoff~com |
 | chrisj | Christopher Jefferson | chris<>bubblescope~net |
 | christopher_kormanyos | Christopher Kormanyos | christopher_kormanyos<>users~sf~net |
-| christopher_kormanyos | Christopher Kormanyos | christopher_kormanyos_unknown<>boost~org |
 | christopher_kormanyos | Christopher Kormanyos | e_float<>yahoo~com |
 | cmb537 | cbarrron | cmb537<>users~sourceforge~net |
 | cnewbold | Chris Newbold | chris~newbold<>mathworks~com |
@@ -184,7 +175,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | endecotp | Phil Endecott | phil_jkrda_endecott<>chezphil~org |
 | endecotp | Phil endecott | phil_jkrda_endecott<>chezphil~org |
 | eric | Eric Jennings | eric<>users~sf~net |
-| eric | Unknown | eric_unknown<>boost~org |
 | eric_niebler | Eric Niebler | eric<>boost-consulting~com |
 | eric_niebler | Eric Niebler | eric<>boostpro~com |
 | esteve | Esteve Fernandez | esteve~fernandez<>gmail~com |
@@ -200,7 +190,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | fotanus | Felipe de Oliveira Tanus | fotanus<>gmail~com |
 | franzalt | Franz Alt | F~Alt<>gmx~net |
 | franzalt | Franz Alt | franzalt<>users~sf~net |
-| franzalt | Unknown | franzalt_unknown<>boost~org |
 | ganssauge | Gottfried Ganßauge | gottfried~ganssauge<>haufe~de |
 | garcia | Ronald Garcia | garcia<>osl~iu~edu |
 | gcracker | Graham Price | grahamprice<>gmail~com |
@@ -325,7 +314,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | mgaunard | Mathias Gaunard | loufoque<>gmail~com |
 | michel | Michel Morin | mimomorin<>gmail~com |
 | michel | Michel Pelletier | michel<>users~sf~net |
-| michel | Unknown | michel_unknown<>boost~org |
 | michel_andre | Michel André | michel~andre<>swipnet~se |
 | mikhailberis | Dean Michael Berris | mikhailberis<>gmail~com |
 | mistevens | Michael Stevens | mail<>michael-stevens~de |
@@ -364,7 +352,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | olli | Oliver Kowalke | oliver~kowalke<>gmx~de |
 | pan | Pierre-Andre Noel | noel~pierre~andre<>gmail~com |
 | pan | Pinzhuo Pan | pan<>users~sf~net |
-| pan | Unknown | pan_unknown<>boost~org |
 | paolog | Paul Giaccone | paulg<>cinesite~co~uk |
 | pavol_droba | Pavol Droba | droba<>topmail~sk |
 | pbouchard | Phil Bouchard | phil<>fornux~com |
@@ -391,7 +378,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | rayfix | Ray Fix | rayfix<>gmail~com |
 | redi | Jonathan Wakely | boost<>kayari~org |
 | rene | Rene Preusker | rene<>users~sf~net |
-| rene | Unknown | rene_unknown<>boost~org |
 | reportbase | Tom Brinkman | reportbase<>gmail~com |
 | reportbase2004 | Tom Brinkman | reportbase<>gmail~com |
 | rgarcia | Ronald Garcia | rxg<>cs~cmu~edu |
@@ -418,7 +404,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | siliconman | David Dean | david~dean<>codegear~com |
 | simons | Peter Simons | simons<>cryp~to |
 | sixtrillion | Jeremy | sixtrillion<>users~sf~net |
-| sixtrillion | Jeremy | sixtrillion_unknown<>boost~org |
 | sl_ | Slawomir Lisznianski | sl<>paramay~com |
 | slapi | Stefan Slapeta | stefan<>slapeta~com |
 | smcmurray | Scott McMurray | me22~ca+boost<>gmail~com |
@@ -439,7 +424,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | syl | Sylvain Pion | Sylvain~Pion<>sophia~inria~fr |
 | t_schwinger | Tobias Schwinger | tschwinger<>isonews2~com |
 | t_stange | Unknown | t_stange<>users~sf~net |
-| t_stange | Unknown | t_stange_unknown<>boost~org |
 | thejcab | Juan Carlos Arevalo-Baeza | jcab<>JCABs-Rumblings~com |
 | theller | Thomas Heller | thom~heller<>googlemail~com |
 | thijs | Thijs van den Berg | thijs<>sitmo~com |
@@ -449,7 +433,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | tobias~loew | Tobias Loew | tobi<>die-loews~de |
 | trademark | Talbot Pierre | pierre~talbot~6114<>herslibramont~be |
 | trademark | Unknown | trademark<>users~sf~net |
-| trademark | Unknown | trademark_unknown<>boost~org |
 | trisk | Albert Lee | trisk<>opensolaris~org |
 | troy | Troy D~ Straszheim | troy<>resophonic~com |
 | troy | troy d~ straszheim | troy<>resophonic~com |
