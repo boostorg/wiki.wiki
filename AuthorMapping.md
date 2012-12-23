@@ -2,17 +2,17 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 
 ## Important Notes
 
-* A given userid may appear several times in the table.  If that userid
-  belongs to you, please delete all but one line.  If you don't, we will
-  just use the first entry with that userid.
-
 * You may have several userids (e.g. I appear to have "dave,"
   "abrahams," and "david_abrahams" --- probably left over from the
   transition from SourceForge CVS to our own SVN).  Please look
   carefully to be sure that you have accounted for all your userids, and
-  please use the same email address for each of them. Please make sure
-  that all non-duplicate userids stay in the table.  For example, all
-  three of my userids are still there.
+  please use the same name and email address for each of them. Please
+  *make sure that all non-duplicate userids stay in the table*.  For
+  example, all three of my userids are still there.
+
+* A given userid may appear several times in the table.  If that userid
+  belongs to you, please delete all but one line.  If you don't, we will
+  just use the first entry with that userid.
 
 * If you have a GitHub account, please make sure the email address you
   use in the table is associated with that account at
