@@ -349,7 +349,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | noel_belcourt | K~ Noel Belcourt | kbelco<>sandia~gov |
 | noel_belcourt | Noel Belcourt | kbelco<>sandia~gov |
 | nuffer | Daniel Nuffer | dan-boost<>nuffer~name |
-| olli | Oliver Kowalke | oliver~kowalke<>gmx~de |
+| olli | Oliver Kowalke | oliver~kowalke<>gmail~com |
 | pan | Pierre-Andre Noel | noel~pierre~andre<>gmail~com |
 | pan | Pinzhuo Pan | pan<>users~sf~net |
 | paolog | Paul Giaccone | paulg<>cinesite~co~uk |
