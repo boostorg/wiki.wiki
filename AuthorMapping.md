@@ -1,4 +1,4 @@
-This list maps Subversion User names to email addresses for the Git conversion.  All Boost committers should make corrections to the table.
+This list maps Subversion user names to email addresses for the Git conversion.  All Boost committers should make corrections to the table.
 
 ## Important Notes
 
@@ -16,6 +16,7 @@ This list maps Subversion User names to email addresses for the Git conversion. 
   use in the table is associated with that account at
   https://github.com/settings/emails
 
+## Mappings
 
 | SVN/Trac UserID ( _do NOT Edit!_ ) | Full Name | Email ( _edit this_ ) |
 |-----------------|-----------|-------|
