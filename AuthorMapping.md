@@ -432,7 +432,6 @@ This list maps Subversion user names to email addresses for the Git conversion. 
 | tknapen | Toon Knapen | toon~knapen<>fft~be |
 | tobias~loew | Tobias Loew | tobi<>die-loews~de |
 | trademark | Talbot Pierre | pierre~talbot~6114<>herslibramont~be |
-| trademark | Unknown | trademark<>users~sf~net |
 | trisk | Albert Lee | trisk<>opensolaris~org |
 | troy | Troy D~ Straszheim | troy<>resophonic~com |
 | troy | troy d~ straszheim | troy<>resophonic~com |
