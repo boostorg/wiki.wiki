@@ -314,7 +314,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | memring | Pavol Droba | droba<>topmail~sk |
 | mgaunard | Mathias Gaunard | loufoque<>gmail~com |
 | michel | Michel Morin | mimomorin<>gmail~com |
-| michel | Michel Pelletier | michel<>users~sf~net |
 | michel_andre | Michel André | michel~andre<>swipnet~se |
 | mikhailberis | Dean Michael Berris | mikhailberis<>gmail~com |
 | mistevens | Michael Stevens | mail<>michael-stevens~de |
