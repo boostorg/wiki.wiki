@@ -438,7 +438,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | vexocide | Jeroen Habraken | vexocide<>gmail~com |
 | viboes | Vicente J~ Botet Escriba | vicente~botet<>wanadoo~fr |
 | vladimir_prus | Vladimir Prus | ghost<>cs~msu~su |
-| vladimir_prus | Vladimir Prus | vladimir<>codesourcery~com |
 | wash | Bryce Adelstein-Lelbach | blelbach<>cct~lsu~edu |
 | witt | Thomas Witt | witt<>acm~org |
 | wom-work | Ben Hutchings | ben<>decadentplace~org~uk |
