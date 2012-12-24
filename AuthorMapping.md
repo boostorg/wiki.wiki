@@ -156,8 +156,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | diemumiee | Andreas Pokorny | andreas~pokorny<>gmail~com |
 | dirkgerrits | Dirk Gerrits | dirk~gerrits<>gmail~com |
 | djenkins | David Jenkins | david<>jenkins~net |
-| djowel | Joel de Guzman | joel<>boost-consulting~com |
-| djowel | Joel de Guzman | joel<>boostpro~com |
+| djowel | Joel de Guzman | djowel<>gmail~com |
 | djwalker | Daniel Walker | daniel~j~walker<>gmail~com |
 | dlwalker | Daryle Walker | dwalker07<>yahoo~com |
 | donginn | DongInn Kim | dikim<>osl~iu~edu |
