@@ -197,7 +197,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | gordon~woodhull | Gordon Woodhull | gordon<>woodhull~com |
 | grafik | Rene Rivera | grafikrobot<>gmail~com |
 | guwi17 | Gunter Winkler | guwi17<>gmx~de |
-| gwpowell | Gary Powell | powellg<>gmail~com |
+| gwpowell | Gary Powell | gwpowell<>gmail~com |
 | hboehm | Hans-J~ Boehm | hans~boehm<>hp~com |
 | helge~bahmann | Helge Bahmann | hcb<>chaoticmind~net |
 | hervebronnimann | Herve Bronnimann | hervebronnimann<>mac~com |
