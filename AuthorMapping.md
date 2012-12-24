@@ -428,7 +428,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | tzlaine | Timothy Zachary Laine | whatwasthataddress<>gmail~com |
 | uid30600 | uid30600 | **uid30600<>boost~org** |
 | uid30850 | uid30850 | **uid30850<>boost~org** |
-| ullrich_koethe | Ullrich Köthe | koethe<>informatik~uni-hamburg~de |
+| ullrich_koethe | Ullrich Köthe | ullrich~koethe<>iwr~uni-heidelberg~de |
 | urzuga | Jaakko Järvi | jarvi<>cs~tamu~edu |
 | vawjr | Victor A~ Wagner Jr~ | vwagner<>tetondata~com |
 | venet | Cédric Venet | cedric~venet<>student~ecp~fr |
