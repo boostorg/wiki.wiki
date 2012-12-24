@@ -168,7 +168,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | endecotp | Phil Endecott | phil_jkrda_endecott<>chezphil~org |
 | endecotp | Phil endecott | phil_jkrda_endecott<>chezphil~org |
 | eric | Eric Jennings | eric<>users~sf~net |
-| eric_niebler | Eric Niebler | eric<>boost-consulting~com |
 | eric_niebler | Eric Niebler | eric<>boostpro~com |
 | esteve | Esteve Fernandez | esteve~fernandez<>gmail~com |
 | eugene_wee | Eugene Wee | crystalrecursion<>gmail~com |
