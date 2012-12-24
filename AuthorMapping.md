@@ -308,7 +308,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | michel_andre | Michel André | **michel~andre<>swipnet~se** |
 | mikhailberis | Dean Michael Berris | mikhailberis<>gmail~com |
 | mistevens | Michael Stevens | mail<>michael-stevens~de |
-| mjcaisse | Michael Caisse | mcaisse<>objectmodelingdesigns~com |
+| mjcaisse | Michael Caisse | mcaisse<>ciere~com |
 | mloskot | Mateusz Loskot | mateusz<>loskot~net |
 | mmarcus | Mat Marcus | mmarcus<>emarcus~org |
 | mmurrett | Mac Murrett | mmurrett<>mac~com |
