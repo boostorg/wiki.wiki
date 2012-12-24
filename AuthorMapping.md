@@ -226,7 +226,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jdmoore99 | John D~ Moore | jdmoore99<>users~sourceforge~net |
 | jefffaust | Jeffrey Faust | jeff<>opticalres~com |
 | jeffflinn | Jeff Flinn | TriumphSprint2000<>hotmail~com |
-| jeffrey~hellrung | Jeffrey Hellrung | **jeffrey<>users~sf~net* |
 | jeffrey~hellrung | Jeffrey Lee Hellrung, Jr~ | jeffrey~hellrung<>gmail~com |
 | jeremypack | Jeremy Pack | oryol<>google~com |
 | jerrydy | Jerry Dy | jd2419<>sbc~com |
