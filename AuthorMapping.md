@@ -413,7 +413,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | spr_talk | Sanjay Rane | sanjayrane<>hotmail~com |
 | srajko | Stjepan Rajko | stipe<>asu~edu |
 | srajko | Stjepan Rajko | stjepan~rajko<>gmail~com |
-| stefan | Stefan Seefeld | seefeld<>sympatico~ca |
+| stefan | Stefan Seefeld | stefan<>seefeld~name |
 | stefans | Stefan Strasser | strasser<>uni-bremen~de |
 | stephan~diederich | Stephan Diederich | stephan~diederich<>googlemail~com |
 | steven_watanabe | Steven Watanabe | steven<>providere-consulting~com |
