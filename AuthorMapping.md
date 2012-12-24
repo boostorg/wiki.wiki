@@ -234,7 +234,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jfranklin | Jonathan Franklin | franklin~jonathan<>gmail~com |
 | jgottschlich | Justin Gottschlich | justin<>nodeka~com |
 | jhunold | Jürgen Hunold | jhunold<>gmx~eu |
-| jhunold | Jürgen Hunold | juergen~hunold<>ivembh~de |
 | jimb | Jim Bell | Jim<>JC-Bell~com |
 | jlconlin | Jeremy Conlin | jlconlin<>umich~edu |
 | jll | Jean-Louis Leroy | jl<>yorel~be |
