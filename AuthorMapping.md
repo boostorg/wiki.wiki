@@ -192,7 +192,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | glassfordm | Michael Glassford | glassfordm<>hotmail~com |
 | glenfe | Glen Fernandes | glenfe<>live~com |
 | glynos | Glyn Matthews | glyn~matthews<>gmail~com |
-| gmelquio | Guillaume Melquiond | guillaume~melquiond<>inria~fr |
+| gmelquio | Guillaume Melquiond | guillaume~melquiond<>gmail~com |
 | gordon~woodhull | Gordon Woodhull | gordon<>woodhull~com |
 | grafik | Rene Rivera | grafikrobot<>gmail~com |
 | guwi17 | Gunter Winkler | guwi17<>gmx~de |
