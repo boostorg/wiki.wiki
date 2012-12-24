@@ -268,7 +268,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | kieliszczyk | Pawel Kieliszczyk | lord~zerom1nd<>gmail~com |
 | kieliszczyk | Paweł Kieliszczyk | lord~zerom1nd<>gmail~com |
 | kimscheibel | Kim Scheibel | kim<>scheibel~co~uk |
-| kirit | Kirit Sælensminde | kirit~saelensminde<>gmail~com |
+| kirit | Kirit Sælensminde | kirit<>kirit~com |
 | klimpel | Thomas Klimpel | thomas~klimpel<>gmx~de |
 | krishna~achuthan | Krishna Achuthan | krishna~achuthan<>gmail~com |
 | ktchan | Kwan Ting Chan | chankwanting<>gmail~com |
