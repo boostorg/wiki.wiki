@@ -39,13 +39,13 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | alejandro | Alejandro Cabrera | cpp~cabrera<>gmail~com |
 | alejandro | Alejandro Murad | alejandro<>users~sf~net |
 | aliazarbayejani | Ali J~ Azarbayejani | ali<>merl~com |
-| alisdairm27386 | Alisdair Meredith | alisdair~meredith<>uk~renaultf1~com |
-| alkise | Alkis Evlogimenos | alkis<>routescience~com |
+| alisdairm27386 | Alisdair Meredith | **alisdair~meredith<>uk~renaultf1~com** |
+| alkise | Alkis Evlogimenos | **alkis<>routescience~com** |
 | alnsn | Alexander Nasonov | alnsn<>yandex~ru |
 | alpmestan | Alp Mestanogullari | alp<>mestan~fr |
 | amduser | Alexander Haro | amduser29<>gmail~com |
 | andre~bergner | André Bergner | andre~bergner~0<>googlemail~com |
-| andreas~donni | Andreas Donni | andreas~donni<>users~sf~net |
+| andreas~donni | Andreas Donni | **andreas~donni<>users~sf~net** |
 | andreas_huber69 | Andreas Huber | ahd6974-boostorg<>live~com |
 | andreas_huber69 | Andreas Huber | ahd6974-boostorg<>yahoo~com |
 | andreo | Andrey | andreytorba<>gmail~com |
@@ -94,10 +94,8 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | boost_admin | Boost Administrator | boost_admin<>users~sourceforge~net |
 | bpeabody | Brock Peabody | brock~peabody<>gmail~com |
 | brandon~kohn | Brandon Kohn | blkohn<>hotmail~com |
-| brandon~kohn | Brandon Kohn | brandon~kohn<>users~sf~net |
 | brett_calcott | Brett Calcott | brett~calcott<>gmail~com |
 | brian~smith | Brian Smith | bjs3141<>gmail~com |
-| brian~smith | Brian Smith | brian~smith<>users~sf~net |
 | bronf | Frederic Bron | frederic~bron<>alcan~com |
 | brook | Brook Milligan | brook<>biology~nmsu~edu |
 | bruno~lalande | Bruno Lalande | bruno~lalande<>gmail~com |
@@ -112,7 +110,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | chhenning | Christian Henning | chhenning<>gmail~com |
 | chintanraoh | Chintan Rao H | chintanraoh<>gmail~com |
 | chintanraoh | Chintan Raoh | chintanraoh<>gmail~com |
-| chris_hite | Christopher Hite | C~Hite<>rtsgroup~net |
 | chris_hite | Christopher Hite | c~hite<>rtsgroup~net |
 | chris_kohlhoff | Christopher Kohlhoff | chris<>kohlhoff~com |
 | chrisj | Christopher Jefferson | chris<>bubblescope~net |
@@ -214,7 +211,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | hinnant | Howard Hinnant | hinnant<>twcny~rr~com |
 | hkaiser | Hartmut Kaiser | hartmut~kaiser<>gmail~com |
 | hljin | Hailin Jin | hljin<>adobe~com |
-| hnaik | Harish G Naik | hnaik<>riglabs~com |
+| hnaik | Harish G Naik | **hnaik<>riglabs~com** |
 | hubert_holin | Hubert Holin | Hubert~Holin<>lmd~polytechnique~fr |
 | hughwimberly | Hugh Wimberly | hugh~wimberly<>gmail~com |
 | hugoduncan | Hugo Duncan | hugo~duncan<>alcan~com |
@@ -260,7 +257,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jofaber | Joachim Faulhaber | afojgo<>googlemail~com |
 | johan_torp | Johan Torp | johan~torp<>gmail~com |
 | john~maddock | John Maddock | john<>johnmaddock~co~uk |
-| john_phillips | John Phillips | jphillip<>capital~edu |
+| john_phillips | John Phillips | **jphillip<>capital~edu** |
 | johnmaddock | John Maddock | john<>johnmaddock~co~uk |
 | jonkalb | Jon Kalb | jon<>kalbweb~com |
 | joseph~gauterin | Joseph Gauterin | joseph~gauterin<>googlemail~com |
@@ -283,7 +280,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | lakeeast | Yuanming Chen | yuanming<>gmail~com |
 | lally~singh | Lally Singh | lally~singh<>gmail~com |
 | latte | Andy Elvey | andy~elvey<>paradise~net~nz |
-| lbourdev | Lubomir Bourdev | lbourdev<>adobe~com |
+| lbourdev | Lubomir Bourdev | **lbourdev<>adobe~com** |
 | lcaminiti | Lorenzo Caminiti | lorcaminiti<>gmail~com |
 | ljsimons | Lucanus J~ Simonson | lucanus~j~simonson<>intel~com |
 | llee1 | Lie-Quan Lee | liequan<>slac~stanford~edu |
@@ -313,7 +310,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | memring | Pavol Droba | droba<>topmail~sk |
 | mgaunard | Mathias Gaunard | loufoque<>gmail~com |
 | michel | Michel Morin | mimomorin<>gmail~com |
-| michel_andre | Michel André | michel~andre<>swipnet~se |
+| michel_andre | Michel André | **michel~andre<>swipnet~se** |
 | mikhailberis | Dean Michael Berris | mikhailberis<>gmail~com |
 | mistevens | Michael Stevens | mail<>michael-stevens~de |
 | mjcaisse | Michael Caisse | mcaisse<>objectmodelingdesigns~com |
@@ -356,7 +353,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | pbouchard | Phil Bouchard | phil<>fornux~com |
 | pbristow | Paul A~ Bristow | pbristow<>hetp~u-net~com |
 | pdimov | Peter Dimov | pdimov<>boost-consulting~com |
-| pdimov | Peter Dimov | pdimov<>boostpro~com |
 | pedro_ferreira | Pedro Ferreira | pedro~ferreira<>mog-solutions~com |
 | peti | Peter Simons | peter<>simons~org |
 | pfg23 | Phil Garofalo | philgarofalo<>gmail~com |
@@ -383,7 +379,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | rgoyder | Russell Goyder | russell<>goyder~org |
 | rkawulak | Robert Kawulak | robert~kawulak<>gmail~com |
 | rob | Robert Stewart | robertstewart<>comcast~net |
-| rogeeff | Genandiy Rozental | gennadiy~rozental<>thomson~com |
 | rogeeff | Gennadiy Rozental | rogeeff<>gmail~com |
 | root | Boost Administrator | boost_admin<>users~sourceforge~net |
 | rr74 | Roland Richter | roland<>flll~jku~at |
@@ -439,8 +434,8 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | turkanis | Jonathan Turkanis | j<>coderage~com |
 | turkanis | Jonathan Turkanis | turkanis<>coderage~com |
 | tzlaine | Timothy Zachary Laine | whatwasthataddress<>gmail~com |
-| uid30600 | uid30600 | uid30600<>boost~org |
-| uid30850 | uid30850 | uid30850<>boost~org |
+| uid30600 | uid30600 | **uid30600<>boost~org** |
+| uid30850 | uid30850 | **uid30850<>boost~org** |
 | ullrich_koethe | Ullrich Köthe | koethe<>informatik~uni-hamburg~de |
 | urzuga | Jaakko Järvi | jarvi<>cs~tamu~edu |
 | vawjr | Victor A~ Wagner Jr~ | vwagner<>tetondata~com |
