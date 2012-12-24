@@ -37,7 +37,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | agurtovoy | Aleksey Gurtovoy | agurtovoy<>meta-comm~com |
 | akalin | Frederick Akalin | akalin<>akalin~cx |
 | alejandro | Alejandro Cabrera | cpp~cabrera<>gmail~com |
-| aliazarbayejani | Ali J~ Azarbayejani | ali<>merl~com |
+| aliazarbayejani | Ali J~ Azarbayejani | **ali<>merl~com** |
 | alisdairm27386 | Alisdair Meredith | **alisdair~meredith<>uk~renaultf1~com** |
 | alkise | Alkis Evlogimenos | **alkis<>routescience~com** |
 | alnsn | Alexander Nasonov | alnsn<>yandex~ru |
@@ -208,7 +208,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | hkaiser | Hartmut Kaiser | hartmut~kaiser<>gmail~com |
 | hljin | Hailin Jin | hljin<>adobe~com |
 | hnaik | Harish G Naik | **hnaik<>riglabs~com** |
-| hubert_holin | Hubert Holin | Hubert~Holin<>lmd~polytechnique~fr |
+| hubert_holin | Hubert Holin | **Hubert~Holin<>lmd~polytechnique~fr** |
 | hughwimberly | Hugh Wimberly | hugh~wimberly<>gmail~com |
 | hugoduncan | Hugo Duncan | hugo~duncan<>alcan~com |
 | huseyinakcan | Huseyin Akcan | huseyinakcan<>gmail~com |
