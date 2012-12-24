@@ -343,7 +343,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | nuffer | Daniel Nuffer | dan-boost<>nuffer~name |
 | olli | Oliver Kowalke | oliver~kowalke<>gmail~com |
 | pan | Pierre-Andre Noel | noel~pierre~andre<>gmail~com |
-| pan | Pinzhuo Pan | pan<>users~sf~net |
+| pan | Pinzhuo Pan | **pan<>users~sf~net** |
 | paolog | Paul Giaccone | **paulg<>cinesite~co~uk** |
 | pavol_droba | Pavol Droba | droba<>topmail~sk |
 | pbouchard | Phil Bouchard | phil<>fornux~com |
