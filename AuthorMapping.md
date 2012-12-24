@@ -323,7 +323,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | nathanridge | Nathan Ridge | zeratul976<>hotmail~com |
 | nbecker | Neal D~ Becker | ndbecker2<>gmail~com |
 | neilgroves | Neil Groves | neil<>grovescomputing~com |
-| nesotto | Thorsten Jørgen Ottosen | nesotto<>cs~aau~dk |
+| nesotto | Thorsten Jørgen Ottosen | **nesotto<>cs~aau~dk** |
 | ngedmond | Nicholas Edmonds | ngedmond<>cs~indiana~edu |
 | nickstoughton | Nick Stoughton | nick<>usenix~org |
 | nicoddemus | Bruno da Silva de Oliveira | **nicodemus<>globalite~com~br** |
