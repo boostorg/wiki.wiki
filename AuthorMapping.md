@@ -329,7 +329,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | nicoddemus | Bruno da Silva de Oliveira | **nicodemus<>globalite~com~br** |
 | niels_dekker | Niels Dekker | nielsdekker<>xs4all~nl |
 | nielsdekker | Niels Dekker | nielsdekker<>xs4all~nl |
-| nikiml | Nikolay Mladenov | nickm<>sitius~com |
 | nikiml | Nikolay Mladenov | nikolay~mladenov<>gmail~com |
 | nimnul | Andrey Melnikov | melnikov<>simplexsoft~com |
 | nksauter | Nicholas K~ Sauter | nksauter<>lbl~gov |
