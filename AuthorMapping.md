@@ -260,7 +260,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jsiek | Jeremy Siek | jeremy~siek<>gmail~com |
 | jsuter | Jaap Suter | boost<>jaapsuter~com |
 | jtorjo | John Torjo | john~groups<>torjo~com |
-| jurko | Jurko Gospodnetić | jurko~gospodnetic<>docte~hr |
+| jurko | Jurko Gospodnetić | jurko~gospodnetic<>pke~hr |
 | kaalus | Marcin Kalicinski | kalita<>poczta~onet~pl |
 | karlmeerbergen | Karl Meerbergen | karl~meerbergen<>cs~kuleuven~be |
 | karsten | Karsten Ahnert | karsten~ahnert<>gmx~de |
