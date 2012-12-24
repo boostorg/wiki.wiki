@@ -240,7 +240,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jlconlin | Jeremy Conlin | jlconlin<>umich~edu |
 | jll | Jean-Louis Leroy | jl<>yorel~be |
 | jmaurer | Jens Maurer | jens~maurer<>gmx~net |
-| jmmv | Julio M~ Merino Vidal | jmmv84<>gmail~com |
+| jmmv | Julio Merino | julio+github<>meroh~net |
 | jmoeller | John Moeller | fishcorn<>gmail~com |
 | joaquin | Joaquín M López Muñoz | joaquin<>tid~es |
 | joaquin | Joaquín M~ López Muñoz | joaquin<>tid~es |
