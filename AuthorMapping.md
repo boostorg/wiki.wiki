@@ -138,7 +138,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | danielw | Daniel Wallin | daniel<>boost-consulting~com |
 | danielw | Daniel Wallin | daniel<>boostpro~com |
 | danmarsden | Dan Marsden | danmarsden<>yahoo~co~uk |
-| dannyh | Danny Havenith | danny<>havenith~net |
+| dannyh | Danny Havenith |  dh.github.com<>havenith~net |
 | darinadler | Darin Adler | darin<>bentspoon~com |
 | das_g | Raphael Das Gupta | svn~boost~org<>raphael~dasgupta~ch |
 | dave | Dave Abrahams | dave<>boostpro~com |
