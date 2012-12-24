@@ -182,7 +182,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | franzalt | Franz Alt | F~Alt<>gmx~net |
 | franzalt | Franz Alt | franzalt<>users~sf~net |
 | ganssauge | Gottfried Ganßauge | gottfried~ganssauge<>haufe~de |
-| garcia | Ronald Garcia | garcia<>osl~iu~edu |
+| garcia | Ronald Garcia | rxg<>cs~ubc~ca |
 | gcracker | Graham Price | grahamprice<>gmail~com |
 | gennaro_prota | Gennaro Prota | gennaro~prota<>yahoo~com |
 | gerickson | Grant Erickson | gerickson<>nuovations~com |
@@ -366,7 +366,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | rene | Rene Preusker | rene<>users~sf~net |
 | reportbase | Tom Brinkman | reportbase<>gmail~com |
 | reportbase2004 | Tom Brinkman | reportbase<>gmail~com |
-| rgarcia | Ronald Garcia | rxg<>cs~cmu~edu |
+| rgarcia | Ronald Garcia | rxg<>cs~ubc~ca |
 | rgoyder | Russell Goyder | russell<>goyder~org |
 | rkawulak | Robert Kawulak | robert~kawulak<>gmail~com |
 | rob | Robert Stewart | robertstewart<>comcast~net |
