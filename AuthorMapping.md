@@ -278,7 +278,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | latte | Andy Elvey | andy~elvey<>paradise~net~nz |
 | lbourdev | Lubomir Bourdev | **lbourdev<>adobe~com** |
 | lcaminiti | Lorenzo Caminiti | lorcaminiti<>gmail~com |
-| ljsimons | Lucanus J~ Simonson | lucanus~j~simonson<>intel~com |
+| ljsimons | Lucanus J~ Simonson | **lucanus~j~simonson<>intel~com** |
 | llee1 | Lie-Quan Lee | liequan<>slac~stanford~edu |
 | loonycyborg | Sergey Popov | loonycyborg<>gmail~com |
 | lopezeant | Michael Lopez | mlopez7<>kent~edu |
@@ -390,7 +390,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | schoepflin | Markus Schöpflin | markus~schoepflin<>comsoft~de |
 | sdiederich | Stephan Diederich | stephan~diederich<>googlemail~com |
 | shammah | Stephen Cleary | scleary<>jerviswebb~com |
-| siliconman | David Dean | David~Dean<>codegear~com |
 | siliconman | David Dean | david~dean<>codegear~com |
 | simons | Peter Simons | simons<>cryp~to |
 | sixtrillion | Jeremy | sixtrillion<>users~sf~net |
