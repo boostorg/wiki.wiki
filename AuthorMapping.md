@@ -393,7 +393,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | smcmurray | Scott McMurray | me22~ca+boost<>gmail~com |
 | softwareace | Andreas Haberstroh | andreas<>ibusy~com |
 | sohail | Sohail Somani | sohail<>taggedtype~net |
-| speedsnail | Roland Schwarz | roland~schwarz<>chello~at |
+| speedsnail | Roland Schwarz | roland~schwarz<>blackspace~at |
 | spr_talk | Sanjay Rane | sanjayrane<>hotmail~com |
 | srajko | Stjepan Rajko | stipe<>asu~edu |
 | srajko | Stjepan Rajko | stjepan~rajko<>gmail~com |
