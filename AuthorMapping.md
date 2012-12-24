@@ -463,4 +463,4 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | yuanming | Yuanming Chen |  |
 | yuanming | Yuanming Chen | yuanming<>gmail~com |
 | yupeng | Peng Yu | pengyu~ut<>gmail~com |
-| zeux | zeux | arseny~kapoulkine<>gmail~com |
+| zeux | Arseny Kapoulkine | arseny~kapoulkine<>gmail~com |
