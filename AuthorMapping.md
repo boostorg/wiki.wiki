@@ -37,12 +37,11 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | agurtovoy | Aleksey Gurtovoy | agurtovoy<>meta-comm~com |
 | akalin | Frederick Akalin | akalin<>akalin~cx |
 | alejandro | Alejandro Cabrera | cpp~cabrera<>gmail~com |
-| alejandro | Alejandro Murad | alejandro<>users~sf~net |
 | aliazarbayejani | Ali J~ Azarbayejani | ali<>merl~com |
 | alisdairm27386 | Alisdair Meredith | **alisdair~meredith<>uk~renaultf1~com** |
 | alkise | Alkis Evlogimenos | **alkis<>routescience~com** |
 | alnsn | Alexander Nasonov | alnsn<>yandex~ru |
-| alpmestan | Alp Mestanogullari | alp<>mestan~fr |
+| alpmestan | Alp Mestanogullari | **alp<>mestan~fr** |
 | amduser | Alexander Haro | amduser29<>gmail~com |
 | andre~bergner | André Bergner | andre~bergner~0<>googlemail~com |
 | andreas~donni | Andreas Donni | **andreas~donni<>users~sf~net** |
@@ -73,17 +72,15 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | beman_dawes | Beman Dawes | bdawes<>acm~org |
 | bemandawes | Beman Dawes | bdawes<>acm~org |
 | ben_hanson | Ben Hanson | jamin~hanson<>googlemail~com |
-| bensobotta | Ben Sobotta | bensobotta<>users~sf~net |
 | bensobotta | Benjamin Sobotta | ben<>zwopi~com |
 | bernhard~reiter | Bernhard Reiter | **ockham<>gmx~net** |
 | bernhard_reiter | Bernhard Reiter | **ockham<>gmx~net** |
 | bgreen | Bryan Green | bgreen0<>gmail~com |
-| bgubenko | Boris Gubenko | Boris~Gubenko<>hp~com |
 | bgubenko | Boris Gubenko | boris~gubenko<>hp~com |
 | bhy | Haoyu Bai | divinekid<>gmail~com |
 | bigcheese | Michael Spencer | bigcheesegs<>gmail~com |
 | bill_buklis | Bill Buklis | boostusr<>pbjzone~com |
-| bill_kempf | William E~ Kempf | wekempf<>cox~net |
+| bill_kempf | William E~ Kempf | **wekempf<>cox~net** |
 | biochimia | João Pedro Rocha Abecasis | jpabecasis<>gmail~com |
 | birbacher | Frank Birbacher | frank~birbacher<>rwth-aachen~de |
 | bjorn_karlsson | Björn Karlsson | Bjorn~Karlsson<>readsoft~com |
@@ -113,7 +110,6 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | chris_hite | Christopher Hite | c~hite<>rtsgroup~net |
 | chris_kohlhoff | Christopher Kohlhoff | chris<>kohlhoff~com |
 | chrisj | Christopher Jefferson | chris<>bubblescope~net |
-| christopher_kormanyos | Christopher Kormanyos | christopher_kormanyos<>users~sf~net |
 | christopher_kormanyos | Christopher Kormanyos | e_float<>yahoo~com |
 | cmb537 | cbarrron | cmb537<>users~sourceforge~net |
 | cnewbold | Chris Newbold | chris~newbold<>mathworks~com |
@@ -226,7 +222,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | jared | Jared McIntyre | jmcintyre<>dfsoftware~com |
 | jbandela | John R~ Bandela | jbandela<>ufl~edu |
 | jbosch | Jim Bosch | talljimbo<>gmail~com |
-| jbrandmeyer | Jonathan Brandmeyer | jbrandmeyer<>earthlink~net |
+| jbrandmeyer | Jonathan Brandmeyer | **jbrandmeyer<>earthlink~net** |
 | jczerk | John Czerkowicz | jczerk<>earthlink~net |
 | jdmoore99 | John D~ Moore | jdmoore99<>users~sourceforge~net |
 | jefffaust | Jeffrey Faust | jeff<>opticalres~com |
@@ -286,8 +282,8 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | llee1 | Lie-Quan Lee | liequan<>slac~stanford~edu |
 | loonycyborg | Sergey Popov | loonycyborg<>gmail~com |
 | lopezeant | Michael Lopez | mlopez7<>kent~edu |
-| loyso | Alexey Baskakov | loyso<>loyso~m6~net |
-| manitou | Marc Wintermantel | marc~wintermantel<>imes~mavt~ethz~ch |
+| loyso | Alexey Baskakov | **loyso<>loyso~m6~net** |
+| manitou | Marc Wintermantel | **marc~wintermantel<>imes~mavt~ethz~ch** |
 | marccromme | Marc Cromme | marc<>ange~dk |
 | mariomulansky | Mario Mulansky | mario~mulansky<>gmx~net |
 | mark_rodgers | Mark Rodgers | mark~rodgers<>cadenza~co~nz |
@@ -319,18 +315,18 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | mmurrett | Mac Murrett | mmurrett<>mac~com |
 | mrdans | Dan Searles | dansearles<>yahoo~com |
 | mrovner | Mike Rovner | mike<>bindkey~com |
-| msclrhd | Reece H~ Dunn | msclrhd<>hotmail~com |
+| msclrhd | Reece H~ Dunn | **msclrhd<>hotmail~com** |
 | mstefanro | Stefan Mihaila | mstefanro<>gmail~com |
 | mumiee | Andreas Pokorny | andreas~pokorny<>gmail~com |
 | murilov | Murilo Adriano Vasconcelos | muriloufg<>gmail~com |
-| nasonov | Alexander Nasonov | Alexander~Nasonov<>gs~com |
+| nasonov | Alexander Nasonov | **Alexander~Nasonov<>gs~com** |
 | nathanridge | Nathan Ridge | zeratul976<>hotmail~com |
 | nbecker | Neal D~ Becker | ndbecker2<>gmail~com |
 | neilgroves | Neil Groves | neil<>grovescomputing~com |
 | nesotto | Thorsten Jørgen Ottosen | nesotto<>cs~aau~dk |
 | ngedmond | Nicholas Edmonds | ngedmond<>cs~indiana~edu |
 | nickstoughton | Nick Stoughton | nick<>usenix~org |
-| nicoddemus | Bruno da Silva de Oliveira | nicodemus<>globalite~com~br |
+| nicoddemus | Bruno da Silva de Oliveira | **nicodemus<>globalite~com~br** |
 | niels_dekker | Niels Dekker | nielsdekker<>xs4all~nl |
 | nielsdekker | Niels Dekker | nielsdekker<>xs4all~nl |
 | nikiml | Nikolay Mladenov | nickm<>sitius~com |
@@ -348,11 +344,11 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | olli | Oliver Kowalke | oliver~kowalke<>gmail~com |
 | pan | Pierre-Andre Noel | noel~pierre~andre<>gmail~com |
 | pan | Pinzhuo Pan | pan<>users~sf~net |
-| paolog | Paul Giaccone | paulg<>cinesite~co~uk |
+| paolog | Paul Giaccone | **paulg<>cinesite~co~uk** |
 | pavol_droba | Pavol Droba | droba<>topmail~sk |
 | pbouchard | Phil Bouchard | phil<>fornux~com |
 | pbristow | Paul A~ Bristow | pbristow<>hetp~u-net~com |
-| pdimov | Peter Dimov | pdimov<>boost-consulting~com |
+| pdimov | Peter Dimov | **pdimov<>boost-consulting~com** |
 | pedro_ferreira | Pedro Ferreira | pedro~ferreira<>mog-solutions~com |
 | peti | Peter Simons | peter<>simons~org |
 | pfg23 | Phil Garofalo | philgarofalo<>gmail~com |
@@ -398,7 +394,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | siliconman | David Dean | david~dean<>codegear~com |
 | simons | Peter Simons | simons<>cryp~to |
 | sixtrillion | Jeremy | sixtrillion<>users~sf~net |
-| sl_ | Slawomir Lisznianski | sl<>paramay~com |
+| sl_ | Slawomir Lisznianski | **sl<>paramay~com** |
 | slapi | Stefan Slapeta | stefan<>slapeta~com |
 | smcmurray | Scott McMurray | me22~ca+boost<>gmail~com |
 | softwareace | Andreas Haberstroh | andreas<>ibusy~com |
@@ -441,7 +437,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | vawjr | Victor A~ Wagner Jr~ | vwagner<>tetondata~com |
 | venet | Cédric Venet | cedric~venet<>student~ecp~fr |
 | vertleyb | Arkadiy Vertleyb | vertleyb<>hotmail~com |
-| vesa_karvonen | Vesa Karvonen | vesa_karvonen<>hotmail~com |
+| vesa_karvonen | Vesa Karvonen | **vesa_karvonen<>hotmail~com** |
 | vexocide | Jeroen Habraken | vexocide<>gmail~com |
 | viboes | Vicente J~ Botet Escriba | vicente~botet<>wanadoo~fr |
 | vladimir_prus | Vladimir Prus | ghost<>cs~msu~su |
