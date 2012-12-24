@@ -64,8 +64,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | awulkiew | Adam Wulkiewicz | adam~wulkiewicz<>gmail~com |
 | az_sw_dude | Jeff Garland | jeff<>crystalclearsoftware~com |
 | baraclese | Kevin Sopp | baraclese<>googlemail~com |
-| barendgehrels | Barend Gehrels | barend~gehrels<>geodan~nl |
-| barendgehrels | barendgehrels | barend~gehrels<>geodan~nl |
+| barendgehrels | Barend Gehrels | barend<>xs4all~nl |
 | bartholomule | Kevin Harris | bartholomule<>gmail~com |
 | bbartman | Brian Bartman | bbartmanboost<>gmail~com |
 | beman | Beman Dawes | bdawes<>acm~org |
