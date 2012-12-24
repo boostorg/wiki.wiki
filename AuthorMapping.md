@@ -345,7 +345,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | pbristow | Paul A~ Bristow | pbristow<>hetp~u-net~com |
 | pdimov | Peter Dimov | **pdimov<>pdimov~com** |
 | pedro_ferreira | Pedro Ferreira | pedro~ferreira<>mog-solutions~com |
-| peti | Peter Simons | peter<>simons~org |
+| peti | Peter Simons | simons<>cryp~to |
 | pfg23 | Philip Garofalo | philg<>vavatini~com |
 | pgarofalo | Philip Garofalo | philg<>vavatini~com |
 | phorgan1 | Patrick Horgan | phorgan1<>yahoo~com |
