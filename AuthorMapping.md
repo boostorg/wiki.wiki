@@ -267,7 +267,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | kirit | Kirit Sælensminde | kirit<>kirit~com |
 | klimpel | Thomas Klimpel | thomas~klimpel<>gmx~de |
 | krishna~achuthan | Krishna Achuthan | krishna~achuthan<>gmail~com |
-| ktchan | Kwan Ting Chan | chankwanting<>gmail~com |
+| ktchan | Katie Chan | ktc<>ktchan~info |
 | kyriales | Kresimir Fresl | fresl<>grad~hr |
 | lakeeast | Yuanming Chen | yuanming<>gmail~com |
 | lally~singh | Lally Singh | lally~singh<>gmail~com |
