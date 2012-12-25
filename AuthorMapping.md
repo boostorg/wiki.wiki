@@ -372,7 +372,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | rob | Robert Stewart | robertstewart<>comcast~net |
 | rogeeff | Gennadiy Rozental | rogeeff<>gmail~com |
 | root | Boost Administrator | boost_admin<>users~sourceforge~net |
-| rr74 | Roland Richter | roland<>flll~jku~at |
+| rr74 | Roland Richter | roland.richter<>jku~at |
 | ruediger_hanke | Ruediger Hanke | tj1249<>talesofbeauty~de |
 | rutger | Rutger ter Borg | rutger<>terborg~net |
 | rwgk | Ralf W~ Grosse-Kunstleve | rwgk<>yahoo~com |
