@@ -431,7 +431,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | vawjr | Victor A~ Wagner Jr~ | vwagner<>tetondata~com |
 | venet | Cédric Venet | cedric~venet<>student~ecp~fr |
 | vertleyb | Arkadiy Vertleyb | vertleyb<>hotmail~com |
-| vesa_karvonen | Vesa Karvonen | **vesa_karvonen<>hotmail~com** |
+| vesa_karvonen | Vesa Karvonen | vesa~karvonen<>housemarque.fi |
 | vexocide | Jeroen Habraken | vexocide<>gmail~com |
 | viboes | Vicente J~ Botet Escriba | vicente~botet<>wanadoo~fr |
 | vladimir_prus | Vladimir Prus | ghost<>cs~msu~su |
