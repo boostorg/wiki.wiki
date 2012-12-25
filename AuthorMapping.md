@@ -92,7 +92,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | brandon~kohn | Brandon Kohn | blkohn<>hotmail~com |
 | brett_calcott | Brett Calcott | brett~calcott<>gmail~com |
 | brian~smith | Brian Smith | bjs3141<>gmail~com |
-| bronf | Frederic Bron | frederic~bron<>m4x~org |
+| bronf | Frédéric Bron | frederic~bron<>m4x~org |
 | brook | Brook Milligan | brook<>biology~nmsu~edu |
 | bruno~lalande | Bruno Lalande | bruno~lalande<>gmail~com |
 | bschaeling | Boris Schaeling | boris<>highscore~de |
