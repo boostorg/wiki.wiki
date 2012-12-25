@@ -97,7 +97,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | bruno~lalande | Bruno Lalande | bruno~lalande<>gmail~com |
 | bschaeling | Boris Schaeling | boris<>highscore~de |
 | burbelgruff | Peder Holt | peder~holt<>gmail~com |
-| carlos_p_coelho | Carlos Pinto Coelho | cfspc<>altrabroadband~com |
+| carlos_p_coelho | Carlos Pinto Coelho | cfspc<>yahoo.com |
 | cepstein | Caleb Epstein | boost-bklyn<>sneakemail.com |
 | cgc | Christopher Currie | christopher<>currie~com |
 | chadnelson | Chad Nelson | chad~thecomfychair<>gmail~com |
