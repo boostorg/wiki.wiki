@@ -177,7 +177,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | federico~j~fernandez | Federico J~ Fernandez | federico~fernandez<>gmail~com |
 | fkonvick | Filip Konvicka | filip~konvicka<>logis~cz |
 | fkonvick | Filip Konvička | filip~konvicka<>logis~cz |
-| fmhess | Frank Mori Hess | fmhess<>speakeasy~net |
+| fmhess | Frank Mori Hess | fmh6jj<>gmail~com |
 | fotanus | Felipe de Oliveira Tanus | fotanus<>gmail~com |
 | franzalt | Franz Alt | F~Alt<>gmx~net |
 | franzalt | Franz Alt | franzalt<>users~sf~net |
