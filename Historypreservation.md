@@ -1,1 +1,1 @@
-![monolithic history](wiki/monolith.png)
+![monolithic history](monolith.png)
