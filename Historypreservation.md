@@ -1,1 +1,1 @@
-![monolithic history](https://raw.github.com/wiki/boost-lib/boost/monolith.svg)
+![monolithic history](wiki/monolith.png)
