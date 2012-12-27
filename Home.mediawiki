@@ -1,6 +1,0 @@
-Welcome to the boost wiki!
-
-= Moving to Git =
-
-[[Moving-To-Git:-Boost-Roles|Boost Roles]]
-
