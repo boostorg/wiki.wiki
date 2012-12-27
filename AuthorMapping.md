@@ -138,7 +138,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | daveedvdv | Daveed Vandevoorde | daveed<>vandevoorde~com |
 | david~bellot | David Bellot | david~bellot<>gmail~com |
 | david_abrahams | Dave Abrahams | dave<>boostpro~com |
-| davidheld | David B~ Held | dheld<>codelogicconsulting~com |
+| davidheld | David B~ Held | **dheld<>codelogicconsulting~com** |
 | dbarbosa | Davi de Melo Jorge Barbosa | dbarbosa<>gmail~com |
 | denis~arnaud | Denis Arnaud | denis~arnaud_boost<>m4x~org |
 | dfrey42 | Daniel Frey | d~frey<>gmx~de |
@@ -411,7 +411,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | thijs | Thijs van den Berg | thijs<>sitmo~com |
 | tibuleac~ioana | Unknown | **tibuleac~ioana<>users~sf~net** |
 | timblechmann | Tim Blechmann | tim<>klingt~org |
-| tknapen | Toon Knapen | toon~knapen<>fft~be |
+| tknapen | Toon Knapen | **toon~knapen<>fft~be** |
 | tobias~loew | Tobias Loew | tobi<>die-loews~de |
 | trademark | Talbot Pierre | ptalbot<>mopong~net |
 | trisk | Albert Lee | trisk<>forkgnu~org |
