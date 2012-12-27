@@ -134,8 +134,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | darinadler | Darin Adler | darin<>bentspoon~com |
 | das_g | Raphael Das Gupta | svn~boost~org<>raphael~dasgupta~ch |
 | dave | Dave Abrahams | dave<>boostpro~com |
-| davedeakins | David Deakins | DDeakins<>veeco~com |
-| davedeakins | David Deakins | ddeakins<>veeco~com |
+| davedeakins | David Deakins | DavidDeakins<>gmail~com |
 | daveedvdv | Daveed Vandevoorde | daveed<>vandevoorde~com |
 | david~bellot | David Bellot | david~bellot<>gmail~com |
 | david_abrahams | Dave Abrahams | dave<>boostpro~com |
