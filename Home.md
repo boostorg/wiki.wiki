@@ -2,5 +2,5 @@
 
 ## Index
 
-* [Author Mapping](./AuthorMapping)
+* [Author Mapping](wiki/AuthorMapping)
 * 
