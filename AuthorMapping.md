@@ -414,7 +414,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | timblechmann | Tim Blechmann | tim<>klingt~org |
 | tknapen | Toon Knapen | toon~knapen<>fft~be |
 | tobias~loew | Tobias Loew | tobi<>die-loews~de |
-| trademark | Talbot Pierre | pierre~talbot~6114<>herslibramont~be |
+| trademark | Talbot Pierre | ptalbot<>mopong~net |
 | trisk | Albert Lee | trisk<>forkgnu~org |
 | troy | Troy D~ Straszheim | troy<>resophonic~com |
 | troy | troy d~ straszheim | troy<>resophonic~com |
