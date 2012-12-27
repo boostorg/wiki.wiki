@@ -80,7 +80,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | bigcheese | Michael Spencer | bigcheesegs<>gmail~com |
 | bill_buklis | Bill Buklis | boostusr<>pbjzone~com |
 | bill_kempf | William E~ Kempf | **wekempf<>cox~net** |
-| biochimia | João Pedro Rocha Abecasis | jpabecasis<>gmail~com |
+| biochimia | João Abecasis | joao<>abecasis~name |
 | birbacher | Frank Birbacher | frank~birbacher<>rwth-aachen~de |
 | bjorn_karlsson | Björn Karlsson | Bjorn~Karlsson<>readsoft~com |
 | blindberg | Björn Lindberg | bjoern~lindberg<>gmail~com |
