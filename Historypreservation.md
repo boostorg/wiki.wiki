@@ -1,1 +1,0 @@
-![monolithic history](monolith.png)
