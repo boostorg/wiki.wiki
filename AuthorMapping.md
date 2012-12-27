@@ -310,7 +310,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | mmarcus | Mat Marcus | mmarcus<>emarcus~org |
 | mmurrett | Mac Murrett | mmurrett<>mac~com |
 | mrdans | Dan Searles | dansearles<>yahoo~com |
-| mrovner | Mike Rovner | mike<>bindkey~com |
+| mrovner | Mike Rovner | **mike<>bindkey~com** |
 | msclrhd | Reece H~ Dunn | **msclrhd<>hotmail~com** |
 | mstefanro | Stefan Mihaila | mstefanro<>gmail~com |
 | mumiee | Andreas Pokorny | andreas~pokorny<>gmail~com |
