@@ -81,7 +81,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | bill_buklis | Bill Buklis | boostusr<>pbjzone~com |
 | bill_kempf | William E~ Kempf | **wekempf<>cox~net** |
 | biochimia | João Abecasis | joao<>abecasis~name |
-| birbacher | Frank Birbacher | frank~birbacher<>rwth-aachen~de |
+| birbacher | Frank Birbacher | bloodymir~crap<>gmx~net |
 | bjorn_karlsson | Björn Karlsson | Bjorn~Karlsson<>readsoft~com |
 | blindberg | Björn Lindberg | bjoern~lindberg<>gmail~com |
 | blq | Fredrik Blomqvist | fredrik_blomqvist<>home~se |
