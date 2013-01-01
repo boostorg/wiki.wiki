@@ -181,7 +181,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | franzalt | Franz Alt | franzalt<>users~sf~net |
 | ganssauge | Gottfried Ganßauge | gottfried~ganssauge<>haufe~de |
 | garcia | Ronald Garcia | rxg<>cs~ubc~ca |
-| gcracker | Graham Price | grahamprice<>gmail~com |
+| gcracker | Graham Price | graham<>grahamdprice~com |
 | gennaro_prota | Gennaro Prota | gennaro~prota<>yahoo~com |
 | gerickson | Grant Erickson | gerickson<>nuovations~com |
 | giovanni~deretta | Giovanni Deretta | gpderetta<>gmail~com |
