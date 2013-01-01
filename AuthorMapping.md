@@ -387,7 +387,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | simons | Peter Simons | simons<>cryp~to |
 | sixtrillion | Jeremy | sixtrillion<>users~sf~net |
 | sl_ | Slawomir Lisznianski | **sl<>paramay~com** |
-| slapi | Stefan Slapeta | stefan<>slapeta~com |
+| slapi | Stefan Waler | stefan<>waler~at |
 | smcmurray | Scott McMurray | me22~ca+boost<>gmail~com |
 | softwareace | Andreas Haberstroh | andreas<>ibusy~com |
 | sohail | Sohail Somani | sohail<>taggedtype~net |
