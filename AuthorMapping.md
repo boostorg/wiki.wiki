@@ -350,7 +350,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | pjfoley | Peter Foley | peter<>ifoley~id~au |
 | pmenso57 | Paul Mensonides | pmenso57<>comcast~net |
 | porterj | Jim Porter | porterj<>alum~rit~edu |
-| psiha | Domagoj Saric | dsaritz<>gmail~com |
+| psiha | Domagoj Saric | psiha<>psiha~org |
 | purplekarrot | Daniel Pfeifer | daniel<>pfeifer-mail~de |
 | pvozenilek | Pavel Vozenilek | pavel_vozenilek<>hotmail~com |
 | qrng | Justinas Vygintas Daugmaudis | jvd<>tja~lt |
