@@ -122,11 +122,11 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | cslittle | Chris Little | cslittle<>mac~com |
 | cwagner | Christopher Wagner | c~alexander~wagner<>gmail~com |
 | dan_marsden | Dan Marsden | danmarsden<>yahoo~co~uk |
-| daniel | Daniel James | dnljms<>gmail~com |
+| daniel | Daniel James | daniel<>calamity~org~uk |
 | daniel_egloff | Daniel Egloff | **daniel~egloff<>zkb~ch** |
 | daniel_frey | Daniel Frey | d~frey<>gmx~de |
 | daniel_wallin | Daniel Wallin | daniel<>boostpro~com |
-| danieljames | Daniel James | dnljms<>gmail~com |
+| danieljames | Daniel James | daniel<>calamity~org~uk |
 | danielw | Daniel Wallin | daniel<>boost-consulting~com |
 | danielw | Daniel Wallin | daniel<>boostpro~com |
 | danmarsden | Dan Marsden | danmarsden<>yahoo~co~uk |
