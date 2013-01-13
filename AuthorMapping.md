@@ -403,7 +403,7 @@ This list maps Subversion userids to email addresses for the Git conversion.  Al
 | straszheim | Troy D~ Straszheim | troy<>resophonic~com |
 | studoot | Stuart Dootson | stuart~dootson<>gmail~com |
 | surerb | Unknown | **surerb<>users~sf~net** |
-| syl | Sylvain Pion | Sylvain~Pion<>sophia~inria~fr |
+| syl | Sylvain Pion | pion~sylvain<>gmail~com |
 | t_schwinger | Tobias Schwinger | tschwinger<>isonews2~com |
 | t_stange | Unknown | t_stange<>users~sf~net |
 | thejcab | Juan Carlos Arevalo-Baeza | jcab<>JCABs-Rumblings~com |
