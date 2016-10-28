@@ -1,6 +1,6 @@
  Being able to use the Git version control system is a prerequisite for working with the Modular Boost repositories. This page gets you started!
 
-For specific instructions on trying modular boost: TryModBoost.
+For specific instructions on trying modular boost: [Getting Started](https://github.com/boostorg/boost/wiki/Getting-Started).
 
 ## Required Git Release
 
