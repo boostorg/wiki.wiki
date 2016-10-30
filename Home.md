@@ -1,7 +1,7 @@
-# Boost Git Transition Wiki
+# Boost C++ Libraries
 
-## Index
+Welcome to the Wiki for the free, peer reviewed, Boost C++ Libraries.
 
-* [Author Mapping](wiki/AuthorMapping)
-* [Boost Roles](Moving-To-Git:-Boost-Roles)
-* [History Preservation](wiki/History-Preservation)
+## General
+
+* [[Getting Started|Getting-Started]]
