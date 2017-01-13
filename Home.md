@@ -5,3 +5,7 @@ Welcome to the Wiki for the free, peer reviewed, Boost C++ Libraries.
 ## General
 
 * [[Getting Started|Getting-Started]]
+
+## Releases
+
+* [[Release Schedule|Release-Schedule]]
