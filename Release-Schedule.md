@@ -30,7 +30,7 @@ Release, i.e. `master`, completely closed. Release managers turn off updating of
 
 ### Four weeks before release:
 
-Beta release. Release managers provide release archives at the [release web site](https://sourceforge.net/projects/boost/files/boost/). The release of the beta can happen ealier than this, but no earlier than one week before at the discretion of the Release managers.
+Beta release. Release managers provide release archives at the [release web site](https://sourceforge.net/projects/boost/files/boost/). The release of the beta can happen earlier than this, but no earlier than one week before at the discretion of the Release managers.
 
 ### Upon Beta release:
 
@@ -48,18 +48,18 @@ Release, i.e. `master`, completely closed. Release managers begin building relea
 
 Release managers provide release archives at the [release web site](https://sourceforge.net/projects/boost/files/boost/).
 
-After the Release managers dtermine that there are no unforseen problems in the release the `master` branch is open again for all changes.
+After the Release managers determine that there are no unforeseen problems in the release the `master` branch is open again for all changes.
 
 ## Rationale
 
-Once open a time, in Spring 2008, it was decided that Boost should formalize the release schedule to four releases a year. This was after taking a poll of BoostCon attendees.
+Once upon a time, in Spring 2008, it was decided that Boost should formalize the release schedule to four releases a year. This was after taking a poll of BoostCon attendees.
 
-After some experience with the new release schedule, and much hairpulling, in early 2015 the then Release team decided that schedule was too cumbersome to work out for everyone. And instead [dediced to switch](http://lists.boost.org/boost-announce/2015/01/0429.php) to an uneven three per year schedule for the following reasons:
+After some experience with the new release schedule, and much hair pulling, in early 2015 the then Release team decided that schedule was too cumbersome to work out for everyone. And instead [dediced to switch](http://lists.boost.org/boost-announce/2015/01/0429.php) to an uneven three per year schedule for the following reasons:
 
 * Allows for the fact that most people are on extended holidays during Winter.
 * Allows for people to work on larger changes that require more testing time during the longer Winter period.
 * Wednesday releases, instead of previously Mondays, allow the release managers non-weekend time to work before and after the release.
 * Avoids most common holiday periods.
-* Provides for a release shortly before c++now conference. But not short enough to allow for slipage.
+* Provides for a release shortly before c++now conference. But not short enough to allow for slippage.
 
-The specific timings of the times of the release milestones have changed over time as the Release team in response to commnunity feedback made adjustments to the release process.
+The specific timings of the times of the release milestones have changed over time as the Release team in response to community feedback made adjustments to the release process.
