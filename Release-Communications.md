@@ -43,7 +43,7 @@ To be posted one week before branches/release closes for new libraries:
 > Also, if you're ready, you can also add your libraries' changes to the
 > release notes at:
 > 
-> \<https://github.com/boostorg/website/blob/master/feed/history/boost\_n\_nn\_n.qbk\>
+> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
 > 
 > Thanks,
 > 
@@ -64,7 +64,7 @@ To be posted one week before branches/release closes for new libraries:
 > 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.zip
 > 
 > For details of what's in the release, see
-> \<http://www.boost.org/users/history/version\_n\_nn\_n.html\>. Note that the links to files
+> \<http://www.boost.org/users/history/version_n_nn_n.html>. Note that the links to files
 > on this web page are for the final release - use the link above to get the beta files.
 > 
 > Please download the beta, give it a try, and report any problems you encounter.
@@ -77,13 +77,13 @@ To be posted one week before branches/release closes for new libraries:
 
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
-> \<http://svn.boost.org/trac/boost/wiki/ReleasePractices/PostBetaMerges\>
+> \<http://svn.boost.org/trac/boost/wiki/ReleasePractices/PostBetaMerges>
 
 ### [release] Boost n.nn.n Release Candidate N
 
 > The release candidates for the n.nn.n release are now available at:
 > 
-> \<https://dl.bintray.com/boostorg/prerelease/\>
+> \<https://dl.bintray.com/boostorg/prerelease/>
 > 
 > The SHA256 checksums are as follows:
 > 
@@ -109,13 +109,13 @@ To be posted one week before branches/release closes for new libraries:
 > existing libraries.
 > 
 > For details, including download links, see
-> \<http://www.boost.org/users/news/version\_n.nn.n\>
+> \<http://www.boost.org/users/news/version_n.nn.n>
 > 
 > You can also download directly from:
-> \<https://dl.bintray.com/boostorg/release/n.nn.n/\>
+> \<https://dl.bintray.com/boostorg/release/n.nn.n/>
 > 
 > To install this release on your system, see
-> \<http://www.boost.org/doc/libs/release/more/getting_started/index.html\>
+> \<http://www.boost.org/doc/libs/release/more/getting_started/index.html>
 > 
 > Thanks to everyone who participated in this release.
 > 
