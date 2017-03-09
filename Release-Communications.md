@@ -50,6 +50,19 @@ To be posted one week before branches/release closes for new libraries:
 > -- The Boost Release Team
 
 
+### [release] n.nn.n closed for Beta
+
+> The master branch is now closed for all changes except by permission
+> for the Beta release.
+> 
+> Also, remember to add your libraries' changes to the release notes at:
+> 
+> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
+> 
+> Thanks,
+> 
+> -- The Boost Release Team
+
 ### [release] Boost n.nn.n Beta n
 
 > Boost release n.nn.n beta n is now available at:
