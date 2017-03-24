@@ -14,7 +14,7 @@ The criteria and procedures for merges to branches/release during a beta period 
 * **Tools changes and fixes.** Code changes to bjam, Boost.Build, Boost.Test, the doc build process, and other tools are discouraged late in release cycles in general and between beta and release in particular. Ask release managers for permission if you really think the change is warranted for this release.
 * **New features, breaking changes, major reworks, new libraries.** These are not suitable for merging between beta and release. Wait until the next release.
 
-##Comment
+## Comment
 
 One factor considered by release managers in approving code changes is whether the fix is for a regression relative to the last release or a fix to a long-standing problem. From the point of view of an end-user, the difference between the new version "still not working" and "being more broken than the last" is significant. Even uncomfortably large fixes may be accepted if they are fixing regressions, while minor fixes that do not fix regressions will only be accepted if obviously harmless.
 
