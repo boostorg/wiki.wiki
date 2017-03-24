@@ -10,3 +10,4 @@ Welcome to the Wiki for the free, peer reviewed, Boost C++ Libraries.
 
 * [[Release Schedule|Release-Schedule]]
 * [[Release Communications|Release-Communications]]
+* [[Release Beta Merge Policy|Release-Beta-Merge-Policy]]

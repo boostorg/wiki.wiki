@@ -90,7 +90,7 @@ To be posted one week before branches/release closes for new libraries:
 
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
-> \<http://svn.boost.org/trac/boost/wiki/ReleasePractices/PostBetaMerges>
+> \<https://github.com/boostorg/boost/wiki/Release-Beta-Merge-Policy>
 
 ### [release] Boost n.nn.n Release Candidate N
 
