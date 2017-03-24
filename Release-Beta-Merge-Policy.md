@@ -1,6 +1,6 @@
 # Release Beta Merge Policy
 
-##Introduction
+## Introduction
 
 These branches/release merge policies cover the period between when a beta ships and the final release. They are intended to ensure quality, yet avoid requiring developers get permission for certain routine commits.
 
