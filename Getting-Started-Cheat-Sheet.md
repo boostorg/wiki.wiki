@@ -1,8 +1,8 @@
 Getting Started Cheat Sheet
 
 * [Background](#background)
-* [List of Steps](#listofsteps)
-* [Summary of Steps](#summaryofsteps)
+* [List of Steps](#list-of-steps)
+* [Summary of Steps](#summary-of-steps)
 
 # Background
 This is a quick primer giving the minimal steps for making changes to a Boost library.
