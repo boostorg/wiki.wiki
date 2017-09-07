@@ -136,9 +136,4 @@ To be posted one week before branches/release closes for new libraries:
 > 
 > -- The Boost Release Team
 > 
->   Vladimir Prus
->   Rene Rivera
->   Marshall Clow
->   Eric Niebler
->   Daniel James
->   Beman Dawes
+>   Vladimir Prus, Marshall Clow, Eric Niebler, Daniel James, Beman Dawes
