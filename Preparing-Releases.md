@@ -1,0 +1,39 @@
+## Download snapshot
+
+In release tools:
+
+    mkdir files
+    cd files
+    ../download_snaphot.sh 1_66_0 _b1_rc1
+
+Fake up json files if necessary
+
+## Upload to bintray
+
+* Go to https://bintray.com/boostorg/beta/boost
+* Click  'New Version'
+* Enter something like `1.66.0.beta.1`
+* Go to version page
+* Click 'upload files'
+* Upload tarballs + json files - possibly only one big file at a time, I had trouble uploading all at once.
+* Use path like: `1.66.0.beta.1/source `
+* Publish files once ready.
+
+Note: files won't appear on download page until they're published.
+
+## Update server
+
+ssh into server
+
+    cd boost-tasks
+    ./release-from-bintray 1.66.0.beta1.rc1
+    cd var/data/repos/website
+    git diff
+
+'release-from-bintray' should have installed the documentation for the website and updated the repo.
+Check git output, add new release notes if appropriate, commit and push - this will update the website
+
+## For beta/full release - set as released on website
+
+Don't do this for release candidates.
+After checking that the documentation is on the website, run 'site-tools/set-release-status.php 1.66.0.beta1'
