@@ -10,7 +10,7 @@ Fake up json files if necessary
 
 ## Upload to bintray
 
-* Go to https://bintray.com/boostorg/beta/boost
+* Go to https://bintray.com/boostorg/beta/boost (sign in if necessary)
 * Click  'New Version'
 * Enter something like `1.66.0.beta.1`
 * Go to version page
