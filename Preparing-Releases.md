@@ -34,6 +34,10 @@ ssh into server
 'release-from-bintray' should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website
 
+TODO: `release-from-bintray` expected the release candidate to be in the beta page, but I've been doing it in the release page. To get it to work I used: `./release-from-bintray 1.66.0.rc1 https://bintray.com/boostorg/release/boost/1.66.0`. Maybe `release-from-bintray` should just check multiple locations?
+
+TODO: Very minor bug, when releasing a library, a historical entry is left for the beta, as it has a different value for `boost-version`. Works fine though.
+
 ## For beta/full release - set as released on website
 
 Don't do this for release candidates.
