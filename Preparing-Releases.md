@@ -10,13 +10,14 @@ Fake up json files if necessary
 
 ## Upload to bintray
 
-* Go to https://bintray.com/boostorg/beta/boost (sign in if necessary)
+* Go to https://bintray.com and sign in.
+* Go to https://bintray.com/boostorg/beta/boost or https://bintray.com/boostorg/release/boost
 * Click  'New Version'
-* Enter something like `1.66.0.beta.1`
+* Enter something like `1.66.0.beta.1` or `1.66.0`
 * Go to version page
 * Click 'upload files'
 * Upload tarballs + json files - possibly only one big file at a time, I had trouble uploading all at once.
-* Use path like: `1.66.0.beta.1/source `
+* Use path like: `1.66.0.beta.1/source` or `1.66.0/source`
 * Publish files once ready.
 
 Note: files won't appear on download page until they're published.
@@ -37,3 +38,7 @@ Check git output, add new release notes if appropriate, commit and push - this w
 
 Don't do this for release candidates.
 After checking that the documentation is on the website, run 'site-tools/set-release-status.php 1.66.0.beta1'
+
+## Email mailing list
+
+Templates at the [release communications](https://github.com/boostorg/boost/wiki/Release-Communications) page.
