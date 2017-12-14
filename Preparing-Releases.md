@@ -10,10 +10,15 @@ Fake up json files if necessary
 
 ## Upload to bintray
 
+When creating the first release candidate:
+
 * Go to https://bintray.com and sign in.
 * Go to https://bintray.com/boostorg/beta/boost or https://bintray.com/boostorg/release/boost
 * Click  'New Version'
 * Enter something like `1.66.0.beta.1` or `1.66.0`
+
+For all release candidates or releases:
+
 * Go to version page
 * Click 'upload files'
 * Upload tarballs + json files - possibly only one big file at a time, I had trouble uploading all at once.
