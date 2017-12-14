@@ -67,7 +67,7 @@ To be posted one week before branches/release closes for new libraries:
 
 > Boost release n.nn.n beta n is now available at:
 > 
-> \<https://dl.bintray.com/boostorg/prerelease/\>
+> \<https://dl.bintray.com/boostorg/beta/n.nn.n.beta.n/source/\>
 > 
 > The SHA256 checksums are as follows:
 > 
