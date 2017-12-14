@@ -96,7 +96,7 @@ To be posted one week before branches/release closes for new libraries:
 
 > The release candidates for the n.nn.n release are now available at:
 > 
-> \<https://dl.bintray.com/boostorg/prerelease/>
+> \<https://dl.bintray.com/boostorg/release/n.nn.o/source/>
 > 
 > The SHA256 checksums are as follows:
 > 
