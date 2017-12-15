@@ -24,6 +24,7 @@ For all release candidates or releases:
 * Upload tarballs + json files - possibly only one big file at a time, I had trouble uploading all at once.
 * Use path like: `1.66.0.beta.1/source` or `1.66.0/source`
 * Publish files once ready.
+* If necessary, also publish binary releases.
 
 Note: files won't appear on download page until they're published.
 
@@ -37,7 +38,17 @@ ssh into server
     git diff
 
 'release-from-bintray' should have installed the documentation for the website and updated the repo.
-Check git output, add new release notes if appropriate, commit and push - this will update the website
+Check git output, add new release notes if appropriate, commit and push - this will update the website.
+
+If necessary, manually edit `generated/state/release.txt` in website repo to add link to windows binary download, and run `site-tools/update-pages.php` to regenerate pages with link:
+
+* Look for record starting with something like `(boost-1.66.0 beta1` or `(boost-1.66.0`.
+* If not present, add to end of record:
+    -third_party.windows.title
+    "Windows Binaries
+    -third_party.windows.url
+    "https://dl.bintray.com/boostorg/beta/1.nn.n/binaries/
+  See other records for examples.
 
 TODO: `release-from-bintray` expected the release candidate to be in the beta page, but I've been doing it in the release page. To get it to work I used: `./release-from-bintray 1.66.0.rc1 https://bintray.com/boostorg/release/boost/1.66.0`. Maybe `release-from-bintray` should just check multiple locations?
 
