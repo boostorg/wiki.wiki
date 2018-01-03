@@ -48,6 +48,8 @@ git checkout develop # or whatever branch you want to use
 .\b2 headers
 ```
 
+(Note: If you plan to build on Windows from the [Cygwin](http://www.cygwin.com/) bash shell or from [MinGW](http://mingw.org/)'s MSYS, you should follow the instructions for POSIX-like systems.)
+
 On POSIX-like operating systems, with a one-time download:
 ```sh
 git clone --recursive https://github.com/boostorg/boost.git
