@@ -71,3 +71,61 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 * fit in one header file
 * provides a test program which can measure its speed of execution for each examples provided
 
+# GSoC Projects which have been prearranged by students with mentors for 2018
+
+## 1. Bringing Boost.StaticViews to review-ready state.
+
+Potential mentors: __Please, someone fill your name in here!__
+
+### Background
+
+During last year's GSoC a new library was developed --
+[Boost.StaticViews](https://github.com/BoostGSoC17/static-views). It is a small
+standalone library to ease the working with homogeneous `constexpr` data. It
+fills the niche between
+[Boost.Hana](http://www.boost.org/doc/libs/1_66_0/libs/hana/doc/html/index.html)
+(Hana works on _hetero_-geneous data) and the [Ranges
+TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4671.pdf) (Ranges
+focus on _run_-time).
+
+The library consists of two layers: low-level views and high-level data
+data structures implemented on top of them. You use views if you want to, say,
+convert a bitmap from 8-bit to 24-bit. Previously, one would write a Python
+script, convert the data, and copy-paste the results into the code. Now, we can
+let the compiler do the job for us which greatly simplifies the maintenance. As
+for the data structures, StaticViews currently implements a __compile-time
+non-owning hash table__ (i.e. `static_map` as described
+[here](https://svn.boost.org/trac10/wiki/SoC2017)).
+
+Consider, for example, the recent active
+[discussion](https://lists.boost.org/Archives/boost/2018/01/240562.php) of
+`std::error_code` on the
+[Boost-dev](https://lists.boost.org/mailman/listinfo.cgi/boost) mailing list.
+Creating your own `error_category` is all about mapping your custom error codes
+to some "common" ones (i.e. `std::errc`). When the number of error codes becomes
+large, using `switch` becomes unfeasable, and that's when `static_map` comes
+into play. For an example of usage of StaticViews in such a setting, see Niall
+Douglas'
+[ntkernel-error-category](https://github.com/ned14/ntkernel-error-category/tree/static-views-test).
+
+### GSoC project proposal
+
+Although the last GSoC lay some good foundation, some work still needs to be
+done before StaticViews may be considered for inclusion into Boost. As such, at
+least the following needs to be done:
+
+* Write benchmarks that _prove_ `static_map` to be faster than
+`std::unordered_map`.
+* Finish the documentation.
+* Add more tests.
+* Add a few more algorithms for working with views.
+
+### Potential project extensions
+
+* Currently, GCC is unable to compile some of StaticViews' code due to [this
+bug](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=71504). It would be nice to
+fix this as it would greatly improve the portability.
+* Seeing as Boost is in the process of transitioning to CMake, adding support
+for it to StaticViews seems like a good idea.
+* Adding more data structures like a `static_multimap`, `static_set`,
+`static_multiset` etc.
