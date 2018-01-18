@@ -70,6 +70,46 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 * compute algebraic expressions including + and *, += and *=. Matrix multiplication can be implemented with the most simple algorithm
 * fit in one header file
 * provides a test program which can measure its speed of execution for each examples provided
+## 2. Boost.Geometry 
+Potential mentors: Vissarion Fysikopoulos
+
+All projects requires knowledge of C++ template metaprogramming techniques. 
+
+### Background 
+
+Boost.Geometry part of collection of the Boost C++ Libraries, defines concepts, primitives and algorithms for solving geometry problems.
+
+See http://www.boost.org/libs/geometry
+
+### PROJECT 1. Similarity between geometries
+
+Implement algorithms for computing similarity between geometries. We start with linestrings and extend to rings or polygons depending on the student's performance. Standard measures are the Hausdorff distance, the Frechet distance and its variations---most notable the discrete Frechet distance. 
+
+The student will start by studying existing algorithms and implementations, implement a prototype with tests and benchmarks and finally integrate into Boost.Geometry.
+
+### PROJECT 2. Nearly antipodal points distance accuracy improvement
+
+Compute accurately the distance between two nearly antipodal points on the ellipsoid of revolution. Currently Boost.Geometry does not handle this case correctly. A solution is proposed in [1] as a solution of a so called astroid problem. It is also implemented in C++ in [2].
+
+ * [1] Karney - Algorithms for geodesics (https://arxiv.org/pdf/1109.4448.pdf)
+ * [2] http://geographiclib.sourceforge.net
+
+### Programming competency test 
+
+As mentioned above you may choose to either provide links to existing library you developed or take the competency test. In case of the latter the requirements are listed below.
+
+PROJECT 1.
+Implement an addition for Boost.Geometry that implements an algorithm that computes exactly the Frechet distance between two linestrings.
+
+PROJECT 2.
+Implement a library that provides:
+ 1. a representation of points on Earth's surface
+ 2. a function to compute the shortest distance between two given points
+ 3. a function LinestringPointInterpolation(L,f) that takes as parameters a linestring L and a double f between 0 and 1 and returns a point p interpolated along L, where f is the fraction of the length of L the point p is located.  
+
+In both cases the code should be as generic as possible and fit in one header file.
+
+Also provide main.cpp file that demonstrates the use of your code, i.e. (1) compute the Frechet distance between several linestrings (2) usage of distance function and comparison with distance functions in Boost.Geometry.
 
 # GSoC Projects which have been prearranged by students with mentors for 2018
 
