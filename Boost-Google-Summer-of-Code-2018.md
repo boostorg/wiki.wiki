@@ -94,6 +94,33 @@ Compute accurately the distance between two nearly antipodal points on the ellip
  * [1] Karney - Algorithms for geodesics (https://arxiv.org/pdf/1109.4448.pdf)
  * [2] http://geographiclib.sourceforge.net
 
+### PROJECT 3. R-tree serialization.
+
+The goal is to implement serialization of Boost.Geometry R-tree with Boost.Serialization library. It should be done in a form of optional extension, i.e. Boost.Geometry shouldn't depend on Boost.Serialization by default. The example result could look like this:
+
+    #include <boost/archive/binary_oarchive.hpp>
+    #include <boost/geometry.hpp>
+    #include <boost/geometry/index/rtree.hpp>
+    #include <boost/geometry/serialization/index/rtree.hpp>
+
+    int main() {
+        namespace bg = boost::geometry;
+        namespace bgi = bg::index; 
+        typedef bg::model::point<double, 2, bg::cs::cartesian> point_type;
+        typedef bg::model::box<point_type> box_type;
+
+        bgi::rtree<box_type, bgi::rstar<16> > rtree;
+
+        // fill rtree with data
+
+        std::ofstream file("serialized_rtree.bin",
+                           std::ios::binary | std::ios::trunc);
+        boost::archive::binary_oarchive archive(file);
+        archive << rtree;
+    }
+
+The project will require the student to understand parts of Boost.Geometry, in particular primitives and the internals of R-tree and the interface of Boost.Serialization library. 
+
 ### Programming competency test 
 
 As mentioned above you may choose to either provide links to existing library you developed or take the competency test. In case of the latter the requirements are listed below.
@@ -107,7 +134,15 @@ Implement a library that provides:
  2. a function to compute the shortest distance between two given points
  3. a function LinestringPointInterpolation(L,f) that takes as parameters a linestring L and a double f between 0 and 1 and returns a point p interpolated along L, where f is the fraction of the length of L the point p is located.  
 
-In both cases the code should be as generic as possible and fit in one header file.
+PROJECT 3 Implement an addition for Boost.Geometry that provides:
+
+ 1. serialization of Boost.Geometry models in arbitrary dimension:
+    - model::point, model::point_xy,
+    - model::box,
+    - model::segment.
+ 2. handling of errors related to saving and loading of incompatible types
+
+In all cases the code should be as generic as possible and fit in one header file.
 
 Also provide main.cpp file that demonstrates the use of your code, i.e. (1) compute the Frechet distance between several linestrings (2) usage of distance function and comparison with distance functions in Boost.Geometry.
 
