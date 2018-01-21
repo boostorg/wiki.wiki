@@ -52,7 +52,26 @@ All projects with Boost.uBLAS requires knowledge of C++11/14/17.
 ### Background
 uBLAS is a library for linear algebra and matrix computations. Using recursive templates, it allows the compiler to optimize any complex linear algebra expressions as if it were written by hand by the programmer. Basic classes are matrix and vector. The library has all the basic functionalities and a few standard algorithms. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning.
 
-### PROJECT 1 : Add Multicore and GPU computations to uBLAS
+### Project 1 : Add statistics and machine learning functions
+Boost.uBLAS has many basic functions for linear algebra but it lacks common algorithms in statistics and machine learning. The goal of this project is to lay out the fundation of uBLAS to support the programming of Machine Learning algorithms. More specifically, we are interested in implementing some fundamental components like:
+* basic stats functions: mean, median, standard deviation, variance, covariance, correlation
+* distributions with many sort of histograms
+* PCA, ICA and LDA factorizations
+* running stats: moving average, moving variance and anything else
+* K-means clustering algorithms
+* Gaussian Mixture Models algorithms
+* anything else the student can propose and have time to implement during the summer
+
+A knowledge of basic statistics and Machine Learning algorithm is required for this project, on top of excellent C++ skils of course
+
+### Project 2 : Add support for tensors
+Boost.uBLAS can deal with vectors and matrices but not tensors. Not yet. We want this feature. It's a hard project, highly experimental but it is a welcome feature in such a library.
+This will open the doors for Boost.uBLAS to be used in applications like neural networks and deep learning.
+It's a fundamental feature in those domains.
+
+The student needs to have good math skills on top of excellent C++ skills for this project.
+
+### Project 3 : Add Multicore and GPU computations to uBLAS
 The project description is simple: add support of multicore parallel and GPU computations to uBlas ! The realization is not straightforward though. Boost.uBlas is CPU only. If the compilers is able to vectorize, uBlas can take benefit of it. Here we want to extend Boost to the support of parallel architecture and GPU computations to enable it to do big data or deep learning computations.
 
 The student will have to first understand how ublas works and how it generates and optimizes code with the expression template mechanism and then start adding options to enable the use of Boost.Compute. Test will be done on multicore systems and graphics card or computers which support Boost.Compute (through OpenCL for example).
