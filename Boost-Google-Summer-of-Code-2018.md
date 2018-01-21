@@ -90,7 +90,7 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 * fit in one header file
 * provides a test program which can measure its speed of execution for each examples provided
 ## 2. Boost.Geometry 
-Potential mentors: Vissarion Fysikopoulos
+Potential mentors: Vissarion Fysikopoulos, Adam Wulkiewicz
 
 All projects requires knowledge of C++ template metaprogramming techniques. 
 
