@@ -247,6 +247,30 @@ Following the algorithms defined in Chapter 2 of [2] implement the following ope
 
 [3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
 
+## 5. New Astronomy Library
+
+Potential mentor: Vinícius dos Santos Oliveira
+
+### Background
+
+Even after so many years, C++ is not having a potential astronomical library which can cover major topics of astronomy. With this project, boost community can help astronomers to make complex astronomical calculations faster using C++. This library will have functionality aimed at professional and amateur astronomers, astrophysicists, but may be useful to anyone developing astronomy software. This library will help astronomers to analyse and gather information from observation data.
+
+### GSoC Project Proposal
+
+This library will provide some fundamental class required in astronomy. 
+* Basic astronomical functions
+* Classes for celestial coordinate system
+* Classes for light curves of variable stars
+* Documentation
+
+### Expansion of the library
+
+Functionalities mentioned below can be implemented
+* Various functionality for spectroscopy.
+* Read and plot catalogs from text files.
+* Astrometry
+* Photometry
+
 # GSoC Projects which have been prearranged by students with mentors for 2018
 
 ## 1. Bringing Boost.StaticViews to review-ready state.
@@ -305,27 +329,3 @@ fix this as it would greatly improve the portability.
 for it to StaticViews seems like a good idea.
 * Adding more data structures like a `static_multimap`, `static_set`,
 `static_multiset` etc.
-
-## 2. New Astronomy Library
-
-Potential mentor: Vinícius dos Santos Oliveira
-
-### Background
-
-Even after so many years, C++ is not having a potential astronomical library which can cover major topics of astronomy. With this project, boost community can help astronomers to make complex astronomical calculations faster using C++. This library will have functionality aimed at professional and amateur astronomers, astrophysicists, but may be useful to anyone developing astronomy software. This library will help astronomers to analyse and gather information from observation data.
-
-### GSoC Project Proposal
-
-This library will provide some fundamental class required in astronomy. 
-* Basic astronomical functions
-* Classes for celestial coordinate system
-* Classes for light curves of variable stars
-* Documentation
-
-### Expansion of the library
-
-Functionalities mentioned below can be implemented
-* Various functionality for spectroscopy.
-* Read and plot catalogs from text files.
-* Astrometry
-* Photometry
