@@ -240,6 +240,23 @@ Functionalities mentioned below can be implemented
 * Astrometry
 * Photometry
 
+## 5. Enhancing Boost.Intrusive
+
+Potential Mentor: Mohd Sharique, Rishabh Arora
+
+### Background
+
+This project aims at enhancing the Boost.Intrusive library, by adding complex data structures/containers/algorithms such as (but not limited to) Segment Tree, Suffix Tree, Zeta Function, Suffix array, Heavy Light Decomposition on Tree, Centroid Decomposition etc. The project responsibility involves implementing the above in accordance with codebase structure and building APIs on top of it, solving several different practical use-cases efficiently, and writing rigorous test suites for the same.
+
+### Programming Competency Test:
+Implement a small C++ library following below requirements with modern C++11/14/17 features:
+* Implement a generic Segment Tree (where merging at each node shouldn't be implemented for specific few operations, rather it should cover general case)
+* Use of expression templates & generic lambda is expected.
+* Fit in one header file. 
+* Test programs for ensuring accuracy, and performance benchmark tests against brute force solutions.
+
+
+
 # GSoC Projects which have been prearranged by students with mentors for 2018
 
 ## 1. Bringing Boost.StaticViews to review-ready state.
