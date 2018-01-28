@@ -215,39 +215,8 @@ During GSoC 2015, safe-float was partially implemented exploring different desig
 
 [6] ​http://sdavtaker.github.io/safefloat/doc/html/index.html
 
-## 4. Boost.Real
-Potential mentor: Damian Vicino
 
-### Background
-In 1936, Alan Turing introduced computable real numbers in his foundational paper ‘On Computable Numbers, with an Application to the Entscheidungsproblem’ [1]. He defines: ‘The computable numbers may be described briefly as the real numbers whose expressions as a decimal are calculable by finite means’. Different authors provided several equivalent definitions, for example, an alternative equivalent definition is 'a number is computable if there exists an algorithm to produce each digit of its decimal expansion and for any digit requested it finishes the execution successfully' [2]. 
-
-Around these ideas, a new area of applied mathematics was developed based on the theory of computable real numbers, called Computable Calculus [2]. In Computable Calculus, it is common to represent numbers using algorithms that can generate their digits and, define arithmetic functions that lazily operate them [2].
-
-Using this approach is possible to calculate solutions for arithmetic problems that require accurate results. For example, in the construction of generic Discrete Event Simulation timelines [3].
-
-### PROJECT 1. Boost.Real basic operators
-Following the algorithms defined in Chapter 2 of [2] implement the following operations between Reals, and Between Reals and Integers:
-- operator+
-- operator-
-- operator*
-- operator/
-- operator!=
-- operator<
-- operator=
-
-### Programming competency test
-- Write the Real type interface
-- Explain how to deal with real problems like identity equality, pi==pi2.
-- Explain how could you provide a "Small String Optimization"-like approach for Real numbers representation at compile time.
-
-### References
-[1] Alan Mathison Turing. [On computable numbers, with an application to the Entscheidungsproblem](http://l3d.cs.colorado.edu/~ctg/classes/lib/canon/turing-compnum.pdf). J. of Math, 58(345-363):5, 1936.
-
-[2] Oliver Aberth. [Computable Calculus. Academic Press, 2001](https://books.google.ca/books?id=sDp0enu9iEUC&pg=PR4&lpg=PR4&dq=computable+calculus+library&source=bl&ots=I7MBVJZhEw&sig=b3ajmVjm74AATu4XhOEoXRCSbWw&hl=en&sa=X&ved=0ahUKEwix1Mqfg-fYAhWi7YMKHcbzB2QQ6AEIVTAH#v=onepage&q&f=false).
-
-[3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
-
-## 5. New Astronomy Library
+## 4. New Astronomy Library
 
 Potential mentor: Vinícius dos Santos Oliveira
 
@@ -329,3 +298,35 @@ fix this as it would greatly improve the portability.
 for it to StaticViews seems like a good idea.
 * Adding more data structures like a `static_multimap`, `static_set`,
 `static_multiset` etc.
+
+## 2. Boost.Real
+Potential mentor: Damian Vicino
+
+### Background
+In 1936, Alan Turing introduced computable real numbers in his foundational paper ‘On Computable Numbers, with an Application to the Entscheidungsproblem’ [1]. He defines: ‘The computable numbers may be described briefly as the real numbers whose expressions as a decimal are calculable by finite means’. Different authors provided several equivalent definitions, for example, an alternative equivalent definition is 'a number is computable if there exists an algorithm to produce each digit of its decimal expansion and for any digit requested it finishes the execution successfully' [2]. 
+
+Around these ideas, a new area of applied mathematics was developed based on the theory of computable real numbers, called Computable Calculus [2]. In Computable Calculus, it is common to represent numbers using algorithms that can generate their digits and, define arithmetic functions that lazily operate them [2].
+
+Using this approach is possible to calculate solutions for arithmetic problems that require accurate results. For example, in the construction of generic Discrete Event Simulation timelines [3].
+
+### PROJECT 1. Boost.Real basic operators
+Following the algorithms defined in Chapter 2 of [2] implement the following operations between Reals, and Between Reals and Integers:
+- operator+
+- operator-
+- operator*
+- operator/
+- operator!=
+- operator<
+- operator=
+
+### Programming competency test
+- Write the Real type interface
+- Explain how to deal with real problems like identity equality, pi==pi2.
+- Explain how could you provide a "Small String Optimization"-like approach for Real numbers representation at compile time.
+
+### References
+[1] Alan Mathison Turing. [On computable numbers, with an application to the Entscheidungsproblem](http://l3d.cs.colorado.edu/~ctg/classes/lib/canon/turing-compnum.pdf). J. of Math, 58(345-363):5, 1936.
+
+[2] Oliver Aberth. [Computable Calculus. Academic Press, 2001](https://books.google.ca/books?id=sDp0enu9iEUC&pg=PR4&lpg=PR4&dq=computable+calculus+library&source=bl&ots=I7MBVJZhEw&sig=b3ajmVjm74AATu4XhOEoXRCSbWw&hl=en&sa=X&ved=0ahUKEwix1Mqfg-fYAhWi7YMKHcbzB2QQ6AEIVTAH#v=onepage&q&f=false).
+
+[3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
