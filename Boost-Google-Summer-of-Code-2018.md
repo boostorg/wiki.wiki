@@ -240,20 +240,20 @@ Functionalities mentioned below can be implemented
 * Astrometry
 * Photometry
 
-## 5. Enhancing Boost.Intrusive
+## 5. Enhancing Boost.Intrusive Library
 
-Potential Mentor: Mohd Sharique, Rishabh Arora
+Potential Mentor: Rishabh Arora
 
 ### Background
 
-This project aims at enhancing the Boost.Intrusive library, by adding complex data structures/containers/algorithms such as (but not limited to) Segment Tree, Suffix Tree, Zeta Function, Suffix array, Heavy Light Decomposition on Tree, Centroid Decomposition etc. The project responsibility involves implementing the above in accordance with codebase structure and building APIs on top of it, solving several different practical use-cases efficiently, and writing rigorous test suites for the same.
+This project aims at enhancing the Boost.Intrusive library, by adding complex data structures/containers/algorithms such as Segment Tree, Fenwik Tree, Suffix-Tree and Suffix-Automata, a generic Graph data structure (other suggestions are welcome) and various algorithms atop it like Heavy-Light Decomposition, Centroid Decomposition etc. The project involves implementing the above in accordance with the Boost.Intrusive codebase and building APIs on top of it, solving several different practical use-cases efficiently and writing rigorous test suites for them.
 
 ### Programming Competency Test:
-Implement a small C++ library following below requirements with modern C++11/14/17 features:
-* Implement a generic Segment Tree (where merging at each node shouldn't be implemented for specific few operations, rather it should cover general case)
-* Use of expression templates & generic lambda is expected.
-* Fit in one header file. 
-* Test programs for ensuring accuracy, and performance benchmark tests against brute force solutions.
+Implement a small C++ library (a mini version of the proposed project) using C++ 11/14/17. The details of the library are as follows:  
+* Implement a generic Segment Tree (where merging at each node should cover a general case and not specific to certain operations)
+* Use of expression templates & generic lambda is expected
+* Fit in a single header file.
+* Test programs for ensuring accuracy and performance benchmark tests against various type of solutions (brute-force, recursive, iterative)
 
 
 
