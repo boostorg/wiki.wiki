@@ -45,7 +45,7 @@ Students may find examining past GSoC source code and commit histories of use.
 **To any potential mentors, please add your projects here**
 
 ## 1. Boost.uBLAS: linear algebra and matrix computations
-Potential mentor: David Bellot
+Potential mentor: David Bellot, Mohd Sharique
 
 All projects with Boost.uBLAS requires knowledge of C++11/14/17.
 
