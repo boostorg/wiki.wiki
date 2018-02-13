@@ -243,6 +243,7 @@ Functionalities mentioned below can be implemented
 ## 5. Enhancing Boost.Intrusive Library
 
 Potential Mentor: Rishabh Arora
+E-mail: rishabharora1997@gmail.com 
 
 ### Background
 
