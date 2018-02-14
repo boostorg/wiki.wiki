@@ -28,7 +28,7 @@ These are the boilerplate messages that are posted to the Boost developers list 
 
 To be posted one week before branches/release closes for new libraries:
 
-> One week from today master will close for commits of new libraries.
+> One week from today master will closed for new libraries and breaking changes.
 > 
 > Thanks,
 > 
