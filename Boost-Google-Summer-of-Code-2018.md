@@ -55,7 +55,7 @@ uBLAS is a library for linear algebra and matrix computations. Using recursive t
 ### Project 1 : Add statistics and machine learning functions
 Boost.uBLAS has many basic functions for linear algebra but it lacks common algorithms in statistics and machine learning. The goal of this project is to lay out the fundation of uBLAS to support the programming of Machine Learning algorithms. More specifically, we are interested in implementing some fundamental components like:
 * basic stats functions: mean, median, standard deviation, variance, covariance, correlation
-* distributions with many sort of histograms
+* many sort ofdistributions like histograms, etc...
 * PCA, ICA and LDA factorizations
 * running stats: moving average, moving variance and anything else
 * K-means clustering algorithms
