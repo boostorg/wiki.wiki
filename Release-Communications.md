@@ -34,10 +34,24 @@ To be posted one week before branches/release closes for new libraries:
 > 
 > -- The Boost Release Team
 
-### [release] n.nn.n closed for major changes
+### [release] n.nn.n closed for new libraries and breaking changes
 
 > The master branch is now closed for new libraries and breaking
 > changes, and will be closing for major changes in a week and
+> closed for the beta in two weeks.
+> 
+> Also, if you're ready, you can also add your libraries' changes to the
+> release notes at:
+> 
+> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
+> 
+> Thanks,
+> 
+> -- The Boost Release Team
+
+### [release] n.nn.n closed for major changes
+
+> The master branch is now closed for major changes in a week and
 > closed for the beta in two weeks.
 > 
 > Also, if you're ready, you can also add your libraries' changes to the
