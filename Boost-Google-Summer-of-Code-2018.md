@@ -262,7 +262,7 @@ Implement a small C++ library (a mini version of the proposed project) using C++
 
 ## 1. Bringing Boost.StaticViews to review-ready state.
 
-Potential mentors: __Please, someone fill your name in here!__
+Potential mentors: Darren Garvey
 
 ### Background
 
