@@ -256,7 +256,7 @@ Implement a small C++ library (a mini version of the proposed project) using C++
 * Fit in a single header file.
 * Test programs for ensuring accuracy and performance benchmark tests against various type of solutions (brute-force, recursive, iterative)
 
-## 5. Modernize Boost.Python
+## 6. Modernize Boost.Python
 
 Potential Mentor: Stefan Seefeld 
 
