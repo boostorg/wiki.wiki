@@ -256,6 +256,17 @@ Implement a small C++ library (a mini version of the proposed project) using C++
 * Fit in a single header file.
 * Test programs for ensuring accuracy and performance benchmark tests against various type of solutions (brute-force, recursive, iterative)
 
+## 5. Modernize Boost.Python
+
+Potential Mentor: Stefan Seefeld 
+
+### Background
+
+the Boost.Python project is one of the oldest Boost components. Since its initial development there have been important additions to C++ as well as Python. That, unfortunately, isn't reflected in Boost.Python, which hasn't received as much attention in recent years as it should. Aa central goal of a GSoC Boost.Python project might thus be a modernization of the Boost.Python codebase, including additional support for newer language (and standard library) features, as well as work on open issues.
+
+### Programming Competency Test:
+
+Write code to add C++ bindings to a previously unsupported Python built-in type (e.g., `set`), including a simple test for it.
 
 
 # GSoC Projects which have been prearranged by students with mentors for 2018
