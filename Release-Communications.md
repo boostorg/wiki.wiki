@@ -97,8 +97,7 @@ To be posted to boost@lists.boost.org, boost-users@lists.boost.org
 > 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.zip
 > 
 > For details of what's in the release, see
-> \<http://www.boost.org/users/history/version_n_nn_n.html>. Note that the links to files
-> on this web page are for the final release - use the link above to get the beta files.
+> \<http://www.boost.org/users/history/version_n_nn_n.html>.
 > 
 > Please download the beta, give it a try, and report any problems you encounter.
 > 
