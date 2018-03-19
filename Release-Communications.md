@@ -4,7 +4,7 @@
 
 ### [release] n.nn.n open for merging
 
-To be posted at the beginning of each release cycle when branches/release opens for commits:
+To be posted to boost@lists.boost.org at the beginning of each release cycle when branches/release opens for commits:
 
 > The master branch is open for merging all stable changes from develop, including bug fixes
 > and major upgrades to existing libraries. Breaking changes should be coordinated via the
@@ -26,7 +26,7 @@ These are the boilerplate messages that are posted to the Boost developers list 
 
 ### [release] n.nn.n deadline for new libraries approaching
 
-To be posted one week before branches/release closes for new libraries:
+To be posted to boost@lists.boost.org one week before branches/release closes for new libraries:
 
 > One week from today master will closed for new libraries and breaking changes.
 > 
@@ -35,6 +35,8 @@ To be posted one week before branches/release closes for new libraries:
 > -- The Boost Release Team
 
 ### [release] n.nn.n closed for new libraries and breaking changes
+
+To be posted to boost@lists.boost.org
 
 > The master branch is now closed for new libraries and breaking
 > changes, and will be closing for major changes in a week and
@@ -51,6 +53,8 @@ To be posted one week before branches/release closes for new libraries:
 
 ### [release] n.nn.n closed for major changes
 
+To be posted to boost@lists.boost.org
+
 > The master branch is now closed for major changes and will be closed
 > for the beta in a week.
 > 
@@ -62,8 +66,9 @@ To be posted one week before branches/release closes for new libraries:
 > 
 > -- The Boost Release Team
 
-
 ### [release] n.nn.n closed for Beta
+
+To be posted to boost@lists.boost.org
 
 > The master branch is now closed for all changes except by permission
 > for the Beta release.
@@ -77,6 +82,8 @@ To be posted one week before branches/release closes for new libraries:
 > -- The Boost Release Team
 
 ### [release] Boost n.nn.n Beta n
+
+To be posted to boost@lists.boost.org, boost-users@lists.boost.org
 
 > Boost release n.nn.n beta n is now available at:
 > 
@@ -101,11 +108,15 @@ To be posted one week before branches/release closes for new libraries:
 
 ### [release] n.nn.n post-beta merges
 
+To be posted to boost@lists.boost.org
+
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
 > \<https://github.com/boostorg/boost/wiki/Release-Beta-Merge-Policy>
 
 ### [release] Boost n.nn.n Release Candidate N
+
+To be posted to boost@lists.boost.org
 
 > The release candidates for the n.nn.n release are now available at:
 > 
@@ -122,8 +133,9 @@ To be posted one week before branches/release closes for new libraries:
 > the candidate of your choice and give building it a try. Please report
 > both success and failure, and anything else that is noteworthy.
 
-
 ### [release] Boost n.nn.n
+
+To be posted to boost@lists.boost.org, boost-users@lists.boost.org, boost-announce@lists.boost.org
 
 > Release n.nn.n of the Boost C++ Libraries is now available.
 > 
