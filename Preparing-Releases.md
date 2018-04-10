@@ -23,12 +23,10 @@ This obviously is far from ideal, it would be better to fix the json upload.
 
 ## Upload to bintray
 
-When creating the first release candidate:
-
 * Go to https://bintray.com and sign in.
 * Go to https://bintray.com/boostorg/beta/boost or https://bintray.com/boostorg/release/boost
 * Click  'New Version'
-* Enter something like `1.66.0.beta.1` or `1.66.0`
+* Enter something like `1.66.0.beta.1.rc1` or `1.66.0` (we didn't use to create separate versions for release candidates, but I think it's a good idea to, also makes it easy to delete the release candidates later if desired).
 
 For all release candidates or releases:
 
