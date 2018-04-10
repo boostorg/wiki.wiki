@@ -34,6 +34,7 @@ For all release candidates or releases:
 * Click 'upload files'
 * Upload tarballs + json files - I've occasionally had trouble uploading all files at once, so it might be best to upload the large files separately.
 * Enter a path like: `1.66.0.beta.1/source` or `1.66.0/source` (we haven't been using separate paths for release candidates, I worry that it might break something if we change)
+* Click on 'Save Changes' - note that this can be slow to respond when there are large files, and there's little feedback, but there's usually something you can see on the browser e.g. on Chrome the 'stop' button appears rather the reload button, and at the bottom of the page it says 'Waiting for bintray.com...'.
 * Publish files once ready.
 * If necessary, also publish binary releases.
 
