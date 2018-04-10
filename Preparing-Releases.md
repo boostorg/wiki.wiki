@@ -2,11 +2,13 @@
 
 In release tools:
 
-    mkdir files
-    cd files
+    mkdir files-1.66.0.b1.rc1
+    cd files-1.66.0.b1.rc1
     ../download_snaphot.sh 1_66_0 _b1_rc1
 
-Fake up json files if necessary
+(The directory is just for local organisation, you can handle it differently)
+
+Often, one of the json files fails to upload. It's possible that the script (`ci_boost_release.py`) can be tweaked to avoid this. So I modified the script a little so that it doesn't die when the json file is missing, but that also means that the tarball's signature hasn't been checked. So I check it's okay and then fake the json file (not very secure!).
 
 ## Upload to bintray
 
