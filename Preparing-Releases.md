@@ -49,6 +49,8 @@ ssh into server
     cd var/data/repos/website
     git diff
 
+Sometimes this fails with the exception `Unable to find file to download`, this means that the file isn't in the location the script expects (e.g. the script checks in beta for the release candidates, but we usually put them in beta). Can pass the URL to web interface in the second parameter, e.g. `./release-from-bintray 1.67.0.rc1 https://bintray.com/boostorg/release/boost/1.67.0.rc1`. The logic for finding the correct directory is in `boost-tasks/src/BoostTasks/BinTrayCache.php`, in the function `fetchDetails`.
+
 'release-from-bintray' should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website.
 
