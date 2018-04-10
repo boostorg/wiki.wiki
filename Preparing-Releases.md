@@ -10,6 +10,17 @@ In release tools:
 
 Often, one of the json files fails to upload. It's possible that the script (`ci_boost_release.py`) can be tweaked to avoid this. So I modified the script a little so that it doesn't die when the json file is missing, but that also means that the tarball's signature hasn't been checked. So I check it's okay and then fake the json file (not very secure!).
 
+For 1.67.0.rc1, I was missing the tar.gz.json file, this is how I handled it:
+
+* Get the sha256 sum from the bintray api at https://api.bintray.com/packages/boostorg/master/snapshot/files
+* Check it's the same as the local sum, using 'sha256sum.exe boost_1_67_0_rc1.tar.gz`
+* Copy the json file from another file 'cp boost_1_67_0_rc1.tar.bz2.json boost_1_67_0_rc1.tar.gz.json`
+* Edit `boost_1_67_0_rc1.tar.gz.json`, changing the sha256 hash, and the filename
+* Double check that all the json files are correct (e.g. carefully check that the filename and sha256 values are correct in the output of `sha256sum boost_1_67_0_rc1.* && tail -vn +1 boost_1_67_0_rc1.*.json`).
+* For further confirmation, unzip the two files with the same line endings and use `diff -r` to check they're identical (if the json upload failed for both, probably best to rerun the snapshot build in circleci).
+
+This obviously is far from ideal, it would be better to fix the json upload.
+
 ## Upload to bintray
 
 When creating the first release candidate:
