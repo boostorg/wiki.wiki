@@ -17,7 +17,7 @@ For 1.67.0.rc1, I was missing the tar.gz.json file, this is how I handled it:
 * Copy the json file from another file 'cp boost_1_67_0_rc1.tar.bz2.json boost_1_67_0_rc1.tar.gz.json`
 * Edit `boost_1_67_0_rc1.tar.gz.json`, changing the sha256 hash, and the filename
 * Double check that all the json files are correct (e.g. carefully check that the filename and sha256 values are correct in the output of `sha256sum boost_1_67_0_rc1.* && tail -vn +1 boost_1_67_0_rc1.*.json`).
-* For further confirmation, unzip the two files with the same line endings and use `diff -r` to check they're identical (if the json upload failed for both, probably best to rerun the snapshot build in circleci).
+* For further confirmation, unzip the two files with the same line endings and use `diff -r` to check they're identical (if the json upload failed for both, probably best to rerun the snapshot build in circleci). This can be done as the files are uploading.
 
 This obviously is far from ideal, it would be better to fix the json upload.
 
