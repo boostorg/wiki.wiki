@@ -33,7 +33,7 @@ For all release candidates or releases:
 * Go to version page
 * Click 'upload files'
 * Upload tarballs + json files - possibly only one big file at a time, I had trouble uploading all at once.
-* Use path like: `1.66.0.beta.1/source` or `1.66.0/source`
+* Use path like: `1.66.0.beta.1/source` or `1.66.0/source` (we haven't been using separate paths for release candidates, I worry that it might break something if we change)
 * Publish files once ready.
 * If necessary, also publish binary releases.
 
