@@ -67,7 +67,7 @@ git submodule update --init # Check out all the modules
 cd libs/accumalators
 ```
 
-The b2 headers step creates the boost sub-directory hierarchy and populates it with links to the headers in the include sub-directories of the individual projects.
+**NOTE:** Following Boost modularization and move to Git, header files were moved to their corresponding libraries, into an `include` subdirectory. For example, the header files of Boost.Filesystem are now in `/libs/filesystem/include`. For compatibility, `/boost` sub-directory is now a "virtual" directory, *containing links to the headers*. The command `b2 headers` creates or recreates the contents of this `/boost` directory.
 
 # Experimenting
 
