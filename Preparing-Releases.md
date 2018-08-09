@@ -75,7 +75,7 @@ Tag the release in git. Make sure the correct versions of the super project and 
     git push origin boost-1.68.0
     git submodule foreach 'git push origin boost-1.68.0'
 
-After checking that the documentation is on the website, run 'site-tools/set-release-status.php 1.66.0.beta1'
+After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.66.0.beta1`
 
 ## Email mailing list
 
