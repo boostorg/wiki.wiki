@@ -66,8 +66,15 @@ TODO: `release-from-bintray` expected the release candidate to be in the beta pa
 TODO: Very minor bug, when releasing a library, a historical entry is left for the beta, as it has a different value for `boost-version`. Works fine though.
 
 ## For beta/full release - set as released on website
-
 Don't do this for release candidates.
+
+Tag the release in git. Make sure the correct versions of the super project and submodules are checked out, and then do something like:
+
+    git tag boost-1.68.0
+    git submodule foreach 'git tag boost-1.68.0'
+    git push origin boost-1.68.0
+    git submodule foreach 'git push origin boost-1.68.0'
+
 After checking that the documentation is on the website, run 'site-tools/set-release-status.php 1.66.0.beta1'
 
 ## Email mailing list
