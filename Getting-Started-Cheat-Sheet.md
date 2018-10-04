@@ -1,5 +1,3 @@
-Getting Started Cheat Sheet
-
 * [Background](#background)
 * [List of Steps](#list-of-steps)
 * [Summary of Steps](#summary-of-steps)
@@ -22,10 +20,12 @@ Rembember our example library is date_time.  You will need to replace this with 
   * This checks out a full copy of the Boost super project.  You won't be able to make any push requests against this!
 * Create a fork for the library you are intending to edit.
 * `cd boost`
-* In project-config.jam, set the libraries = line to read libraries = --with-date_time ;
-	* The date_time has no dependencies, so we are telling the Boost build system that it only needs to do a minimal build.  If the library you select has other dependencies you will need to include them.  Or you can just leave the line alone to have the entire Boost system build.
+* `git submodule update --init`
+  * This checks out all the modules
 * `./bootstrap.sh`
-	* Run the Boost bootstrap command.  The above is the linux version of the command.  This sets everything up and builds `b2` which is the program used to build Boost.
+  * Run the Boost bootstrap command.  The above is the linux version of the command.  This sets everything up and builds `b2` which is the program used to build Boost.
+* In project-config.jam, set the line `libraries =` to `libraries = --with-date_time`
+  * The date_time has no dependencies, so we are telling the Boost build system that it only needs to do a minimal build.  If the library you select has other dependencies you will need to include them.  Or you can just leave the line alone to have the entire Boost system build.
 * `cd libs`
 	* Go down into the boost/libs folder.
 * `rm -rf date_time`
@@ -50,8 +50,9 @@ Rembember our example library is date_time.  You will need to replace this with 
 * `git clone https://github.com/boostorg/boost.git`
 * Create a fork for the library you are intending to edit.
 * `cd boost`
-* In project-config.jam, set the libraries = line to read libraries = --with-date_time ;
+* `git submodule update --init`
 * `./bootstrap.sh`
+* In project-config.jam, set the line `libraries =` to `libraries = --with-date_time`
 * `cd libs`
 * `rm -rf date_time`
 * `git clone https://github.com/YOUR\_GIT\_NAME/date_time.git`
