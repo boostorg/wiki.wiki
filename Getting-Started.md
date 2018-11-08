@@ -44,8 +44,8 @@ From the command line on Windows:
 git clone --recursive https://github.com/boostorg/boost.git
 cd boost
 git checkout develop # or whatever branch you want to use
-.\bootstrap
-.\b2 headers
+./bootstrap.sh
+./b2 headers
 ```
 
 (Note: If you plan to build on Windows from the [Cygwin](http://www.cygwin.com/) bash shell or from [MinGW](http://mingw.org/)'s MSYS, you should follow the instructions for POSIX-like systems.)
