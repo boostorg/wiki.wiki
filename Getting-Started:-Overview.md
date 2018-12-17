@@ -1,7 +1,7 @@
 # Prerequisites
 
 * A C++ compiler installed.
-* A recent release of the Git command line client installed. See [Getting Started with Git](Getting-Started-With-Git) for Git version requirements and information about command line clients. 
+* A recent release of the Git command line client installed. See [Getting Started with Git](Getting-Started%3A-Using-Git) for Git version requirements and information about command line clients. 
 
 If you haven't done so already, set up your git configuration:
 ```
