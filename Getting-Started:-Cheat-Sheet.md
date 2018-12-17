@@ -7,7 +7,7 @@ This is a quick primer giving the minimal steps for making changes to a Boost li
 
 The intended audience for this page is for those that are are newish to Boost, have a desire to make changes to one of the libraries, but are unsure of the steps.
 
-You should at least be familiar with git.  If you are new to git, then you should checkout [Getting Started With Git](https://github.com/boostorg/boost/wiki/Getting-Started-With-Git).  Another good starting reference is the Boost [Getting Started](https://github.com/boostorg/boost/wiki/Getting-Started).  That guide gives a number of prerequisites, which are also needed here.  In addition it provides more details than this page provides.
+You should at least be familiar with git.  If you are new to git, then you should checkout [Getting Started With Git](Getting-Started%3A-Using-Git).  Another good starting reference is the Boost [Getting Started](Getting-Started%3A-Overview).  That guide gives a number of prerequisites, which are also needed here.  In addition it provides more details than this page provides.
 
 In this guide, we use use the date_time library as the example.
 
