@@ -6,6 +6,7 @@
     * [Using Git](./Getting-Started%3A-Using-Git)
     * [Working With Boost Documentation](./Getting-Started%3A-Working-With-Boost-Documentation)
   * Guidelines
+    * [Warnings](Guidelines%3A-Warnings)
   * Google Summer of Code
     * [2018](./Google-Summer-of-Code%3A-2018)
   * Releases
