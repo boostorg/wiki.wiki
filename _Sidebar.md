@@ -1,3 +1,4 @@
+![logo](images/boost.png)
 
   * [Home](./Home)
   * Getting Started
