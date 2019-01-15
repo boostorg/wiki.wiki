@@ -28,6 +28,14 @@ Boost aims to avoid warnings messages as far as is reasonably practicable,
 even when compiled with the highest and most pedantic warning level,
 avoiding vendor specific extensions if possible.
 
+# What Boost Library Authors should do.
+
+Boost Library Authors should try to compile their library on at least two of the major platforms at the highest warning level (choosing the warnings-as-errors option will ensure that no warnings go unnoticed). Authors should examine all warnings and decide if it is reasonably practicable to avoid, eliminate, supress, or at least comment on the warnings.
+
+Some rationale and much detailed how-to guidance is given below.
+
+# Discussion
+
 Warnings often indicate real problems.  Sometimes they only manifest
 on a particular platform, revealing a portability issue.  Sometimes
 they indicate that the code doesn't account for a runtime condition,
@@ -78,7 +86,8 @@ and [MSVC](https://docs.microsoft.com/en-us/cpp/preprocessor/warning?view=vs-201
 // Report warning 4164 as an error.
 #pragma warning( error : 164 ).
 ```
-
+If you are using b2/bjam, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce warnings-as-errors portably with the feature
+``` <warnings-as-errors>=on (default off)```.
 
 ### Reasons to eliminate or suppress warnings: ###
 
@@ -98,9 +107,11 @@ with a blizzard of warnings from Boost libraries.
 7  To document that warnings have been considered by the library author or maintainer
 and are considered not a significant risk.
 
-8  For Boost, making the suppression local is more important than only suppressing a specific warning.
+8 To aid those working with rigorous coding standards like [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) to use Boost libraries.
 
-**What to do**
+9  For Boost, keeping warning suppression local is more important than just suppressing a specific warning.
+
+# What to do - detailed suggestions and notes.
 
 1  Test compilation with the most pedantic setting for the compiler, and non-debug mode.
 
@@ -203,7 +214,6 @@ LinkTool.LinkIncremental = linkIncrementalNo; // add
 CLTool.WarningLevel = WarningLevel_4; // change from 3 to 4 to making the default warning level 4
 
 ```
-
 
 **For GCC** the highest warning level means -Wall -pedantic
 
