@@ -50,7 +50,7 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 * fit in one header file
 * provides a test program which can measure its speed of execution for each examples provided
 
-# [Boost.Astronomy](https://github.com/BoostGSoC18/astronomy/tree/develop)
+## [Boost.Astronomy](https://github.com/BoostGSoC18/astronomy/tree/develop)
 
 Potential mentor:
 
