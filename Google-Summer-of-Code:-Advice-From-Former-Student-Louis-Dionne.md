@@ -54,7 +54,7 @@ If you're willing to give it all you've got, then I'd say don't think any more a
 
 _Good luck!_
 
-~**Louis Dionne**
+~[Louis Dionne](https://github.com/ldionne)
 
 P.S.:
 You might also want to consider applying to the [student/volunteer program for the C++Now](http://cppnow.org/student_vol_program/) conference.
