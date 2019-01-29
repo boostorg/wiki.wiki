@@ -12,7 +12,7 @@ After many extremely successful years of GSoC at Boost during which even some of
 3. After as an absolute minimum reading all posts tagged **[gsoc19]**, students should write a well researched and intelligent message with **[gsoc19]** at the front of the subject line to that developer's mailing list seeking a mentor, and be as flexible as possible in finding a topic that both they and the mentor is interested in upon which to base a GSoC project proposal text to be submitted to Google.
 As a general rule, a well written and researched proposal to extend or improve an existing mature Boost library is likely to be much better received than student originated ideas for new libraries or facilities.
 
-4. Once a potential mentor and project idea is found, the student must write a project proposal which should follow [this submission template](https://svn.boost.org/trac10/wiki/SoCSubmissionTemplate).
+4. Once a potential mentor and project idea is found, the student must write a project proposal which should follow [[Google Summer of Code: Idea Template]].
 
 Potential mentors may add pre-canned project ideas with programming competency tests to this page below as GSoC approaches. These may prove useful in starting a discussion with potential mentor(s) whom the student should approach directly.
 
