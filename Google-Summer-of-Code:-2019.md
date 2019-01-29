@@ -17,7 +17,10 @@ More details can be found [here](https://github.com/boostorg/gil/wiki/GSoC-2019#
 ### Project 2 :
 
 ### Programming competency test
-Implement a simple convolution filter and show its use in a test application to detect edges in a grayscale input image.
+
+Using latest Boost.GIL, implement a simple convolution filter and show its use in a test application to detect edges in a grayscale input image.
+
+Alternatively, choose a _simple_ algorithm from any topic of _image processing_, preferably related to your interests regarding the GSoC project, and propose its implementation using latest Boost.GIL.
 
 ## [Boost.Python](http://boostorg.github.io/python): C++ - Python integration
 Potential mentor: Stefan Seefeld
