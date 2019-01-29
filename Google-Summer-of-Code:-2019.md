@@ -12,6 +12,8 @@ Potential mentor: Stefan Seefeld
 All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
 
 ### Project 1 :
+Boost.GIL provides core features for images. But at the current point, it does not have a lot of mainstream image processing algorithms which are used regularly. Here I am proposing to implement different image processing algorithms for Boost.GIL by using existing features of the GIL or using its extensions.
+More details can be found [here](https://github.com/boostorg/gil/wiki/GSoC-2019#proposal-submitted-by-miral-shah).
 ### Project 2 :
 
 ### Programming competency test
