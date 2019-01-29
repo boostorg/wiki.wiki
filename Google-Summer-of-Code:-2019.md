@@ -6,8 +6,31 @@ Students may find examining past GSoC source code and commit histories of use.
 # Suggested GSoC project proposals
 **To any potential mentors, please add your projects here**
 
-## 1. Boost.uBLAS: linear algebra and matrix computations
-Potential mentor: David Bellot
+## [Boost.GIL](http://boostorg.github.io/gil): Generic Image Library
+Potential mentor: Stefan Seefeld
+
+All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
+
+### Project 1 :
+### Project 2 :
+
+### Programming competency test
+Implement a simple convolution filter and show its use in a test application to detect edges in a grayscale input image.
+
+## [Boost.Python](http://boostorg.github.io/python): C++ - Python integration
+Potential mentor: Stefan Seefeld
+
+All projects with Boost.Python require knowledge of Python and C++(11).
+
+### Project 1 :
+### Project 2 :
+
+### Programming competency test
+Implement a C++ interface for Python's `set` type and demonstrate its use in a Boost.Python test.
+
+
+## [Boost.uBLAS](https://www.boost.org/doc/libs/1_69_0/libs/numeric/ublas/doc/index.html): linear algebra and matrix computations
+Potential mentor: David Bellot, Stefan Seefeld
 
 All projects with Boost.uBLAS requires knowledge of C++11/14/17.
 
