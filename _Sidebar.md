@@ -10,6 +10,7 @@
     * [Warnings](Guidelines%3A-Warnings)
   * Google Summer of Code
     * [Overview](./Google-Summer-of-Code%3A-Overview)
+    * [Submission Template](./Google-Summer-of-Code%3A-Submission-Template)
     * [2019](./Google-Summer-of-Code%3A-2019)
     * [2018](./Google-Summer-of-Code%3A-2018)
   * Releases
