@@ -49,3 +49,17 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 * compute algebraic expressions including + and *, += and *=. Matrix multiplication can be implemented with the most simple algorithm
 * fit in one header file
 * provides a test program which can measure its speed of execution for each examples provided
+
+# [Boost.Astronomy](https://github.com/BoostGSoC18/astronomy/tree/develop)
+
+Potential mentor:
+
+### Background
+Development of this library started in GSoC 2018. This library target to provide multiple features for astronomy at a place. At his point, it aims to provide support for the astronomical coordinate system and FITS file. At this point, it has the base coordinate system and reading FITS' primary data unit and image extension reading developed.
+
+### Project
+Integration of Boost::geometry and Boost::units is not supported and without using units scientific calculations are not error proof. As a result, current coordinate systems can not be used with large projects as there are high possibilities of error. So this year in this project one task will be to implement Boost::unit with Boost::astronomy::coordinate to provide a robust astronomical coordinate system. Also new transformation classes for coordinate system for conversions from one to another.
+
+Apart from this completing the remaining parser for the FITS to read complete file including all types of extensions would be another task in this project. 
+
+In the end, the target of this project would be to Make this library ready for its first release with the fully functional coordinate system and FITS file handling with documentation.
