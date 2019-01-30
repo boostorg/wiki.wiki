@@ -55,7 +55,7 @@ Implement a small library in C++ using expression templates and modern C++11/14/
 
 ## [Boost.Astronomy](https://github.com/BoostGSoC18/astronomy/tree/develop)
 
-Potential mentor:
+Potential mentor: Ruchika Joshi
 
 ### Background
 Development of this library started in GSoC 2018. This library target to provide multiple features for astronomy at a place. At his point, it aims to provide support for the astronomical coordinate system and FITS file. At this point, it has the base coordinate system and reading FITS' primary data unit and image extension reading developed.
