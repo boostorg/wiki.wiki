@@ -66,3 +66,54 @@ Integration of Boost::geometry and Boost::units is not supported and without usi
 Apart from this completing the remaining parser for the FITS to read complete file including all types of extensions would be another task in this project. 
 
 In the end, the target of this project would be to Make this library ready for its first release with the fully functional coordinate system and FITS file handling with documentation.
+
+
+## Boost.SafeFloat
+Potential mentor: Damian Vicino
+
+Float arithmetic operations in C++ are NOT guaranteed to yield a correct mathematical result. For instance, the overflow on addition operation may produce an infinite value when using float. SafeFloat proposes implementing a drop-in replacement for floating point numeric data types guaranteeing that, when used in expressions in a C++ program, no incorrect arithmetic results will be produced without developer awareness.
+
+In addition to the arithmetic problems, some others can result in security concerns related to usage of floating point. In these regards, the CERT Division of Software Engineering Institute at Carnegie Mellon University publishes guidelines for Secure Programming when using FP datatypes [1].
+
+A survey of arithmetic problems was written by David Goldberg in 1991 [2]. And the limitations of Intel architecture for implementing floating point are described in the IA-32 [3] and x87 [4] manuals.
+
+Problems with floating-point can be categorised in:
+* Domain/Pole/Range errors
+* Approximation errors and narrowing on casting
+* Unexpected input (e.g. reading a NaN from a stream when expecting a number)
+* Ill defined (e.g. initialise or read as input “0.1”)
+* Unexpected operation results (e.g. undetected denormalisation, rounding, underflow, overflow to infinity or NaN operands)
+
+Since C++11 standard [5], a mechanism is provided for access to the floating point environment, giving the possibility of tackle the problem efficiently in a platform independent way. Using the floating-point environment, most problems can be detected by introducing multiple lines of code after each operation for checking flags. Requiring the programmer to write down all these checks in every place a floating point operation is executed is error-prone (but would be required for safe execution of the math).
+
+In general, the problems mentioned lead to obscure and hard to detect bugs for the non-expert in numerical methods. However, some algorithms are designed taking in account approximations and errors to happen and could be silently discarded. Thus, our approach in safe-float is allowing the declaration of concerns to be considered for each declared variable (e.g. we can define safe_float<float, check_division_by_zero> which only checks for division by zero problems).
+
+### PROJECT 1. Bringing Boost.SafeFloat  to review-ready state.
+
+During GSoC 2015, safe-float was partially implemented exploring different designs. Now, with a stable design, we want to focus in finishing up the details to start the review process.
+
+* Implement new policies for cast and error handling of the data type.
+* Implement SafeFloat literals for IEEE754 standard compliance.
+* Extend the test suite.
+* Define Concepts were required.
+* Check correct exception guarantees are implemented.
+* Extend current documentation [6].
+
+### Programming competency test
+
+* Define a user defined literal assignable to float that fails compilation when the value provided cannot be expressed as an positive integer power of 0.5 (e.g. 0.5, 0.25, 0.125).
+* Provide a function receiving an integer (X) and a tuple (std::tuple<type1, type2, type3…>) into a tuple of vectors (std::tuple<std::vector<type1>,std::vector<type2>, std::vector<type3>, …> where each vector has X elements of each originally received in each tuple_element. E.g. for X=2 and the tuple {1, 1.0, ‘a’} , the result type is std::tuple<std::vector<int>, std::vector<double>, std::vector<char>> and the values are: {{1, 1},{1.0, 1.0},{‘a’, ‘a’}}
+* Provide a template function “get_vector”, similar to std::get, that given the type X as parameter, returns editable access to the vector of type X in a tuple of vectors.
+
+### References
+[1] SEI CERT. The CERT C++ secure coding standard. Pearson Education, 2008.
+
+[2] Goldberg, David. "What every computer scientist should know about floating-point arithmetic." ACM Computing Surveys (CSUR) 23.1 (1991): 5-48.
+
+[3] Intel® 64 and IA-32 Architectures Software Developer’s Manual - Volume 2 (specially sections about FP flags in FADD, FSUB, FMUL and FDIV) 
+
+[4] x87 and SSE Floating Point Assists in IA-32: Flush-To-Zero (FTZ) and Denormals-Are-Zero (DAZ)
+
+[5] ​http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4296.pdf
+
+[6] ​http://sdavtaker.github.io/safefloat/doc/html/index.html
