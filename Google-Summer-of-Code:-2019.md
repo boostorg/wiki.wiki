@@ -144,3 +144,5 @@ Current status is described here: https://medium.com/@laobelloli/boost-real-9e2d
 
 [3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
 
+### Programming competency test
+Implement a geometric vector class. Each coordinate must be storing the value with its unit(use Boost.Unit). Implement 2 functions for the sum of vectors and cross product. You can also use Boost.Geometry to implement these functions.
