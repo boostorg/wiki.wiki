@@ -67,6 +67,10 @@ Apart from this completing the remaining parser for the FITS to read complete fi
 
 In the end, the target of this project would be to Make this library ready for its first release with the fully functional coordinate system and FITS file handling with documentation.
 
+### Programming competency test
+Implement a geometric vector class. Each coordinate must be storing the value with its unit(use Boost.Unit). Implement 2 functions for the sum of vectors and cross product. You can also use Boost.Geometry to implement these functions.
+
+
 
 ## Boost.SafeFloat
 Potential mentor: Damian Vicino
@@ -143,6 +147,3 @@ Current status is described here: https://medium.com/@laobelloli/boost-real-9e2d
 [2] Oliver Aberth. [Computable Calculus. Academic Press, 2001](https://books.google.ca/books?id=sDp0enu9iEUC&pg=PR4&lpg=PR4&dq=computable+calculus+library&source=bl&ots=I7MBVJZhEw&sig=b3ajmVjm74AATu4XhOEoXRCSbWw&hl=en&sa=X&ved=0ahUKEwix1Mqfg-fYAhWi7YMKHcbzB2QQ6AEIVTAH#v=onepage&q&f=false).
 
 [3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
-
-### Programming competency test
-Implement a geometric vector class. Each coordinate must be storing the value with its unit(use Boost.Unit). Implement 2 functions for the sum of vectors and cross product. You can also use Boost.Geometry to implement these functions.
