@@ -98,7 +98,7 @@ You might want to review the  [git submodule command](http://git-scm.com/docs/gi
 
 ## Checking out a particular branch
 
-The clone operation above leaves each individual library in the modular-boost local repository in a detached state that is not very useful if you want to make changes and also could result in data loss. So the first thing you want to do for a library you are going to modify is switch it to the branch you want to work on. For example, if you want to do some maintenance on the develop branch of mylib, do this:
+The clone operation above leaves each individual library in the modular-boost local repository in a detached state that is not very useful if you want to make changes and also could result in data loss. So, the first thing you want to do for a library you are going to modify is switch it to the branch you want to work on. For example, if you want to do some maintenance on the develop branch of mylib, do this:
 ```
 cd modular-boost/libs/mylib
 git checkout develop
