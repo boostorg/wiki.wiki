@@ -34,24 +34,31 @@ All projects with Boost.Python require knowledge of Python and C++(11).
 Implement a C++ interface for Python's `set` type and demonstrate its use in a Boost.Python test.
 
 
-## [Boost.uBLAS](https://www.boost.org/doc/libs/1_69_0/libs/numeric/ublas/doc/index.html): linear algebra and matrix computations
-Potential mentor: David Bellot, Stefan Seefeld
+## [Boost.uBLAS](https://www.boost.org/doc/libs/1_69_0/libs/numeric/ublas/doc/index.html): Linear and Multilinear Algebra with Matrix and Tensor Computations
+Potential mentor: David Bellot, Stefan Seefeld, Cem Bassoy
 
 All projects with Boost.uBLAS requires knowledge of C++11/14/17.
 
 ### Background
-uBLAS is a library for linear algebra and matrix computations. Using recursive templates, it allows the compiler to optimize any complex linear algebra expressions as if it were written by hand by the programmer. Basic classes are matrix and vector. The library has all the basic functionalities and a few standard algorithms. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning.
+uBLAS has been designed to support users with matrix computations for linear algebra applications. The design and implementation unify mathematical notation via operator overloading and efficient code generation via expression templates. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning using matrices and tensors. The main focus of the following proposed projects are to extend and modify the **new tensor extension** with C++14 and C++17 language features for **machine learning**, **quantum computing** and **neural networks**. 
 
-### Project 1 : 
-### Project 2 : 
+The tensor extension is a result of a GSoC 2018 project, see [Github](https://github.com/BoostGSoC18/tensor/wiki) and [GSoC Archive](https://summerofcode.withgoogle.com/archive/2018/projects/6064119220273152/). The following project proposals shall complete the GSoC 2018 project by adding core features of the tensor library based on the [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines) and the [Clang Tidy Tool](https://clang.llvm.org/extra/clang-tidy/).
+
+### Project 1 : Extending and modifying Boost.uBLAS.Tensor
+We want `boost::numeric::ublas::tensor` to also support static order (number of dimensions) and eventually the dimensions. Including template parameters, the tensor framework needs to be generalized to support different sets of template prameters. We suggest to a policy based design with engines that decide e.g. how memory is allocated, elements are accessed and which devices (cpu,gpu,etc.) are used.
+
+### Project 2 : Adding new tensor algorithms to Boost.uBLAS.Tensor
 ### Project 3 : 
+
 ### Programming competency test
 Implement a small library in C++ using expression templates and modern C++11/14/17 features like generic lambdas to:
 
 * represent a matrix of numerical types (int, long, float, double, complex,....)
-* compute algebraic expressions including + and *, += and *=. Matrix multiplication can be implemented with the most simple algorithm
+* compute algebraic expressions including 
+  * elementwise addition, subtraction, scalar multiplication operations using the operators `+`, `-`, `+=`, `-=`, etc.
+  * and the standard matrix multiplication using the most simple algorithm with an operator of your choice.
 * fit in one header file
-* provides a test program which can measure its speed of execution for each examples provided
+* provides a test program which measures the speed of execution for each examples provided
 
 ## [Boost.Astronomy](https://github.com/BoostGSoC18/astronomy/tree/develop)
 
