@@ -40,15 +40,16 @@ Potential mentor: David Bellot, Stefan Seefeld, Cem Bassoy
 All projects with Boost.uBLAS requires knowledge of C++11/14/17.
 
 ### Background
-uBLAS has been designed to support users with matrix computations for linear algebra applications. The design and implementation unify mathematical notation via operator overloading and efficient code generation via expression templates. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning using matrices and tensors. The main focus of the following proposed projects are to extend and modify the **new tensor extension** with C++14 and C++17 language features for **machine learning**, **quantum computing** and **neural networks**. 
+uBLAS has been designed to support users with matrix computations for linear algebra applications. The design and implementation unify mathematical notation via operator overloading and efficient code generation via expression templates. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning using matrices and tensors. The main focus of the following proposed projects are to extend and modify the **new tensor extension** with C++14 and C++17 language features in order to support algorithms for e.g. **machine learning**, **quantum computing** and **numerical multilinear algebra**. 
 
 The tensor extension is a result of a GSoC 2018 project, see [Github](https://github.com/BoostGSoC18/tensor/wiki) and [GSoC Archive](https://summerofcode.withgoogle.com/archive/2018/projects/6064119220273152/). The following project proposals shall complete the GSoC 2018 project by adding core features of the tensor library based on the [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines) and the [Clang Tidy Tool](https://clang.llvm.org/extra/clang-tidy/).
 
 ### Project 1 : Extending and modifying Boost.uBLAS.Tensor
-We want `boost::numeric::ublas::tensor` to also support static order (number of dimensions) and eventually the dimensions. Including template parameters, the tensor framework needs to be generalized to support different sets of template prameters. We suggest to a policy based design with engines that decide e.g. how memory is allocated, elements are accessed and which devices (cpu,gpu,etc.) are used.
+We want `boost::numeric::ublas::tensor` to also support static order (number of dimensions) and eventually the dimensions. Including template parameters, the tensor framework needs to be generalized to support different sets of template prameters. We suggest a policy based design with engines that decide e.g. how memory is allocated, elements are accessed and which devices (CPU, GPU, etc.) are used. For further information on policy based design please have a look at [Wikipedia](https://en.wikipedia.org/wiki/Modern_C%2B%2B_Design) and [Youtube](https://youtu.be/fauJG1WEDUM).
 
-### Project 2 : Adding new tensor algorithms to Boost.uBLAS.Tensor
-### Project 3 : 
+### Project 2 : Adding new tensor algorithms for Boost.uBLAS.Tensor
+
+### Project 3 : Extending and adding smart expression templates for Boost.uBLAS.Tensor
 
 ### Programming competency test
 Implement a small library in C++ using expression templates and modern C++11/14/17 features like generic lambdas to:
