@@ -53,6 +53,14 @@ We want `boost::numeric::ublas::tensor` to support also [fundamental tensor oper
 ### Project 3 : Modifying (smart) expression templates
 We want `boost::numeric::ublas::tensor` to provide smart expression templates. Traditional expression templates have been designed to provide an efficient performance optimization tool for C++ codes. However, Klaus Iglberger showed in his [work](https://epubs.siam.org/doi/abs/10.1137/110830125), [arxiv](https://arxiv.org/abs/1104.1729), that traditional ETs do not automatically result in faster execution times of the expression. Smart expression templates first evaluate the expression and perform optimizations on the expression tree before execution. uBLAS needs a smart expression template evaluator. Students can use the existing [Boost.YAP](https://www.boost.org/doc/libs/1_69_0/doc/html/yap.html) or extend my initial [implementation](https://github.com/BoostGSoC18/tensor/wiki/Documentation#smart-expression-evaluation). 
 
+### Project 4
+We want to implement non-negative matrix factorization in uBlas. Non-negative matrix factorization (NMF for short) is a group of algorithms in multivariate analysis and linear algebra where a matrix V is factorized into (usually) two matrices W and H, with the property that all three matrices have no negative elements.
+
+This non-negativity makes the resulting matrices easier to inspect.Since the problem is not exactly solvable in general, it is commonly approximated numerically.
+
+NMF algorithms are also a very important family of algorithms in Machine Learning because it has an inherent clustering property: it automatically clusters the columns of input data.
+
+We recommend students to first read about [the topic](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization). This project requires a good level in C++ as well as in linear algebra and mathematics.
 
 ### Programming competency test
 Implement a small library in C++ using expression templates and modern C++11/14/17 features like generic lambdas to:
