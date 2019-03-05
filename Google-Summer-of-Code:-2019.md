@@ -62,6 +62,10 @@ NMF algorithms are also a very important family of algorithms in Machine Learnin
 
 We recommend students to first read about [the topic](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization). This project requires a good level in C++ as well as in linear algebra and mathematics.
 
+### Project 5
+Benchmarking ublas. We want to compare the performance of ublas in many configuration with others libraries, on several architecture, including several compilation optimizations and do that on a systematic way. We want to see if ublas is good or not against Eigen, Armadillo, Intel MKL, OpenBlas, etc... etc... etc... you name it... etc...
+This project aims at putting in place a test we can run again and again to test everything related to speed in ublas of most of the algorirthms and provide a nicely presented report and if possible store results. It will help us in the future to track every speed regression problem and enhance the performance of ublas.
+
 ### Programming competency test
 Implement a small library in C++ using expression templates and modern C++11/14/17 features like generic lambdas to:
 
