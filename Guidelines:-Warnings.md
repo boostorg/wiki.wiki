@@ -983,7 +983,7 @@ See [http://gcc.gnu.org/onlinedocs/gcc/Diagnostic-Pragmas.html]
 
   You can insert this around the line that causes the spurious warning:
 ``` c++
-#pragma GCC diagnostic push[[BR]]
+#pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wdeprecated-declarations"
 
 // Next you would have any amount of code for which you'd like to suppress that warning
