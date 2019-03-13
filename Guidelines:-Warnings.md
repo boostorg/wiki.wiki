@@ -1139,7 +1139,7 @@ In a b2/bjam `jamfile.v2`, add, for example:
 ```
 <toolset>clang:<cxxflags>-Wno-reorder
 <toolset>clang:<cxxflags>-Wno-unused-variable
-<toolset>clang<cxxflags>-Wno-maybe-uninitialized
+<toolset>clang:<cxxflags>-Wno-maybe-uninitialized
 ```
 Clang also supports suppressing warnings by pragmas, see 
 [diagnostic pragams](https://clang.llvm.org/docs/UsersManual.html#controlling-diagnostics-via-pragmas),
