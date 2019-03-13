@@ -30,7 +30,7 @@ avoiding vendor specific extensions if possible.
 
 # What Boost Library Authors should do.
 
-Boost Library Authors should try to compile their library on at least two of the major platforms at the highest warning level (choosing the warnings-as-errors option will ensure that no warnings go unnoticed). Authors should examine all warnings and decide if it is reasonably practicable to avoid, eliminate, supress, or at least comment on the warnings.
+Boost Library Authors should try to compile their library on at least two of the major platforms at the highest warning level (choosing the `warnings-as-errors` option will ensure that no warnings go unnoticed). Authors should examine all warnings and decide if it is reasonably practicable to avoid, eliminate, supress, or at least comment on the warnings.
 
 Some rationale and much detailed how-to guidance is given below.
 
@@ -78,93 +78,93 @@ If the bug appears on an untested platform, then more testers are needed to be a
 
 Briefly, for some users, **any warning is a bug**.
 
-Programming protocols usually enforce by setting an option like MSVC /WX or GCC `-Werror`,
+Programming protocols usually enforce by setting an option like MSVC `/WX` or GCC `-Werror`,
 or less draconially, GCC `-Werror=some_warning` makes some_warning an error,
-and [MSVC](https://docs.microsoft.com/en-us/cpp/preprocessor/warning?view=vs-2017) similarly allows a #pragma, for example 
+and [MSVC](https://docs.microsoft.com/en-us/cpp/preprocessor/warning?view=vs-2017) similarly allows a `#pragma`, for example 
 
 ``` c++
 // Report warning 4164 as an error.
 #pragma warning( error : 164 ).
 ```
-If you are using b2/bjam, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce warnings-as-errors portably with the feature
+If you are using b2/bjam, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce `warnings-as-errors` portably with the feature
 ``` <warnings-as-errors>=on (default off)```.
 
 ### Reasons to eliminate or suppress warnings: ###
 
-1  To allow users, whose environment requires no warnings, to use Boost code.
+1. To allow users, whose environment requires no warnings, to use Boost code.
 
-2  To avoid the nuisance, perhaps overwhelming, of spurious warning messages.
+2. To avoid the nuisance, perhaps overwhelming, of spurious warning messages.
 
-3  To improve code quality by focusing library writers' attention on potential problems.
+3. To improve code quality by focusing library writers' attention on potential problems.
 
-4  To improve portability by focusing developer attention on potentially non-portable code.
+4. To improve portability by focusing developer attention on potentially non-portable code.
 
-5  To improve compliance with C++ Standard(s).
+5. To improve compliance with C++ Standard(s).
 
-6  To permit users using Boost libraries to set high warning levels for their code without being overwhelmed 
+6. To permit users using Boost libraries to set high warning levels for their code without being overwhelmed 
 with a blizzard of warnings from Boost libraries.
 
-7  To document that warnings have been considered by the library author or maintainer
+7. To document that warnings have been considered by the library author or maintainer
 and are considered not a significant risk.
 
-8 To aid those working with rigorous coding standards like [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) to use Boost libraries.
+8. To aid those working with rigorous coding standards like [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) to use Boost libraries.
 
-9  For Boost, keeping warning suppression local is more important than just suppressing a specific warning.
+9. For Boost, keeping warning suppression local is more important than just suppressing a specific warning.
 
 # What to do - detailed suggestions and notes.
 
 1  Test compilation with the most pedantic setting for the compiler, and non-debug mode.
 
-**For Microsoft Visual Studio**, this means setting level to 4 (command line /W4).
+**For Microsoft Visual Studio**, this means setting level to 4 (command line `/W4`).
 
 If you are working with a recent or current Microsoft compiler, then for Visual Studio 2017 version >= 15.5  (June 2018),
 one can control checks on conformance with the chosen standard, c++11, 14, 17, latest. See
 (https://docs.microsoft.com/en-us/cpp/build/reference/permissive-standards-conformance?view=vs-2017)
 
 If you are dealing with an older Microsoft compiler then 
-*you might imagine that it would be a good idea to compile with the /Za option to disable MS extensions,*
+*you might imagine that it would be a good idea to compile with the `/Za` option to disable MS extensions,*
 but this will not be as useful as one might hope for reasons explained 
 by Stephan T. Lavavej from the Microsoft STL team in an authoritative post at 
-[/Za and Warning Guidelines for VC](http://article.gmane.org/gmane.comp.lib.boost.devel/212186/).
+[`/Za` and Warning Guidelines for VC](http://article.gmane.org/gmane.comp.lib.boost.devel/212186/).
 And more seriously, when using Boost libraries, standard-conforming name lookup is broken. See
 (https://connect.microsoft.com/VisualStudio/feedback/details/486253/name-lookup-broken-with-za)
 and note that it has a **won't fix** status.
 
-Briefly, **don't use /Za for ANYTHING. It's broken!**
+Briefly, **don't use `/Za` for ANYTHING. It's broken!**
 
 There are several problems:
 * Firstly, the latest compilers, especially VC14, is "pretty conformant" and so code is likely to be portable anyway.
 * Secondly, there is a compiler bug(s) which means that valid standard-conforming code fails to compile, 
 * and this is marked 'won't fix'.
 * Thirdly, is the probable need to link to other libraries, for example regex,
- serialization that also **must** be built with the /Za option, but some will fail to compile.
+ serialization that also **must** be built with the `/Za` option, but some will fail to compile.
 * Finally, since there is no way to distinguish libraries built with and without this option by filename, 
  so that they cannot co-exist: this is a recipe for confusion and trouble!
 
 **The ultimate test of C++ code portability is still testing on as wide a variety of platforms as possible.**
 
-You might also consider using Microsoft /Wall if available.  You may find
+You might also consider using Microsoft `/Wall` if available.  You may find
 [Geoff Chappell's Visual C++ guide](http://www.geoffchappell.com/viewer.htm?doc=studies/msvc/cl/c1xx/warnings/index.htm&tx=2,27&ts=0,3820)
 a helpful (if dated) guide to the Byzantine complexity of warnings from Microsoft tools.
 
 Having said that, if you only have access to a Microsoft platform, before launching code on the full array of testers,
 you might consider checking if any indications of non-portability emerge from testing with language extensions disabled,
-or the /permissive- (conformance checking).
+or the `/permissive-` (conformance checking).
 
 But you will probably just find spurious compilation failures.
 
 To do this, (for code that doesn't deliberately use Microsoft language extensions), 
-use the VS IDE to disable them with Disable MS extensions = Yes, which adds command line option /Za.
+use the VS IDE to disable them with Disable MS extensions = Yes, which adds command line option `/Za`.
 
-To a jamfile add  <toolset>msvc:<cxxflags>/Za # Disable MS extensions.
+To a jamfile add `<toolset>msvc:<cxxflags>/Za # Disable MS extensions`.
 
-If it proves impossible to compile with the /Za option (it causes trouble with some MS compilers, sometimes), 
+If it proves impossible to compile with the `/Za` option (it causes trouble with some MS compilers, sometimes), 
 just document this, including a comment in the build Jamfile.
 
 If only one (or a few) modules in a test (or other) build require MS extensions, 
-you can selectively 'switch off' this 'disable' in the 'requirements' in the Jamfile, for example:
+you can selectively 'switch off' this 'disable' in the `requirements` in the Jamfile, for example:
 
-```
+```jam
 # pow test requires type_of that MS extensions.
 run pow_test.cpp ../../test/build//boost_test_exec_monitor
   : # command line
@@ -176,25 +176,24 @@ run pow_test.cpp ../../test/build//boost_test_exec_monitor
 ;
 ```
 
-Note the leading minus - switches **off** the compiler switch /Za, producing output thus:
+Note the leading minus - switches **off** the compiler switch `/Za`, producing output thus:
 
 ```
 compile-c-c++ ..\..\..\bin.v2\libs\math\test\test_pow.test\msvc-9.0\debug\asynch-exceptions-on\threading-multi\pow_test.obj
 pow_test.cpp
 using native typeof
-
 ```
 
-**Making Visual Studio options the default for all projects**
+#### Making Visual Studio options the default for all projects
 
 (If you **really, really** wish to make **all**  of your VS projects in **all** VS solutions 
 compile with other options **by default**, you might consider (carefully) editing the VC wizard.
 
 You can use any text editor, very carefully, to change from the Microsoft defaults, 
 after saving a copy of the original of
-the file "C:\Program Files\Microsoft Visual Studio 9.0\VC\VCWizards\1033\common.js"
+the file `C:\Program Files\Microsoft Visual Studio 9.0\VC\VCWizards\1033\common.js`
 (or similarly for other releases,
-"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\VCWizards\1033\common.js" for VS 2017)
+`C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\VCWizards\1033\common.js` for VS 2017)
 . This file is read-only, so you will need to enable editing while you make the changes.
 This does not seem to be officially documented as far as I know.
 It may save you changing the project properties repeatedly
@@ -215,7 +214,7 @@ CLTool.WarningLevel = WarningLevel_4; // change from 3 to 4 to making the defaul
 
 ```
 
-**For GCC** the highest warning level means -Wall -pedantic
+#### For GCC** the highest warning level means `-Wall -pedantic`
 
 but you will want to consider adding specific warnings that are to be suppressed, for example:
 
@@ -237,11 +236,11 @@ project
       <toolset>gcc:<cxxflags>-Wno-missing-braces
 # Clang
       <toolset>clang:<cxxflags>-Wno-missing-braces
-#Darwin
+# Darwin
       <toolset>darwin:<cxxflags>-Wno-missing-braces
 # ACC
       <toolset>acc:<cxxflags>+W2068,2461,2236,4070,4069 # Comments on each warning messages would help readers who do not have ACC documentation to hand.
- # Intel
+# Intel
      <toolset>intel:<cxxflags>-nologo
 # MSVC
       <toolset>msvc:<warnings>all # == /W4
@@ -269,66 +268,68 @@ project
     ;
 ```
 
-**Defining warnings as errors**
+#### Defining warnings as errors
 
   Using warning-as-errors will make it hard to miss or ignore warnings.
-  Microsoft command line option /WX, makes all warnings errors, but this may be too drastic a step for most users.
+  Microsoft command line option `/WX`, makes all warnings errors, but this may be too drastic a step for most users.
 
   The following have been recommended by Pete Bartlett to make the MSVC and GCC compilers behave as similarly as possible:
 
-  /we4288 - For-loop scoping (this is the default).
+  * `/we4288` - For-loop scoping (this is the default).
 
-  /we4238 - don't take address of temporaries.
+  * `/we4238` - don't take address of temporaries.
 
-  /we4239 - don't bind temporaries to non-const references (Stephan's "Evil Extension").
+  * `/we4239` - don't bind temporaries to non-const references (Stephan's "Evil Extension").
 
-  /we4346 - require "typename" where the standard requires it.
+  * `/we4346` - require "typename" where the standard requires it.
 
 and compile options:
 
-  /Zc:forScope - For loop scoping again (this is the default).
+  * `/Zc:forScope` - For loop scoping again (this is the default).
 
-  /DNOMINMAX - Don't define min/max macros (usually only applies if windows.h is involved).
+  * `/DNOMINMAX` - Don't define min/max macros (usually only applies if windows.h is involved).
 
-(Note that suitable bracketing to prevent macro evaluation, for example,
+      (Note that suitable bracketing to prevent macro evaluation, for example,
 
-```
- (std::numeric_limits<double>::max)(), 
- (std::numeric_limits<double>::min)(), 
-```
-will avoid clashes with MIN/MAX macros, 
-and is required to avoid being named'n'shamed by the 
-[Boost inspection tool](https://www.boost.org/doc/libs/release/tools/inspect/index.html).
-You can build the inspect tool inspect.exe and run it yourself from your library documentation `/doc/html` folder
-to find any defects like the above (and missing/broken links etc) before .
+      ```c++
+      (std::numeric_limits<double>::max)(), 
+      (std::numeric_limits<double>::min)(), 
+      ```
+      will avoid clashes with MIN/MAX macros, 
+      and is required to avoid being named'n'shamed by the 
+      [Boost inspection tool](https://www.boost.org/doc/libs/release/tools/inspect/index.html).
+      You can build the inspect tool inspect.exe and run it yourself from your library documentation `/doc/html` folder
+      to find any defects like the above (and missing/broken links etc) before .
 
-So it is far better to check that clashes are correctly avoided by bracketing as above
-because others may use your code when MIN/MAX macros are defined rather than using this compiler option.)
+      So it is far better to check that clashes are correctly avoided by bracketing as above
+      because others may use your code when MIN/MAX macros are defined rather than using this compiler option.)
 
-  gcc option -warning-as-errors
-  gcc option -pedantic-errors
+      ```sh
+      gcc option -warning-as-errors
+      gcc option -pedantic-errors
+      ```
 
-2.  Consider each warning and 
+2. Consider each warning and 
 
-+ Rewrite the code to avoid the warning, if possible. 
+* Rewrite the code to avoid the warning, if possible. 
 For example, adding a `static_cast` will indicate that any warning about loss of accuracy has been judged 
 not possible or significant. 
-``` c++
-char a = static_cast<char>(i);
-```
+    ```c++
+    char a = static_cast<char>(i);
+    ```
 
-+ Remove or comment out parameters to avoid warnings about unused parameters. 
+* Remove or comment out parameters to avoid warnings about unused parameters. 
 Placing `/* comment */` around an unused variable name, allows the name still to be useful documentation.
 
-``` c++
-void f(bool /* number_of_thingys */) // Named but unused_parameter number_of_thingys.
-{
-  ... some code not using number_of_thingys ...
-  return;
-}
-```
+    ```c++
+    void f(bool /* number_of_thingys */) // Named but unused_parameter number_of_thingys.
+    {
+      ... some code not using number_of_thingys ...
+      return;
+    }
+    ```
 
-+  Use the compiler specific mechanism to suppress the warning message, but try very hard to ensure that this is as local
+*  Use the compiler specific mechanism to suppress the warning message, but try very hard to ensure that this is as local
 to the package as possible so that other libraries users can still get warnings from *their code*.
 
 For MSVC, this involves pushing to save the current warning state, disabling the warning,
@@ -359,7 +360,6 @@ For example, localize warning supression:
 #if defined(_MSC_VER)
 #  pragma warning(pop) // Restore warnings to previous state.
 #endif
-
 ```
 
 Adding some or all of the warning message as a comment is helpful to tell 'readers' what warning is being ignored,
@@ -384,27 +384,26 @@ If the warning is only for a specific compiler version, use this approach:
 #endif
 ```
 
-+  Repeat this process with other compilers and use their specific suppression methods.
+*  Repeat this process with other compilers and use their specific suppression methods.
 
-+  If a warning cannot be eliminated or suppressed, explain why in the code and the documentation. 
+*  If a warning cannot be eliminated or suppressed, explain why in the code and the documentation. 
    If appropriate, document in build files, as well.  
 
-+   Consider documenting the highest warning level possible or compiler-specific settings 
+*  Consider documenting the highest warning level possible or compiler-specific settings 
    that will provide a warning-free build.
 
-+ If a warning only appears as false positive because is it in an `#ifdef`, for example:
+*  If a warning only appears as false positive because is it in an `#ifdef`, for example:
 
-```c++
-void f(int x) {
-    // some code...
- #ifdef XYZ
-    dostuff(x);
-#endif
-   // more code...
+    ```c++
+    void f(int x) {
+        // some code...
+    #ifdef XYZ
+        dostuff(x);
+    #endif
+       // more code...
+    ```
 
-```
-
-then the compiler cannot detect that it is a false positive (FP).
+    then the compiler cannot detect that it is a false positive (FP).
 
 It has been recommended to add a line like `(void) x;` to suppress the warning.
 
@@ -415,9 +414,9 @@ Other possible workarounds (in case you have several unused variables):
 
 ## Specific Warnings and Suggested Actions. ##
 
-**These are just few ideas for starters, and need more, especially for GCC. Suggestions may be wrong! **
+**These are just few ideas for starters, and need more, especially for GCC. Suggestions may be wrong!**
 
-**Warning from Microsoft Visual Studio C++ and other tools**
+## Warning from Microsoft Visual Studio C++ and other tools ##
 
 See [Microsoft C++ Compiler warnings](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warnings-c4800-through-c4999?view=vs-2017).
 
@@ -426,32 +425,32 @@ localise the warnings as far as possible by using push'n'pop pragmas (see above)
 
  | Warning | Warning Description | Suggestions | Suppression |
  | ------- | ------------------- | ----------- | ----------- |
- | C4100 | unreferenced formal parameter | Either surround the parameter with C comments, for example: `int */ my_variable */)or just delete if the variable name is uninformative. If in other's module(s), or you are too busy/idle, at least suppress warning. In generic code you might not be able to comment the variable name as it might actually be used to call a static function. In this case simply referencing the variable (varname;) in the function body eliminates the warning. (If you comment out, you will not be able to document the parameters using Doxygen \param my_variable, so you will need to disable the warning) | #  pragma warning(disable: 4100) // 'name' : unreferenced formal parameter | 
- | C4127 |  conditional expression is constant | Very common and many believe unhelpful, but a few find it informative, so do not suppress globally.  Even while(true) can trigger this!  Suppress. while(true) can be rewritten as for(;;) eliminating the warning.  |  #  pragma warning(disable: 4127) // conditional expression is constant. | 
- | C4146 |  unary minus operator applied to unsigned type, result still unsigned | This indicates a real error.  | Fix.  | 
- | C4180 |  qualifier applied to function type has no meaning; ignored | The meaningless qualifier can always be removed (or left as a comment if it informative) - but check that you didn't mean to put the const somewhere else. can always be suppressed. | #  pragma warning(disable: 4180) // qualifier applied to function type has no meaning; ignored | 
- | C4189 | local variable is initialized but not referenced | This probably indicates a redundant variable and assignment, so probably remove it. If you are sure it is required (or has negligible cost for some documentation benefit), suppress. | #  pragma warning(disable: 4189) //local variable is initialized but not referenced | 
- | C4224 | nonstandard extension used : formal parameter 'arg' was previously defined as a type. | This will bite users who try to compile with Microsoft extensions disabled. Wrong warning acknowledged by MS as a bug http://tinyurl.com/2blmq3l but won't be fixed. May be a major nuisance to change the names in the code but suppressing is fine. | #  pragma warning(disable: 4224) // formal parameter 'arg' was previously defined as a type. | 
- | C4244 | Conversion: possible loss of data. | Fix, for example changing type or using static_cast is best, suppress with much caution. | # pragma warning(disable:4244) // Conversion: possible loss of data. | 
- | C4324 | structure was padded due to __declspec(align()) | Suppress | #pragma warning(disable:4324) // structure was padded due to __declspec(align()) | 
- | C4503 | decorated name length exceeded | Suppress.  (Note that \boost\config\compiler\visualc.hpp includes this global suppression: #pragma warning(disable:4503) | #pragma warning( disable : 4503 ) // warning: decorated name length exceeded | 
- | C4506 | no definition for inline function | Provide a definition, or if you cannot/will not, suppress. | #  pragma warning(disable: 4506) // no definition for inline function | 
- | C4512 | assignment operator could not be generated | Suppress using push'n'pop for the module(s) causing the warning. Adding the declaration (not the definition) of the appropriate operator=() as a private member does the trick as well. | #  pragma warning(disable: 4512) // assignment operator could not be generated. | 
- | c4511 | copy constructor could not be generated. | Provide constructor (and assignment operator and destructor).  Or suppress. | #  pragma warning(disable: 4511) // copy constructor could not be generated | 
- | C4510 | default constructor could not be generated. | If  have  reference or const members provide default constructor with initializer list. If intent is to make non-default-constructable, provide private declaration only. Suppress. | #  pragma warning(disable: 4510) // default constructor could not be generated | 
- | C4535 | calling _set_se_translator() requires /EHa  | Common from Boost.Test. In jamfile, add to project : requirements  |  <toolset>msvc:<asynch-exceptions>on # calling _set_se_translator() requires /EHa | 
- | C4625 | copy constructor could not be generated because a base class copy constructor is inaccessible | Trying to derive from a non-copyable class? Bug? | Fix. | 
- | C4626 | assignmentconstructor could not be generated because a base class copy constructor is inaccessible | Trying to derive from a non-copyable class? Bug? | Fix. | 
- | C4671 | the copy constructor is inaccessible | Suppress? | #pragma warning(disable: 4671) // the copy constructor is inaccessible | 
- | C4673 | A throw object cannot be handled in the catch block. | Fix ? | #pragma warning(disable: 4673) // Thrown object cannot be handled in catch block. | 
- | C4701 | local variable may be used without having been initialized | Best is to recode to avoid the message, probably just initialising it. But if you are **very** sure the message is misleading, and cost of dummy initialisation too high, suppress. | #  pragma warning(disable: 4701) // local variable may be used without having been initialized | 
- | C4702 | unreachable code | Best delete or comment-out.  Be very cautious about suppressing this, but use of macros may make this troublesome, so suppress with care, and always locally. | #pragma warning(disable: 4702) // unreachable code | 
- | C4710 | 'function' : function not inlined | If variable is volatile, suppress. | #pragma warning(disable: 4510) // function not inlined. | 
- | C4725 | inline assembly instruction that may not produce accurate results on some Pentium microprocessors. | Now obselete. Suppress. | #pragma warning(disable: 4510) // inaccurate results on some Pentium microprocessors?  | 
- | C4800 | int' : forcing value to bool 'true' or 'false' | Use a bool valued expression. Write out expressions, for example: "value >= 0" or "ptr != 0" (Boost prefers clarity to curtness). Take care if using templates that constants are of the right type, for example you may need "value == static_cast<T>(1)". Or use static_cast<bool>(expression). Or suppress. | #  pragma warning(disable: 4800) // int' : forcing value to bool 'true' or 'false'
- | C4996 | 'putenv': The POSIX name for this item is deprecated (but NOT by POSIX!). | Suppress. | #  pragma warning(disable: 4996) // 'putenv' was declared deprecated. | 
- | C4996 | '  this item is deprecated. | Many similar messages suggest using secure versions. Unless you strongly believe that the 'secure' versions are useful, suppress. [http://www.open-std.org/JTC1/sc22/wg14/www/docs/n1160.pdf WG14 Austin Group concerns] may guide. See also _CRT_SECURE_NO_DEPRECATE and other defines above. | #  pragma warning(disable: 4996) // '' was declared deprecated. | 
- | C6385 | invalid data: accessing <buffer name>, the readable size is <size1> bytes, but <size2> bytes may be read. | Code analyser False warning C6385 when a function result is used as an array index. See [https://connect.microsoft.com/VisualStudio/feedback/details/281033/] suggests this can be suppressed, unless a check on array bounds is wanted/necessary. | 
+ | C4100 | unreferenced formal parameter | Either surround the parameter with C comments, for example: `int /* my_variable */` or just delete if the variable name is uninformative. If in other's module(s), or you are too busy/idle, at least suppress warning. In generic code you might not be able to comment the variable name as it might actually be used to call a static function. In this case simply referencing the variable (varname;) in the function body eliminates the warning. (If you comment out, you will not be able to document the parameters using Doxygen `\param my_variable`, so you will need to disable the warning) | `#pragma warning(disable: 4100) // 'name' : unreferenced formal parameter` |
+ | C4127 |  conditional expression is constant | Very common and many believe unhelpful, but a few find it informative, so do not suppress globally.  Even while(true) can trigger this!  Suppress. while(true) can be rewritten as for(;;) eliminating the warning.  | `#pragma warning(disable: 4127) // conditional expression is constant.` |
+ | C4146 |  unary minus operator applied to unsigned type, result still unsigned | This indicates a real error. | Fix.  |
+ | C4180 |  qualifier applied to function type has no meaning; ignored | The meaningless qualifier can always be removed (or left as a comment if it informative) - but check that you didn't mean to put the const somewhere else. can always be suppressed. | `#pragma warning(disable: 4180) // qualifier applied to function type has no meaning; ignored` |
+ | C4189 | local variable is initialized but not referenced | This probably indicates a redundant variable and assignment, so probably remove it. If you are sure it is required (or has negligible cost for some documentation benefit), suppress. | `#pragma warning(disable: 4189) //local variable is initialized but not referenced` |
+ | C4224 | nonstandard extension used : formal parameter 'arg' was previously defined as a type. | This will bite users who try to compile with Microsoft extensions disabled. Wrong warning acknowledged by MS as a bug http://tinyurl.com/2blmq3l but won't be fixed. May be a major nuisance to change the names in the code but suppressing is fine. | `#pragma warning(disable: 4224) // formal parameter 'arg' was previously defined as a type.` |
+ | C4244 | Conversion: possible loss of data. | Fix, for example changing type or using static_cast is best, suppress with much caution. | `#pragma warning(disable:4244) // Conversion: possible loss of data.` |
+ | C4324 | structure was padded due to __declspec(align()) | Suppress | `#pragma warning(disable:4324) // structure was padded due to __declspec(align())` |
+ | C4503 | decorated name length exceeded | Suppress.  (Note that \boost\config\compiler\visualc.hpp includes this global suppression: #pragma warning(disable:4503) | `#pragma warning( disable : 4503 ) // warning: decorated name length exceeded` |
+ | C4506 | no definition for inline function | Provide a definition, or if you cannot/will not, suppress. | `#pragma warning(disable: 4506) // no definition for inline function` |
+ | C4512 | assignment operator could not be generated | Suppress using push'n'pop for the module(s) causing the warning. Adding the declaration (not the definition) of the appropriate operator=() as a private member does the trick as well. | `#pragma warning(disable: 4512) // assignment operator could not be generated.` |
+ | C4511 | copy constructor could not be generated. | Provide constructor (and assignment operator and destructor).  Or suppress. | `#pragma warning(disable: 4511) // copy constructor could not be generated` |
+ | C4510 | default constructor could not be generated. | If  have  reference or const members provide default constructor with initializer list. If intent is to make non-default-constructable, provide private declaration only. Suppress. | `#pragma warning(disable: 4510) // default constructor could not be generated` |
+ | C4535 | calling _set_se_translator() requires /EHa | Common from Boost.Test. In jamfile, add to project : requirements  |  `<toolset>msvc:<asynch-exceptions>on # calling _set_se_translator() requires /EHa` |
+ | C4625 | copy constructor could not be generated because a base class copy constructor is inaccessible | Trying to derive from a non-copyable class? Bug? | Fix. |
+ | C4626 | assignmentconstructor could not be generated because a base class copy constructor is inaccessible | Trying to derive from a non-copyable class? Bug? | Fix. |
+ | C4671 | the copy constructor is inaccessible | Suppress? | `#pragma warning(disable: 4671) // the copy constructor is inaccessible` |
+ | C4673 | A throw object cannot be handled in the catch block. | Fix ? | `#pragma warning(disable: 4673) // Thrown object cannot be handled in catch block.` |
+ | C4701 | local variable may be used without having been initialized | Best is to recode to avoid the message, probably just initialising it. But if you are **very** sure the message is misleading, and cost of dummy initialisation too high, suppress. | `#pragma warning(disable: 4701) // local variable may be used without having been initialized` |
+ | C4702 | unreachable code | Best delete or comment-out.  Be very cautious about suppressing this, but use of macros may make this troublesome, so suppress with care, and always locally. | `#pragma warning(disable: 4702) // unreachable code` |
+ | C4710 | 'function' : function not inlined | If variable is volatile, suppress. | `#pragma warning(disable: 4510) // function not inlined.` |
+ | C4725 | inline assembly instruction that may not produce accurate results on some Pentium microprocessors. | Now obselete. Suppress. | `#pragma warning(disable: 4510) // inaccurate results on some Pentium microprocessors?` |
+ | C4800 | int' : forcing value to bool 'true' or 'false' | Use a bool valued expression. Write out expressions, for example: "value >= 0" or "ptr != 0" (Boost prefers clarity to curtness). Take care if using templates that constants are of the right type, for example you may need "value == static_cast<T>(1)". Or use static_cast<bool>(expression). Or suppress. | `#pragma warning(disable: 4800) // int' : forcing value to bool 'true' or 'false'` |
+ | C4996 | 'putenv': The POSIX name for this item is deprecated (but NOT by POSIX!). | Suppress. | `#pragma warning(disable: 4996) // 'putenv' was declared deprecated.` |
+ | C4996 | '  this item is deprecated. | Many similar messages suggest using secure versions. Unless you strongly believe that the 'secure' versions are useful, suppress. [WG14 Austin Group concerns](http://www.open-std.org/JTC1/sc22/wg14/www/docs/n1160.pdf) may guide. See also `_CRT_SECURE_NO_DEPRECATE` and other defines above. | `#pragma warning(disable: 4996) // '' was declared deprecated.` |
+ | C6385 | invalid data: accessing <buffer name>, the readable size is <size1> bytes, but <size2> bytes may be read. | Code analyzer False warning C6385 when a function result is used as an array index. See [https://connect.microsoft.com/VisualStudio/feedback/details/281033/] suggests this can be suppressed, unless a check on array bounds is wanted/necessary. | 
 
 
 ## Warnings from GCC ##
@@ -479,7 +478,7 @@ GCC uses command line options to turn on warnings:
 
 If you want to turn **on** warnings about unused variables you would add, for example, 
 `-Wunused-variable` to the command line.
-Some of the command line options such as` -Wall, -Wextra,` and `-pedantic` turn on groups of warnings as detailed below. 
+Some of the command line options such as `-Wall`, `-Wextra`, and `-pedantic` turn on groups of warnings as detailed below. 
 Sometimes a group is almost right, but not quite.
 If you want `-pedantic`, for example, but without warnings about the use of `long long` for use with C++98, 
 you could say `-pedantic -Wno-long-long`. 
@@ -488,14 +487,14 @@ You could also say `-pedantic -std=c++0x` since `long long` is in that version o
 In general, any diagnostic option specified as `-Woption-name` can be turned **off** with `-Wno-option-name`.
 
 
-**-Wall**  enables all the warnings about constructions that some users consider questionable, 
+  * `-Wall` - enables all the warnings about constructions that some users consider questionable, 
 and that are easy to avoid (or modify to prevent the warning), even in conjunction with macros.
  This also enables some language-specific warnings described 
 in C++ Dialect Options and Objective-C and Objective-C++ Dialect Options. 
 
-For specific information on any of these warnings see http://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
+    For specific information on any of these warnings see http://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
 
-    -Wall turns on the following warning flags:
+ * `-Wall` - turns on the following warning flags:
 
               -Waddress
               -Warray-bounds (only with -O2)
@@ -526,16 +525,14 @@ For specific information on any of these warnings see http://gcc.gnu.org/onlined
               -Wunused-variable
               -Wvolatile-register-var
 
-Note that some warning flags are not implied by -Wall. 
-Some warn about constructions that users generally do not consider questionable, 
-but which occasionally you might wish to check for; others warn about constructions that are necessary or
-hard to avoid in some cases, and there is no simple way to modify the code to suppress the warning.
-Some of them are enabled by -Wextra but many of them must be enabled individually.
+    Note that some warning flags are not implied by `-Wall`.
+    Some warn about constructions that users generally do not consider questionable, 
+    but which occasionally you might wish to check for; others warn about constructions that are necessary or
+    hard to avoid in some cases, and there is no simple way to modify the code to suppress the warning.
+    Some of them are enabled by `-Wextra` but many of them must be enabled individually.
 
-**-Wextra**
-
-This enables some extra warning flags that are not enabled by -Wall.
- (This option used to be called -W. The older name is still supported, but the newer name is more descriptive.)
+ * `-Wextra` - enables some extra warning flags that are not enabled by `-Wall`.
+   (This option used to be called `-W`. The older name is still supported, but the newer name is more descriptive.)
 
               -Wclobbered
               -Wempty-body
@@ -549,94 +546,93 @@ This enables some extra warning flags that are not enabled by -Wall.
               -Wuninitialized
               -Wunused-parameter (only with -Wunused or -Wall)
 
+    The option `-Wextra` also prints warning messages for the following cases:
 
-The option -Wextra also prints warning messages for the following cases:
+      * A pointer is compared against integer zero with `<`, `<=`, `>`, or `>=`.
+      * (C++ only) An enumerator and a non-enumerator both appear in a conditional expression.
+      * (C++ only) Ambiguous virtual bases.
+      * (C++ only) Subscripting an array which has been declared `register`.
+      * (C++ only) Taking the address of a variable which has been declared `register`.
+      * (C++ only) A base class is not initialized in a derived class' copy constructor.
 
-        * A pointer is compared against integer zero with `<', `<=', `>', or `>='.
-        * (C++ only) An enumerator and a non-enumerator both appear in a conditional expression.
-        * (C++ only) Ambiguous virtual bases.
-        * (C++ only) Subscripting an array which has been declared `register'.
-        * (C++ only) Taking the address of a variable which has been declared `register'.
-        * (C++ only) A base class is not initialized in a derived class' copy constructor.
+  * `-pedantic` or `-Wpedantic`
 
-**-pedantic or -Wpedantic**
+    Tells GCC that you intend to adhere to a particular version of a language standard. 
+    Causes GCC to issue all required diagnostics of version of the C or C++ language standard as given by the `-std=xxxx` option (the default is `-std=gnu++98` for C++).
 
-Tells GCC that you intend to adhere to a particular version of a language standard. 
-Causes GCC to issue all required diagnostics of version of the C or C++ language standard as given by the 
-`-std=xxxx` option (the default is `-std=gnu++98` for C++).
+    Also warns about the use of GCC extensions.
+    (This would, for instance, warn about the use of `#ident`, which is a non-standard, GCC extension.)
 
-Also warns about the use of GCC extensions.
-(This would, for instance, warn about the use of `#ident`, which is a non-standard, GCC extension.)
+    Some of the warnings this option will trigger can be suppressed, such as the use of `long long` in C++98 code with `-Wno-long-long`, but many cannot.
 
-Some of the warnings this option will trigger can be suppressed, such as the use of `long long` in C++98 code 
-with `-Wno-long-long`, but many cannot.
+    Using `-pedantic` makes it easier to write portable code.
 
-Using `-pedantic` makes it easier to write portable code.
-
-Best used with explicit -std=xxxx. 
-Much of boost uses facilities from more recent versions of the C++ standard, 
-so it might make more sense to explicitly specify `-std=c++0x`, `-std=c++11`, or `-std=c++20`. 
-See [standards](http://gcc.gnu.org/onlinedocs/gcc/Standards.html).
+    Best used with explicit `-std=xxxx`.
+    Much of boost uses facilities from more recent versions of the C++ standard, 
+    so it might make more sense to explicitly specify `-std=c++0x`, `-std=c++11`, or `-std=c++20`. 
+    See [standards](http://gcc.gnu.org/onlinedocs/gcc/Standards.html).
 
 
 ## Specific Warnings and Suggested Actions
 
-**comparison between signed and unsigned integer expressions**
+#### comparison between signed and unsigned integer expressions
 
-    **-Wsign-compare** - enable the warning (also turned on by -Wextra)[[BR]]
-    **-Wno-sign-compare** - disable the warning[[BR]]
+  * `-Wsign-compare` - enable the warning (also turned on by `-Wextra`)
+  * `-Wno-sign-compare` - disable the warning
 
     Almost always points to a real issue. The ranges of these are obviously
-    different, for example signed char -128 - 127 and unsigned char 0 - 255 for
+    different, for example:
 
-    ||                ||= range =||=   bit pattern =||
-    || signed char     || -128 to 127 || 01111111 to 10000000 ||
-    || unsigned char  ||  0 to 255      || 00000000 to 11111111 ||
+    |      type       |    range    |     bit pattern      |
+    |-----------------|-------------|----------------------|
+    | `signed char`   | -128 to 127 | 01111111 to 10000000 |
+    | `unsigned char` |    0 to 255 | 00000000 to 11111111 |
 
-    ||=That means:=||=signed char=||=unsigned char=||
-    ||0 to 127|| + || + ||
-    ||128 to 255|| - || + ||
+    | That means | `signed char` | `unsigned char` |
+    |------------|---------------|-----------------|
+    | 0 to 127   | ✓ | ✓ |
+    | 128 to 255 | ✗ | ✓ |
 
-    In the range from 128 to 255 a comparison from one to the other makes no
+    In the range from `128` to `255` a comparison from one to the other makes no
     sense.  They can have the same bit pattern, yet test as not equal.  This
     is the source of many subtle and hard to find bugs.
 
     The same problem can occur with all of the integral types. For example with
-    16-bit short int unsigned ranges from -32768 to 32767, and the signed short
-    ranges from 0 to 65535.
+    16-bit short int unsigned ranges from `-32768` to `32767`, and the signed short
+    ranges from `0` to `65535`.
 
     To fix, if you are sure that all the values for both things being compared
     fall into the overlap where their values are the same, you can static_cast
     one type to the other, if you must, but if you can change one of the types
     it's a better solution.  If you are sure that you can fit all values into
     the compared range, i.e. positive numbers from
-    0 to (1<<(sizeof(IntegralType)*8-1))-1, it would make more sense to
-    declare the signed one as an unsigned equivalent, (perhaps size_t).  In
+    `0` to `(1<<(sizeof(IntegralType)*8-1))-1`, it would make more sense to
+    declare the signed one as an unsigned equivalent, (perhaps `size_t`).  In
     general, if you don't intend for a variable to ever have negative values,
     take advantage of the diagnostic capabilities of the compiler and
-    declare it as an unsigned type, often size_t.  After you've done this, if you see the
+    declare it as an unsigned type, often `size_t`.  After you've done this, if you see the
     warning again for one of these same variables, it is warning you of this
     same danger again.
 
     This often shows up with loop counters.  We all learned to use int, but
-    if it's truly counting only positive numbers, size_t is better.
+    if it's truly counting only positive numbers, `size_t` is better.
 
-**missing braces around initializer for ‘main()::X**
+#### missing braces around initializer for ‘main()::X
 
-    **-Wmissing-braces** - enable the warning (also turned on by -Wall)[[BR]]
-    **-Wno-missing-braces** - disable the warning
+  * `-Wmissing-braces` - enable the warning (also turned on by `-Wall`)
+  * `-Wno-missing-braces` - disable the warning
 
     This warning is trying to let you know that what you think you're
     initializing may not actually be what you're initializing.
 
-```
+    ```c++
         struct X { int i; int j;};
         struct Y { struct X x; int j; };
 
         Y y={1,2};
         return 0;
+    ```
 
-```
     The above example initializes both the elements of X in Y, but doesn't
     initialize j.  Change to:
 
@@ -654,110 +650,114 @@ See [standards](http://gcc.gnu.org/onlinedocs/gcc/Standards.html).
 
         ```int a[2][2]={ {0,1},2};``` or ```int a[2][2]={ 0, {1,2}};```
 
-**deprecated conversion from string constant to ‘char*’**
-    **-Wwrite-strings** - enable this warning (disabled by default for C and enabled by default for C++)[[BR]]
-    **-Wno-write-strings** - disable this warning
+#### deprecated conversion from string constant to `char*`
 
-        For C will warn about trying to modify string constants, but only if defined const.
-        For C++ often symptomatic of a real bug since string literals are not writeable in C++.
+  * `-Wwrite-strings` - enable this warning (disabled by default for C and enabled by default for C++)
+  * `-Wno-write-strings` - disable this warning
 
-        This one shows up when you have a string literal, like "Hello world!" which
-        is arguably const data, and you assign it no a non-const char* either
-        directly or via passing as an argument to a functions which expects a non-const char *.
-        both:
-            ```
-               char* cp="Hello world!";
-            ```
-        and
-            ``` c++
-                void foo(char *cp);
-                foo("Hello world")
-            ```
-        will get this warning because you're using a string literal where a char*
-        is expected.  If you say, so what?  See if you can predict what will print
-        in the example below.
+      For C will warn about trying to modify string constants, but only if defined const.
+      For C++ often symptomatic of a real bug since string literals are not writeable in C++.
 
-        ``` c++
-        #include <iostream>
+      This one shows up when you have a string literal, like `"Hello world!"` which
+      is arguably const data, and you assign it no a non-const `char*` either
+      directly or via passing as an argument to a functions which expects a non-const `char *`.
+      both:
+      ```c++
+          char* cp="Hello world!";
+      ```
+      and
+      ```c++
+          foo(char *cp);
+          foo("Hello world");
+      ```
+      will get this warning because you're using a string literal where a char*
+      is expected.  If you say, so what?  See if you can predict what will print
+      in the example below.
 
-        void
-        foo(char *cp)
-        {
-            cp[0]='W';
-        }
+      ``` c++
+      #include <iostream>
 
-        int main()
-        {
-                char *str="Hello, world";
-                foo(str);
-                std::cout << str << std::endl;
-        }
- ```
+      void
+      foo(char *cp)
+      {
+          cp[0]='W';
+      }
 
-        If you said that Wello, world will print, think again.  Your most likely
-        output is something like:
-                **Segmentation fault (core dumped)**
-        A string literal is put into a section that is read only and trying to
-        write to it makes things blow up!
+      int main()
+      {
+          char *str="Hello, world";
+          foo(str);
+          std::cout << str << std::endl;
+      }
+      ```
 
-        The right fix is to make anything that a string literal can be assigned
-        to a const char*.
-        Unfortunately, sometimes you can't fix the problem at the source, because
-        it's someone else's code, and you can't change the declaration.  For
-        example, if you had this function:
+      If you said that `Wello, world` will print, think again.  Your most likely
+      output is something like:
+      ```
+      **Segmentation fault (core dumped)**
+      ```
+      A string literal is put into a section that is read only and trying to
+      write to it makes things blow up!
 
-        ```
-        int PyArg_ParseTupleAndKeywords(PyObject *arg, PyObject *kwdict,
-                                char *format, char **kwlist, ...);
-        ```
+      The right fix is to make anything that a string literal can be assigned
+      to a `const char*`.
+      Unfortunately, sometimes you can't fix the problem at the source, because
+      it's someone else's code, and you can't change the declaration.  For
+      example, if you had this function:
 
-        and you had a keyword list to pass it that looked like this:
+      ```c
+      int PyArg_ParseTupleAndKeywords(PyObject *arg, PyObject *kwdict,
+                              char *format, char **kwlist, ...);
+      ```
 
-        ```
-        static char *kwlist[] = {"fget", "fset", "fdel", "doc", 0};
-                if (!PyArg_ParseTupleAndKeywords(args, kwds, "|OOOO:property",
-                                          kwlist, &get, &set, &del, &doc))
-        ```
+      and you had a keyword list to pass it that looked like this:
 
-        you would get the warning on the kwlist assignment, because you're
-        assigning a const char * to char *, but when you correctly change
-        it to:
+      ```c
+      static char *kwlist[] = {"fget", "fset", "fdel", "doc", 0};
+              if (!PyArg_ParseTupleAndKeywords(args, kwds, "|OOOO:property",
+                                               kwlist, &get, &set, &del, &doc))
+      ```
 
-        ``` c++
-        static const char *kwlist[] = {"fget", "fset", "fdel", "doc", 0};
-        ```
+      you would get the warning on the kwlist assignment, because you're
+      assigning a `const char *` to `char *`, but when you correctly change
+      it to:
 
-        to get rid of the waring you'll get a warning on the call to
-        PyArg_ParseTupleAndKeywords:
+      ```c
+      static const char *kwlist[] = {"fget", "fset", "fdel", "doc", 0};
+      ```
 
-            error: invalid conversion from ‘const char**’ to ‘char**’
+      to get rid of the waring you'll get a warning on the call to
+      `PyArg_ParseTupleAndKeywords`:
+      ```
+          error: invalid conversion from ‘const char**’ to ‘char**’
+      ```
+      because the library function was declared as taking a `char **`
+      for the fourth argument.  Your only recourse is to cast away
+      the constness with a `const_cast`:
 
-        because the library function was declared as taking a char **
-        for the fourth argument.  Your only recourse is to cast away
-        the constness with a const_cast:
+      ```c
+      if (!PyArg_ParseTupleAndKeywords(args, kwds, "|OOOO:property",
+                                       const_cast<char **>(kwlist), &get, &set, &del, &doc))
+      ```
 
-        ```
-        if (!PyArg_ParseTupleAndKeywords(args, kwds, "|OOOO:property",
-                                          const_cast<char **>(kwlist), &get, &set, &del, &doc))
-        ```
-
-        Annoying, yet more correct than before, and your code maintains type correctness. 
+      Annoying, yet more correct than before, and your code maintains type correctness. 
 You just cast away the correct constness for the brain damaged external routine.
 
-**dereferencing type-punned pointer will break strict-aliasing rules**
-    this warning is only active when strict-aliasing optimization is active
+#### dereferencing type-punned pointer will break strict-aliasing rules
 
-    **-Wstrict-aliasing** - equivalent to -Wstring-aliasing=3 (included in -Wall)[[BR]]
-    **-Wstrict-aliasing=N** where N is in {1,2,3} - Higher N implies less false positives, at the expense of more work.  Currently there are 3 levels.[[BR]]
-        Level 1: Most agressive, quick, very few false negatives, but many false positives.  Might use if higher levels don't warn, but turning on -fstrict-aliasing breaks the code.  Warns about pointer conversions even if pointer not dereferenced.[[BR]]
-        Level 2: Aggressive, quick, not too precise.  Less false positives than Level 1, but more false negatives.  Only warns if pointer is dereferenced.[[BR]]
-        Level 3: Very few false positives and very few false negatives--the default.[[BR]]
-    **-fstrict-aliasing** - also turned on by -O2, -O3 and -Os.  Tells the compiler that it's ok to do a certain class of optimization based on the type of expressions.  In particular you're promising by using this flag that an object of one type won't reside at the same address as an object of an incompatible type.[[BR]]
-    **-fno-strict-aliasing** - turns off this optimization.  If this changes the behavior of your code, you have a problem in your code.
+this warning is only active when strict-aliasing optimization is active
+
+  * `-Wstrict-aliasing` - equivalent to `-Wstring-aliasing=3` (included in `-Wall`)
+  * `-Wstrict-aliasing=N` where N is in {1,2,3} - Higher N implies less false positives, at the expense of more work.  Currently there are 3 levels.
+      * Level 1: Most agressive, quick, very few false negatives, but many false positives.  Might use if higher levels don't warn, but turning on `-fstrict-aliasing` breaks the code.  Warns about pointer conversions even if pointer not dereferenced.
+      * Level 2: Aggressive, quick, not too precise.  Less false positives than Level 1, but more false negatives.  Only warns if pointer is dereferenced.
+      * Level 3: Very few false positives and very few false negatives — the default.
+  * `-fstrict-aliasing` - also turned on by `-O2`, `-O3` and `-Os`.  Tells the compiler that it's ok to do a certain class of optimization based on the type of expressions.  In particular you're promising by using this flag that an object of one type won't reside at the same address as an object of an incompatible type.
+  * `-fno-strict-aliasing` - turns off this optimization.  If this changes the behavior of your code, you have a problem in your code.
 
     This is trying to let you know that you are asking the compiler to do undefined behavior and it may not do what you think it will do.  As the optimization level increases, the likelihood that you won't like what it does will increase.  I show a simple example later that surprisingly generates the wrong result when optimization at any level is turned on.  Ignore this warning at your own peril.  You are unlikely to care for the undefined behavior that results.
-```
-From the C++ Standard, section 3.10 Lvalues and rvalues
+    ```
+    From the C++ Standard, section 3.10 Lvalues and rvalues
       15   If a program attempts to access the stored value of an object through an lvalue of other than
           one of the following types the behavior is undefined
         — the dynamic type of the object,
@@ -769,7 +769,7 @@ From the C++ Standard, section 3.10 Lvalues and rvalues
           (including, recursively, a member of a subaggregate or contained union),
         — a type that is a (possibly cv-qualified) base class type of the dynamic type of the object,
         — a char or unsigned char type.
-```
+    ```
 The following program generates 6 warnings about breaking strict-aliasing rules, and many would dismiss them.  The correct output of the program is:
 
 00000020
@@ -884,7 +884,7 @@ _Z10swaphalvesj:
 
   You can also accomplish the same thing by using memcpy with char* to move the data around for the swap, and it will probably be as efficient.  Wait, you ask me, how can that be?  The will be at least to calls to memcpy added to the mix!  Well gcc and other modern compilers have smart optimizers and will, in many cases, (including this one), elide the calls to memcpy.  That makes it the most portable, and as efficient as any other method.  Here's how it would look:
 
-## memcpy version, compliant to C and C++ specs and efficient #
+## `memcpy` version, compliant to C and C++ specs and efficient
 
 ``` c++
 uint32_t
@@ -900,7 +900,7 @@ swaphalves(uint32_t a)
     return a;
 }
 ```
-  For the above code, a C compiler will generate code similar to the previous solution, but with the addition of two calls to memcpy (possibly optimized out).  gcc generates code identical to the previous solution.  You can imagine other variants that substitute reading and writing through a char pointer locally for the calls to memcpy.
+  For the above code, a C compiler will generate code similar to the previous solution, but with the addition of two calls to `memcpy` (possibly optimized out). GCC generates code identical to the previous solution.  You can imagine other variants that substitute reading and writing through a char pointer locally for the calls to `memcpy`.
 
 ## Suppressing Warnings in GCC ##
 
@@ -914,22 +914,20 @@ Beginning with GCC 3.1, for a particular file, you can turn off all warnings inc
 ```
 It can be specified anywhere in the file, and code that precedes the pragma in the file will be unaffected.  The intent of declaring a file a system header, is for operating system specific code that can't be strictly conforming C or C++.  This should not be seen as a handy way of turning off bothersome warnings.  Many (''most?'') warnings point to real issues and should be dealt with appropriately.
 
-## Using -i to make GCC think all files in a directory are system headers #
-You can also turn off warnings for all files in a directory, by putting the directory into the include search path with -i instead of -I
+## Using `-i` to make GCC think all files in a directory are system headers #
+You can also turn off warnings for all files in a directory, by putting the directory into the include search path with `-i` instead of `-I`
 
-The -idirectoryName command line option adds its argument to the list of directories to search for headers, just like -I. Any headers found in that directory will be considered system headers. It also has the side effect of changing the inclusion order, in that all files included from directories specified with -i are included ''after'' files included from directories specified via -I.  If the directory is specified with both -I and -i it is still only searched after normal includes as part of the system include directories.  This may be appropriate if you have to deal with other's spotty code that generates a lot of warnings that you can't fix.
+The `-idirectoryName` command line option adds its argument to the list of directories to search for headers, just like `-I`. Any headers found in that directory will be considered system headers. It also has the side effect of changing the inclusion order, in that all files included from directories specified with `-i` are included ''after'' files included from directories specified via `-I`.  If the directory is specified with both `-I` and `-i` it is still only searched after normal includes as part of the system include directories.  This may be appropriate if you have to deal with other's spotty code that generates a lot of warnings that you can't fix.
 
-If you turn off warnings for files that are shared with your users, you need to be able to see the warnings yourself so that as new problems arise you will see them.  You can turn on warnings back on for system headers when you compile with:
+If you turn off warnings for files that are shared with your users, you need to be able to see the warnings yourself so that as new problems arise you will see them.  You can turn on warnings back on for system headers when you compile with `-Wsystem-headers`
 
--Wsystem-headers
-
-This makes GCC print warning messages for constructs found in system header files that would normally not be seen. Using -Wall in conjunction with this option will not warn about unknown pragmas in system headers.  For that, -Wunknown-pragmas must also be used.
+This makes GCC print warning messages for constructs found in system header files that would normally not be seen. Using `-Wall` in conjunction with this option will not warn about unknown pragmas in system headers.  For that, `-Wunknown-pragmas` must also be used.
 
 ## Turning off warnings locally with gcc ##
 So.  Suppose you are getting a warning and have checked the code and are ''sure'' that it's a spurious warning.  There's nothing wrong.  ''If'' the warning is controllable via a command line -W option, then you can (if you have GCC version ''4.2'' or newer) turn it off temporarily.  First you need to find out what the option might be, then if it exists turn it off via a pragma.  How you do this varies a bit with GCC version.
 ===== Finding out what option controls the warning
  -fdiagnostics-show-option::
-  In GCC, for versions 4.2 and higher, this option instructs the diagnostic machinery to add text to each diagnostic emitted, which indicates which command line option directly controls that diagnostic, when such an option is known to the diagnostic machinery.  The added text will look similar to [-Wsign-compare].  If you see this, that tells you that the -Wsign-compare command line option turns this warning on.
+  In GCC, for versions 4.2 and higher, this option instructs the diagnostic machinery to add text to each diagnostic emitted, which indicates which command line option directly controls that diagnostic, when such an option is known to the diagnostic machinery.  The added text will look similar to [-Wsign-compare].  If you see this, that tells you that the `-Wsign-compare` command line option turns this warning on.
 
 ## Turning the warnings off and on ##
 I want to particularly thank Jonathan Wakely for his willingness to help and for the great help he offered on the gcc-help mailing list.  It's people like him that make open source work.  Without his help it would have taken me much longer to write this section.  Any problems of course are my fault;)  In addition to picking Jonathan's brain, I read the appropriate source in diagnostics.c and perused many releases of GCC documentation to get this information.
@@ -974,9 +972,9 @@ foo()
 
 ====== version 4.2.  You can turn them off but then what?
 So starting from 4.2 but before 4.6, just put near the top of the file something like:
-
+```c
 #pragma GCC diagnostic ignored "-Wdeprecated-declarations"
-
+```
 to turn off warnings from that point forward in the file of the use of deprecated declarations.  Problematically, you have no way of knowing what the user had this option set to.  They might have already had the warnings turned on, they might have had them set to ignore, or they might have had them set to cause an error.  At the end of the file, if you do nothing else, the diagnostic for deprecated declarations stays ignored for anything that includes your file.  You can set them to ignored, error, or warning at the end of the file before exiting, but you don't know which to use.  This is sure to cause angst.
 ====== version 4.6 Now you can restore the user's flags
 For version 4.6 or later, you can save the state of the user's diagnostic flags.
@@ -1068,10 +1066,10 @@ Clang supports most GCC warnings, see [GCC warning options](http://gcc.gnu.org/o
 and
 [controlling errors and warnings](https://clang.llvm.org/docs/UsersManual.html#controlling-errors-and-warnings).
 
-The options -Wpedantic  -Wall and -Wextra will enable nearly all warnings, a good start 
+The options `-Wpedantic`, `-Wall`, and `-Wextra` will enable nearly all warnings, a good start 
 and a guide to eliminate warnings by recoding as far as possible.
 
--Wall turns on the following warning flags:
+`-Wall` turns on the following warning flags:
 ```
   -Waddress
   -Warray-bounds (only with -O2)
@@ -1104,8 +1102,9 @@ and a guide to eliminate warnings by recoding as far as possible.
   -Wunused-variable
   -Wvolatile-register-var
 ```
--Wextra
-    This enables some extra warning flags that are not enabled by -Wall. 
+
+`-Wextra`
+    This enables some extra warning flags that are not enabled by `-Wall`. 
 (This option used to be called -W. The older name is still supported, but the newer name is more descriptive.)
 ```
   -Wclobbered
@@ -1119,8 +1118,9 @@ and a guide to eliminate warnings by recoding as far as possible.
   -Wuninitialized
   -Wunused-parameter (only with -Wunused or -Wall)
   -Wunused-but-set-parameter (only with -Wunused or -Wall)
- ```
-The option -Wextra also prints warning messages for the following cases:
+```
+
+The option `-Wextra` also prints warning messages for the following cases:
 ```
   A pointer is compared against integer zero with `<', `<=', `>', or `>='.
   (C++ only) An enumerator and a non-enumerator both appear in a conditional expression.
@@ -1133,9 +1133,9 @@ However, it may still be necessary to suppress those that are not providing any 
 
 Many of the method discussed above for GCC should be useful.
 
-To ignore via a command line, to an option like "-Wunused-variable" add a preceeding "no-" thus: "-Wno-unused-variable".
+To ignore via a command line, to an option like `-Wunused-variable` add a preceeding `no-` thus: `-Wno-unused-variable`.
 
-In a b2/bjam jamfile.v2, add, for example:
+In a b2/bjam `jamfile.v2`, add, for example:
 ```
 <toolset>clang:<cxxflags>-Wno-reorder
 <toolset>clang:<cxxflags>-Wno-unused-variable
