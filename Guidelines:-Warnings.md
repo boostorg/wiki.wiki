@@ -88,7 +88,7 @@ and [MSVC](https://docs.microsoft.com/en-us/cpp/preprocessor/warning?view=vs-201
 ```
 If you are using b2, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce `warnings-as-errors` portably with the feature `<warnings-as-errors>=on` (default is `off`).
 
-### Reasons to eliminate or suppress warnings: ###
+## Reasons to eliminate or suppress warnings:
 
 1. To allow users, whose environment requires no warnings, to use Boost code.
 2. To avoid the nuisance, perhaps overwhelming, of spurious warning messages.
@@ -172,7 +172,7 @@ pow_test.cpp
 using native typeof
 ```
 
-#### Making Visual Studio options the default for all projects
+### Making Visual Studio options the default for all projects
 
 If you **really, really** wish to make **all**  of your VS projects in **all** VS solutions 
 compile with other options **by default**, you might consider (carefully) editing the VC wizard.
@@ -262,7 +262,7 @@ project
 
 </details>
 
-#### Defining warnings as errors
+### Defining warnings as errors
 
   Using warning-as-errors will make it hard to miss or ignore warnings.
   Microsoft command line option `/WX`, makes all warnings errors, but this may be too drastic a step for most users.
@@ -402,11 +402,11 @@ Other possible workarounds (in case you have several unused variables):
 - You can use compiler flags to disable some diagnostics for certain translation units.
 - You can always factor out platform dependent code to multiple files and have the #ifdef on includes.
 
-## Specific Warnings and Suggested Actions. ##
+# Specific Warnings and Suggested Actions
 
 **These are just few ideas for starters, and need more, especially for GCC. Suggestions may be wrong!**
 
-## Warning from Microsoft Visual Studio C++ and other tools ##
+## Warning from Microsoft Visual Studio C++
 
 See [Microsoft C++ Compiler warnings](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warnings-c4800-through-c4999?view=vs-2017).
 
@@ -984,7 +984,7 @@ These macro names won't collide with GCC macros since theirs start with one or t
 
 A list of GCC [common predefined macros](http://gcc.gnu.org/onlinedocs/cpp/Common-Predefined-Macros.html#Common-Predefined-Macros).
 
-### Clang
+## Clang
 
 TODO: `__has_warning` macro.
 
@@ -1140,28 +1140,28 @@ j:\cpp\svg\warning_1\warning_1.cpp(66): warning C4701: potentially uninitialized
 All this shows that eliminating warnings is usually much less trouble, and more important, is much clearer and uncluttered.
 
 
-### Intel
+## Intel
 
 Information needed here.
 
-### Darwin/MacOS
+## Darwin/MacOS
 
 Information needed here.
 
-### ACC
+## ACC
 
 Information needed here.
 
-### Borland
+## Borland
 
 Information needed here.
 
-### Sun
+## Sun
 
 [Sun compiler](https://docs.oracle.com/cd/E19205-01/819-5267/index.html) some Sun workarounds
 to some [Sun compiler errors/warnings](https://docs.oracle.com/cd/E19205-01/819-5267/bkayc/index.html).
 
-### Other C++ Language tools
+## Other C++ Language tools
 
 There are, of course, many other bug/bad-feature finding tools.
 
