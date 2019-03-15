@@ -16,7 +16,7 @@ Despite some updates made in the conversion from Trac to Markdown, suitable for 
 
 
 
-## Avoid, Eliminate, Suppress, or Document warnings. ##
+# Avoid, Eliminate, Suppress, or Document warnings
 
 Boost regards unheeded warnings as a Bad Thing.
 
@@ -453,7 +453,7 @@ localise the warnings as far as possible by using push'n'pop pragmas (see above)
  | C6385 | invalid data: accessing <buffer name>, the readable size is <size1> bytes, but <size2> bytes may be read. | Code analyzer False warning C6385 when a function result is used as an array index. See [https://connect.microsoft.com/VisualStudio/feedback/details/281033/] suggests this can be suppressed, unless a check on array bounds is wanted/necessary. | 
 
 
-## Warnings from GCC ##
+## Warnings from GCC
 
 With older versions of GCC, it was more difficult to deal with warnings 
 because there was no way to _locally_ silence individual warnings. 
@@ -471,59 +471,23 @@ This is an unresolved difficulty when using GCC versions prior to 4.6.
 So more emphasis should be placed on fixing warnings, for example using `static_cast`, or providing missing items.
 
 
-## Turning on Warnings ##
+### Turning on Warnings
 
 GCC uses command line options to turn on warnings: 
 [GNU C++ Options to Request or Suppress Warnings](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html).
 
-If you want to turn **on** warnings about unused variables you would add, for example, 
-`-Wunused-variable` to the command line.
+If you want to turn **on** warnings about unused variables you would add, for example, `-Wunused-variable` to the command line.
 Some of the command line options such as `-Wall`, `-Wextra`, and `-pedantic` turn on groups of warnings as detailed below. 
-Sometimes a group is almost right, but not quite.
-If you want `-pedantic`, for example, but without warnings about the use of `long long` for use with C++98, 
-you could say `-pedantic -Wno-long-long`. 
+Sometimes a group is almost right, but not quite. 
+If you want `-pedantic`, for example, but without warnings about the use of `long long` for use with C++98, you could say `-pedantic -Wno-long-long`. 
 You could also say `-pedantic -std=c++0x` since `long long` is in that version of the spec. 
 
 In general, any diagnostic option specified as `-Woption-name` can be turned **off** with `-Wno-option-name`.
 
+Be aware that warning groups can change over time. For the most up-to-date list follow to [the documentation](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html), or you can list enabled warnings by invoking the compiler appending `-Q --help=warnings` to your flags (e.g. `g++ -O2 -Wall -Q --help=warnings`).
 
-  * `-Wall` - enables all the warnings about constructions that some users consider questionable, 
-and that are easy to avoid (or modify to prevent the warning), even in conjunction with macros.
- This also enables some language-specific warnings described 
-in C++ Dialect Options and Objective-C and Objective-C++ Dialect Options. 
 
-    For specific information on any of these warnings see http://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
-
- * `-Wall` - turns on the following warning flags:
-
-              -Waddress
-              -Warray-bounds (only with -O2)
-              -Wc++0x-compat
-              -Wchar-subscripts
-              -Wimplicit-int
-              -Wimplicit-function-declaration
-              -Wcomment
-              -Wformat
-              -Wmain (only for C/ObjC and unless -ffreestanding)
-              -Wmissing-braces
-              -Wnonnull
-              -Wparentheses
-              -Wpointer-sign
-              -Wreorder
-              -Wreturn-type
-              -Wsequence-point
-              -Wsign-compare (only in C++)
-              -Wstrict-aliasing
-              -Wstrict-overflow=1
-              -Wswitch
-              -Wtrigraphs
-              -Wuninitialized
-              -Wunknown-pragmas
-              -Wunused-function
-              -Wunused-label
-              -Wunused-value
-              -Wunused-variable
-              -Wvolatile-register-var
+ * `-Wall` - enables all the warnings about constructions that some users consider questionable, and that are easy to avoid (or modify to prevent the warning), even in conjunction with macros.
 
     Note that some warning flags are not implied by `-Wall`.
     Some warn about constructions that users generally do not consider questionable, 
@@ -534,36 +498,24 @@ in C++ Dialect Options and Objective-C and Objective-C++ Dialect Options.
  * `-Wextra` - enables some extra warning flags that are not enabled by `-Wall`.
    (This option used to be called `-W`. The older name is still supported, but the newer name is more descriptive.)
 
-              -Wclobbered
-              -Wempty-body
-              -Wignored-qualifiers
-              -Wmissing-field-initializers
-              -Wmissing-parameter-type (C only)
-              -Wold-style-declaration (C only)
-              -Woverride-init
-              -Wsign-compare
-              -Wtype-limits
-              -Wuninitialized
-              -Wunused-parameter (only with -Wunused or -Wall)
-
     The option `-Wextra` also prints warning messages for the following cases:
 
       * A pointer is compared against integer zero with `<`, `<=`, `>`, or `>=`.
       * (C++ only) An enumerator and a non-enumerator both appear in a conditional expression.
       * (C++ only) Ambiguous virtual bases.
-      * (C++ only) Subscripting an array which has been declared `register`.
-      * (C++ only) Taking the address of a variable which has been declared `register`.
-      * (C++ only) A base class is not initialized in a derived class' copy constructor.
+      * (C++ only) Subscripting an array that has been declared register.
+      * (C++ only) Taking the address of a variable that has been declared register.
+      * (C++ only) A base class is not initialized in the copy constructor of a derived class.
 
   * `-pedantic` or `-Wpedantic`
 
     Tells GCC that you intend to adhere to a particular version of a language standard. 
-    Causes GCC to issue all required diagnostics of version of the C or C++ language standard as given by the `-std=xxxx` option (the default is `-std=gnu++98` for C++).
+    Causes GCC to issue all required diagnostics of version of the C or C++ language standard as given by the `-std=xxxx` option.
 
     Also warns about the use of GCC extensions.
     (This would, for instance, warn about the use of `#ident`, which is a non-standard, GCC extension.)
 
-    Some of the warnings this option will trigger can be suppressed, such as the use of `long long` in C++98 code with `-Wno-long-long`, but many cannot.
+    Some of the warnings this option will trigger can be suppressed, such as the use of `long long` in C++98 code with `-Wno-long-long`, but many cannot (more information in suppression section).
 
     Using `-pedantic` makes it easier to write portable code.
 
@@ -573,7 +525,7 @@ in C++ Dialect Options and Objective-C and Objective-C++ Dialect Options.
     See [standards](http://gcc.gnu.org/onlinedocs/gcc/Standards.html).
 
 
-## Specific Warnings and Suggested Actions
+### Specific Warnings and Suggested Actions
 
 #### comparison between signed and unsigned integer expressions
 
@@ -741,35 +693,29 @@ in C++ Dialect Options and Objective-C and Objective-C++ Dialect Options.
       ```
 
       Annoying, yet more correct than before, and your code maintains type correctness. 
-You just cast away the correct constness for the brain damaged external routine.
+      You just cast away the correct constness for the brain damaged external routine.
 
 #### dereferencing type-punned pointer will break strict-aliasing rules
 
-this warning is only active when strict-aliasing optimization is active
+By default this warning is active when strict-aliasing optimizations are performed. It tries to let you know that you are asking the compiler to do undefined behavior and it may not do what you think it will do.  As the optimization level increases, the likelihood that you won't like what it does will increase.  I show a simple example later that surprisingly generates the wrong result when optimization at any level is turned on.  Ignore this warning at your own peril.  You are unlikely to care for the undefined behavior that results.
+
+From the C++ Standard, section [\[basic.lval\]/11](http://eel.is/c++draft/basic.lval#11)
+> If a program attempts to access the stored value of an object through a glvalue whose type is not similar ([\[conv.qual\]](http://eel.is/c++draft/conv.qual)) to one of
+> the following types the behavior is undefined:
+>   - the dynamic type of the object,
+>   - a type that is the signed or unsigned type corresponding to the dynamic type of the object, or
+>   - a `char`, `unsigned char`, or `std::byte` type.
+>
+> If a program invokes a defaulted copy/move constructor or copy/move assignment operator for a union of type `U` with a glvalue argument that does not denote an object of type _cv_ `U` within its lifetime, the behavior is undefined. [ _Note:_ Unlike in C, C++ has no accesses of class type. — _end note_ ]
 
   * `-Wstrict-aliasing` - equivalent to `-Wstring-aliasing=3` (included in `-Wall`)
-  * `-Wstrict-aliasing=N` where N is in {1,2,3} - Higher N implies less false positives, at the expense of more work.  Currently there are 3 levels.
+  * `-Wstrict-aliasing=N` where `N` is a level in {1,2,3} - Higher level implies less false positives, at the expense of more work.
       * Level 1: Most agressive, quick, very few false negatives, but many false positives.  Might use if higher levels don't warn, but turning on `-fstrict-aliasing` breaks the code.  Warns about pointer conversions even if pointer not dereferenced.
       * Level 2: Aggressive, quick, not too precise.  Less false positives than Level 1, but more false negatives.  Only warns if pointer is dereferenced.
       * Level 3: Very few false positives and very few false negatives — the default.
   * `-fstrict-aliasing` - also turned on by `-O2`, `-O3` and `-Os`.  Tells the compiler that it's ok to do a certain class of optimization based on the type of expressions.  In particular you're promising by using this flag that an object of one type won't reside at the same address as an object of an incompatible type.
   * `-fno-strict-aliasing` - turns off this optimization.  If this changes the behavior of your code, you have a problem in your code.
 
-    This is trying to let you know that you are asking the compiler to do undefined behavior and it may not do what you think it will do.  As the optimization level increases, the likelihood that you won't like what it does will increase.  I show a simple example later that surprisingly generates the wrong result when optimization at any level is turned on.  Ignore this warning at your own peril.  You are unlikely to care for the undefined behavior that results.
-    ```
-    From the C++ Standard, section 3.10 Lvalues and rvalues
-      15   If a program attempts to access the stored value of an object through an lvalue of other than
-          one of the following types the behavior is undefined
-        — the dynamic type of the object,
-        — a cv-qualified version of the dynamic type of the object,
-        — a type similar (as defined in 4.4) to the dynamic type of the object,
-        — a type that is the signed or unsigned type corresponding to the dynamic type of the object,
-        — a type that is the signed or unsigned type corresponding to a cv-qualified version of the dynamic type of the object,
-        — an aggregate or union type that includes one of the aforementioned types among its member
-          (including, recursively, a member of a subaggregate or contained union),
-        — a type that is a (possibly cv-qualified) base class type of the dynamic type of the object,
-        — a char or unsigned char type.
-    ```
 The following program generates 6 warnings about breaking strict-aliasing rules, and many would dismiss them.  The correct output of the program is:
 
 00000020
@@ -783,7 +729,7 @@ but when optimization is turned on it's:
 THAT's what the warning is trying to tell you, that the optimizer is going to do things that you don't like.
   In this case seeing that acopy is set to a and never touched again, strict aliasing lets it optimize by just returning the original value of a at the end.
 
-## Broken version ##
+#### Broken version
 ``` c++
 uint32_t
 swaphalves(uint32_t a)
@@ -851,7 +797,7 @@ but your mileage may vary in C++, almost all compilers support it, but the spec 
 after this discussion I'll have another solution with memcpy that may be slightly less efficient, (but
 probably not), and is supported by both C and C++):
 
-## Union version. Fixed for C but not guaranteed portable to C++ ##
+#### Union version. Fixed for C but not guaranteed portable to C++
 
 ``` c++
 uint32_t
@@ -884,7 +830,7 @@ _Z10swaphalvesj:
 
   You can also accomplish the same thing by using memcpy with char* to move the data around for the swap, and it will probably be as efficient.  Wait, you ask me, how can that be?  The will be at least to calls to memcpy added to the mix!  Well gcc and other modern compilers have smart optimizers and will, in many cases, (including this one), elide the calls to memcpy.  That makes it the most portable, and as efficient as any other method.  Here's how it would look:
 
-## `memcpy` version, compliant to C and C++ specs and efficient
+#### `memcpy` version, compliant to C and C++ specs and efficient
 
 ``` c++
 uint32_t
@@ -902,19 +848,22 @@ swaphalves(uint32_t a)
 ```
   For the above code, a C compiler will generate code similar to the previous solution, but with the addition of two calls to `memcpy` (possibly optimized out). GCC generates code identical to the previous solution.  You can imagine other variants that substitute reading and writing through a char pointer locally for the calls to `memcpy`.
 
-## Suppressing Warnings in GCC ##
+### Suppressing Warnings in GCC
 
 With GCC there are a couple of options when you want to supress warnings.  First, beginning with version 3.1, since GCC won't report warnings for files that GCC considers ''system'' files, you can make GCC consider the problematic files system files.  This is heavy handed, makes it easy for problems to creep in unnoticed, but effective.  Second, beginning with version 4.2, you can suppress a particular class of warning either for an entire file, or (beginning at version 4.6), for a section of a file.
 
-## Supressing Warnings For A File By Making GCC See It As A System Header ##
-## Using a pragma to make GCC think a file or part of a file is a system header ##
+#### Supressing Warnings For A File By Making GCC See It As A System Header
+#### Using a pragma to make GCC think a file or part of a file is a system header
+
 Beginning with GCC 3.1, for a particular file, you can turn off all warnings including most warnings generated by the expansion of macros specified in a file by putting the following in a file
 ``` c++
 #pragma GCC system_header // File considered a system header.
 ```
 It can be specified anywhere in the file, and code that precedes the pragma in the file will be unaffected.  The intent of declaring a file a system header, is for operating system specific code that can't be strictly conforming C or C++.  This should not be seen as a handy way of turning off bothersome warnings.  Many (''most?'') warnings point to real issues and should be dealt with appropriately.
 
-## Using `-i` to make GCC think all files in a directory are system headers #
+However, if you are using some extension that is supported by almost all today compilers (like `-Wvariadic-macros` which is C99/C++11 feature, but supported by almost all C++03 compilers), or used only when available (conditionally turned on) — it could be the only option and is fine to proceed, but the commentary is required.
+
+#### Using `-i` to make GCC think all files in a directory are system headers
 You can also turn off warnings for all files in a directory, by putting the directory into the include search path with `-i` instead of `-I`
 
 The `-idirectoryName` command line option adds its argument to the list of directories to search for headers, just like `-I`. Any headers found in that directory will be considered system headers. It also has the side effect of changing the inclusion order, in that all files included from directories specified with `-i` are included ''after'' files included from directories specified via `-I`.  If the directory is specified with both `-I` and `-i` it is still only searched after normal includes as part of the system include directories.  This may be appropriate if you have to deal with other's spotty code that generates a lot of warnings that you can't fix.
@@ -923,20 +872,24 @@ If you turn off warnings for files that are shared with your users, you need to 
 
 This makes GCC print warning messages for constructs found in system header files that would normally not be seen. Using `-Wall` in conjunction with this option will not warn about unknown pragmas in system headers.  For that, `-Wunknown-pragmas` must also be used.
 
-## Turning off warnings locally with gcc ##
+#### Turning off warnings locally with GCC
 So.  Suppose you are getting a warning and have checked the code and are ''sure'' that it's a spurious warning.  There's nothing wrong.  ''If'' the warning is controllable via a command line -W option, then you can (if you have GCC version ''4.2'' or newer) turn it off temporarily.  First you need to find out what the option might be, then if it exists turn it off via a pragma.  How you do this varies a bit with GCC version.
 ===== Finding out what option controls the warning
  -fdiagnostics-show-option::
   In GCC, for versions 4.2 and higher, this option instructs the diagnostic machinery to add text to each diagnostic emitted, which indicates which command line option directly controls that diagnostic, when such an option is known to the diagnostic machinery.  The added text will look similar to [-Wsign-compare].  If you see this, that tells you that the `-Wsign-compare` command line option turns this warning on.
 
-## Turning the warnings off and on ##
+#### Turning the warnings off and on
 I want to particularly thank Jonathan Wakely for his willingness to help and for the great help he offered on the gcc-help mailing list.  It's people like him that make open source work.  Without his help it would have taken me much longer to write this section.  Any problems of course are my fault;)  In addition to picking Jonathan's brain, I read the appropriate source in diagnostics.c and perused many releases of GCC documentation to get this information.
 
 GCC provides the following pragmas to control warnings.
- #pragma GCC diagnostic push::
-  Available since GCC version 4.6, this pragma lets you remember diagnostic options in place at a particular time.  This pragma can occur on any line of a file.  The number of nested pushes is limited only by the size of memory and the size of an int index into the diagnostic information.
- #pragma GCC diagnostic pop::
-  Available since GCC version 4.6, this pragma lets you restore diagnostic options that were remembered by a diagnostic push. This pragma can occur on any line of a file.  The number of pops is limited by memory and the size of an int index into the diagnostic information.  At a pop information is moved from the table used by push into a history.  An unbalanced pop, i.e. popping when nothing is on the stack is harmless and will simply reassert the user's command line diagnostic choices.    Be careful, though, that you don't pop to soon.  In this example:
+```c
+#pragma GCC diagnostic push
+```
+Available since GCC version 4.6, this pragma lets you remember diagnostic options in place at a particular time.  This pragma can occur on any line of a file.  The number of nested pushes is limited only by the size of memory and the size of an int index into the diagnostic information.
+```c
+#pragma GCC diagnostic pop
+```
+Available since GCC version 4.6, this pragma lets you restore diagnostic options that were remembered by a diagnostic push. This pragma can occur on any line of a file.  The number of pops is limited by memory and the size of an int index into the diagnostic information.  At a pop information is moved from the table used by push into a history.  An unbalanced pop, i.e. popping when nothing is on the stack is harmless and will simply reassert the user's command line diagnostic choices.    Be careful, though, that you don't pop to soon.  In this example:
 ``` c++
 foo()
 {
@@ -1036,99 +989,15 @@ These macro names won't collide with GCC macros since theirs start with one or t
 
 A list of GCC [common predefined macros](http://gcc.gnu.org/onlinedocs/cpp/Common-Predefined-Macros.html#Common-Predefined-Macros).
 
-**Boost 1.46.1 libraries on a Fedora 7 Linux**
+### Clang
 
-[http://lists.boost.org/Archives/boost/2011/03/179178.php]
+TODO: `__has_warning` macro.
 
-Boost 1.46.1 libraries on a Fedora 7 Linux system with the default g++ 4.1.2.
-
-The warnings from the math library produce zillions of lines of output.  Each warning has a long description of the instantiation and then concludes with a couple of
-lines like this:
-
-``` sh
-./boost/math/special_functions/binomial.hpp:65:   instantiated from here
-./boost/mpl/assert.hpp:79: warning: lowering visibility of 'int
-mpl_::assertion_failed(typename mpl_::assert<C>::type) [with bool C =
-false]' to match its type
-```
-
-The workaround for this is to add
-
-```cxxflags=-Wno-attributes```
-
-to the <compileflags> and <linkflags> in user-config file
-
-Fixed by Redhat for g++ 4.5.1 on Fedora 14
-
-**Clang**
-
-Clang supports most GCC warnings, see [GCC warning options](http://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html)
-and
+Clang tries to be an inplace GCC and MSVC replacement, pretending for your code as GCC (defines `__GNUC__` macro) and MSVC (defines `_MSC_VER` macro), and supports most of their command line options (including warnings, however it might be doing just nothing). Please study a short but useful information in Clang documentation
 [controlling errors and warnings](https://clang.llvm.org/docs/UsersManual.html#controlling-errors-and-warnings).
 
-The options `-Wpedantic`, `-Wall`, and `-Wextra` will enable nearly all warnings, a good start 
-and a guide to eliminate warnings by recoding as far as possible.
+The GCC-like `-Wall`, `-Wextra`, and `-Wpedantic` warnings groups are present (MSVC-like `/W1`..`/W4` too), and will enable nearly all warnings, a good start and a guide to eliminate warnings by recoding as far as possible.
 
-`-Wall` turns on the following warning flags:
-```
-  -Waddress
-  -Warray-bounds (only with -O2)
-  -Wc++11-compat
-  -Wchar-subscripts
-  -Wenum-compare (in C/ObjC; this is on by default in C++)
-  -Wimplicit-int (C and Objective-C only)
-  -Wimplicit-function-declaration (C and Objective-C only)
-  -Wcomment
-  -Wformat
-  -Wmain (only for C/ObjC and unless -ffreestanding)
-  -Wmaybe-uninitialized
-  -Wmissing-braces (only for C/ObjC)
-  -Wnonnull
-  -Wparentheses
-  -Wpointer-sign
-  -Wreorder
-  -Wreturn-type
-  -Wsequence-point
-  -Wsign-compare (only in C++)
-  -Wstrict-aliasing
-  -Wstrict-overflow=1
-  -Wswitch
-  -Wtrigraphs
-  -Wuninitialized
-  -Wunknown-pragmas
-  -Wunused-function
-  -Wunused-label
-  -Wunused-value
-  -Wunused-variable
-  -Wvolatile-register-var
-```
-
-`-Wextra`
-    This enables some extra warning flags that are not enabled by `-Wall`. 
-(This option used to be called -W. The older name is still supported, but the newer name is more descriptive.)
-```
-  -Wclobbered
-  -Wempty-body
-  -Wignored-qualifiers
-  -Wmissing-field-initializers
-  -Wmissing-parameter-type (C only)
-  -Wold-style-declaration (C only)
-  -Wsign-compare
-  -Wtype-limits
-  -Wuninitialized
-  -Wunused-parameter (only with -Wunused or -Wall)
-  -Wunused-but-set-parameter (only with -Wunused or -Wall)
-```
-
-The option `-Wextra` also prints warning messages for the following cases:
-```
-  A pointer is compared against integer zero with `<', `<=', `>', or `>='.
-  (C++ only) An enumerator and a non-enumerator both appear in a conditional expression.
-  (C++ only) Ambiguous virtual bases.
-  (C++ only) Subscripting an array that has been declared `register'.
-  (C++ only) Taking the address of a variable that has been declared `register'.
-  (C++ only) A base class is not initialized in a derived class's copy constructor.
-```
 However, it may still be necessary to suppress those that are not providing any useful guidance and cannot be reasonably eliminated.
 
 Many of the method discussed above for GCC should be useful.
@@ -1145,7 +1014,9 @@ Clang also supports suppressing warnings by pragmas, see
 [diagnostic pragams](https://clang.llvm.org/docs/UsersManual.html#controlling-diagnostics-via-pragmas),
 for example:
 
-```#pragma clang diagnostic ignored "-Wno-unused-variable"```
+```c
+#pragma clang diagnostic ignored "-Wno-unused-variable"
+```
 
 In addition to all of the functionality provided by GCC’s pragma,
 Clang also allows you to push and pop the current warning state.
@@ -1274,28 +1145,28 @@ j:\cpp\svg\warning_1\warning_1.cpp(66): warning C4701: potentially uninitialized
 All this shows that eliminating warnings is usually much less trouble, and more important, is much clearer and uncluttered.
 
 
-**Intel**
+### Intel
 
 Information needed here.
 
-**Darwin /MacOS**
+### Darwin/MacOS
 
 Information needed here.
 
-**ACC**
+### ACC
 
 Information needed here.
 
-**Borland**
+### Borland
 
 Information needed here.
 
-**Sun**
+### Sun
 
 [Sun compiler](https://docs.oracle.com/cd/E19205-01/819-5267/index.html) some Sun workarounds
 to some [Sun compiler errors/warnings](https://docs.oracle.com/cd/E19205-01/819-5267/bkayc/index.html).
 
-## Other C++ Language tools ##
+### Other C++ Language tools
 
 There are, of course, many other bug/bad-feature finding tools.
 
