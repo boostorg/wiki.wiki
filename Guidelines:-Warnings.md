@@ -86,29 +86,20 @@ and [MSVC](https://docs.microsoft.com/en-us/cpp/preprocessor/warning?view=vs-201
 // Report warning 4164 as an error.
 #pragma warning( error : 164 ).
 ```
-If you are using b2/bjam, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce `warnings-as-errors` portably with the feature
-``` <warnings-as-errors>=on (default off)```.
+If you are using b2, then [Boost Build tutorial](https://boostorg.github.io/build/tutorial.html) describes in the how to enforce `warnings-as-errors` portably with the feature `<warnings-as-errors>=on` (default is `off`).
 
 ### Reasons to eliminate or suppress warnings: ###
 
 1. To allow users, whose environment requires no warnings, to use Boost code.
-
 2. To avoid the nuisance, perhaps overwhelming, of spurious warning messages.
-
 3. To improve code quality by focusing library writers' attention on potential problems.
-
 4. To improve portability by focusing developer attention on potentially non-portable code.
-
 5. To improve compliance with C++ Standard(s).
-
 6. To permit users using Boost libraries to set high warning levels for their code without being overwhelmed 
 with a blizzard of warnings from Boost libraries.
-
 7. To document that warnings have been considered by the library author or maintainer
 and are considered not a significant risk.
-
 8. To aid those working with rigorous coding standards like [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) to use Boost libraries.
-
 9. For Boost, keeping warning suppression local is more important than just suppressing a specific warning.
 
 # What to do - detailed suggestions and notes.
@@ -133,13 +124,10 @@ and note that it has a **won't fix** status.
 Briefly, **don't use `/Za` for ANYTHING. It's broken!**
 
 There are several problems:
-* Firstly, the latest compilers, especially VC14, is "pretty conformant" and so code is likely to be portable anyway.
-* Secondly, there is a compiler bug(s) which means that valid standard-conforming code fails to compile, 
-* and this is marked 'won't fix'.
-* Thirdly, is the probable need to link to other libraries, for example regex,
- serialization that also **must** be built with the `/Za` option, but some will fail to compile.
-* Finally, since there is no way to distinguish libraries built with and without this option by filename, 
- so that they cannot co-exist: this is a recipe for confusion and trouble!
+  * Firstly, the latest compilers, especially VC14, is "pretty conformant" and so code is likely to be portable anyway.
+  * Secondly, there is a compiler bug(s) which means that valid standard-conforming code fails to compile, and this is marked 'won't fix'.
+  * Thirdly, is the probable need to link to other libraries, for example regex, serialization that also **must** be built with the `/Za` option, but some will fail to compile.
+  * Finally, since there is no way to distinguish libraries built with and without this option by filename, so that they cannot co-exist: this is a recipe for confusion and trouble!
 
 **The ultimate test of C++ code portability is still testing on as wide a variety of platforms as possible.**
 
@@ -186,8 +174,10 @@ using native typeof
 
 #### Making Visual Studio options the default for all projects
 
-(If you **really, really** wish to make **all**  of your VS projects in **all** VS solutions 
+If you **really, really** wish to make **all**  of your VS projects in **all** VS solutions 
 compile with other options **by default**, you might consider (carefully) editing the VC wizard.
+
+<details><summary>Editing the VC wizard</summary>
 
 You can use any text editor, very carefully, to change from the Microsoft defaults, 
 after saving a copy of the original of
@@ -214,6 +204,8 @@ CLTool.WarningLevel = WarningLevel_4; // change from 3 to 4 to making the defaul
 
 ```
 
+</details>
+
 #### For GCC** the highest warning level means `-Wall -pedantic`
 
 but you will want to consider adding specific warnings that are to be suppressed, for example:
@@ -227,9 +219,9 @@ Using b2/bjam add `warnings=all` to the invocation command line.
 
 Putting options in jam files allows setting to be made for one or more specified compiler(s).
 
-Some example options in a `Jamfile.v2` are:
+<details><summary>Some example options in a Jamfile</summary>
 
-```
+```jam
 project
     : requirements
 # GCC
@@ -268,6 +260,8 @@ project
     ;
 ```
 
+</details>
+
 #### Defining warnings as errors
 
   Using warning-as-errors will make it hard to miss or ignore warnings.
@@ -276,17 +270,13 @@ project
   The following have been recommended by Pete Bartlett to make the MSVC and GCC compilers behave as similarly as possible:
 
   * `/we4288` - For-loop scoping (this is the default).
-
   * `/we4238` - don't take address of temporaries.
-
   * `/we4239` - don't bind temporaries to non-const references (Stephan's "Evil Extension").
-
   * `/we4346` - require "typename" where the standard requires it.
 
 and compile options:
 
   * `/Zc:forScope` - For loop scoping again (this is the default).
-
   * `/DNOMINMAX` - Don't define min/max macros (usually only applies if windows.h is involved).
 
       (Note that suitable bracketing to prevent macro evaluation, for example,
@@ -536,13 +526,13 @@ Be aware that warning groups can change over time. For the most up-to-date list 
     different, for example:
 
     |      type       |    range    |     bit pattern      |
-    |-----------------|-------------|----------------------|
+    | ---------------:|:-----------:|:--------------------:|
     | `signed char`   | -128 to 127 | 01111111 to 10000000 |
-    | `unsigned char` |    0 to 255 | 00000000 to 11111111 |
+    | `unsigned char` |    0 to 255 | 00000000 to 11111111 |
 
     | That means | `signed char` | `unsigned char` |
-    |------------|---------------|-----------------|
-    | 0 to 127   | ✓ | ✓ |
+    |:----------:|:-------------:|:---------------:|
+    |   0 to 127 | ✓ | ✓ |
     | 128 to 255 | ✗ | ✓ |
 
     In the range from `128` to `255` a comparison from one to the other makes no
@@ -587,20 +577,25 @@ Be aware that warning groups can change over time. For the most up-to-date list 
 
     The above example initializes both the elements of X in Y, but doesn't
     initialize j.  Change to:
-
-        ```Y y={{1},2};```
-
+    ```c++
+        Y y={{1},2};
+    ```
     to initialize half of X and all of Y, or better something like:
-
-        ```Y y={{1,2},3};```
-
+    ```c++
+        Y y={{1,2},3};
+    ```
     The same kind of problem can come up with:
-
-        ```int a[2][2]={ 0, 1, 2 };```
-
+    ```c++
+        int a[2][2]={ 0, 1, 2 };
+    ```
     versus:
-
-        ```int a[2][2]={ {0,1},2};``` or ```int a[2][2]={ 0, {1,2}};```
+    ```c++
+        int a[2][2]={ {0,1},2};
+    ```
+    or
+    ```c++
+        int a[2][2]={ 0, {1,2}};
+    ```
 
 #### deprecated conversion from string constant to `char*`
 
@@ -752,7 +747,7 @@ int main()
     cout << setw(8) << a << endl;
 }
 ```
-So what goes wrong? Since a uint16_t can't alias a uint32_t, under the rules, it's ignored in
+So what goes wrong? Since a `uint16_t` can't alias a `uint32_t`, under the rules, it's ignored in
 considering what to do with acopy. Since it sees that nothing is done with acopy inside the
 swaphalves function, it just returns the original value of a.
 
@@ -782,7 +777,7 @@ _Z10swaphalvesj:
     leave
     ret
 ```
-Scary, isn't it? Of course, if you are using gcc, you could use -fno-strict-aliasing to get the right output,
+Scary, isn't it? Of course, if you are using gcc, you could use `-fno-strict-aliasing` to get the right output,
 but the generated code won't be as good. A better way to accomplish the same thing without the
 warnings or the incorrect output is to define swaphalves like this. N.B. this is supported in C99 and
 later C specs, as noted in this footnote to 6.5.2.3 Structure and union members:
