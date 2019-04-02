@@ -7,7 +7,7 @@ Students may find examining past GSoC source code and commit histories of use.
 **To any potential mentors, please add your projects here**
 
 ## [Boost.GIL](http://boostorg.github.io/gil): Generic Image Library
-Potential mentor: Stefan Seefeld
+Potential mentor: Stefan Seefeld, Mateusz Loskot
 
 All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
 
