@@ -40,12 +40,12 @@ That sets the core.autocrlf option globally, so only needs to be done once. For 
 The initial cloning will take at least 45 minutes on a 3.0 mbps Internet connection and will consume roughly 1.5 GB of disk space. Cloning is only done once, so this lengthy initial time is not a long-term concern.
 
 From the command line on Windows:
-```sh
+```
 git clone --recursive https://github.com/boostorg/boost.git
 cd boost
 git checkout develop # or whatever branch you want to use
-./bootstrap.sh
-./b2 headers
+.\bootstrap.bat
+.\b2 headers
 ```
 
 (Note: If you plan to build on Windows from the [Cygwin](http://www.cygwin.com/) bash shell or from [MinGW](http://mingw.org/)'s MSYS, you should follow the instructions for POSIX-like systems.)
