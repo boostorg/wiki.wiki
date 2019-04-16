@@ -8,7 +8,7 @@ Welcome to the Boost C++ Libraries' home page for Google Season of Docs (GSoD). 
 
 3. Contact org-admins in the dev-list to propose as mentors.
 
-## What documenters should do now
+## What technical writers should do now
 
 1. Read more about [GSoD](https://developers.google.com/season-of-docs/) program.
 
