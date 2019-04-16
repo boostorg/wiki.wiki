@@ -14,6 +14,9 @@
     * [Former Student's Advice](./Google-Summer-of-Code%3A-Advice-From-Former-Student-Louis-Dionne)
     * [2019](./Google-Summer-of-Code%3A-2019)
     * [2018](./Google-Summer-of-Code%3A-2018)
+  * Google Season of Docs
+    * [Overview](./Google-Season-of-Docs%3A-Overview)
+    * [2019](./Google-Summer-of-Code%3A-2019)
   * Releases
     * [Beta Merge Policy](Releases%3A-Beta-Merge-Policy)
     * [Checklists](Releases%3A-Checklists)
