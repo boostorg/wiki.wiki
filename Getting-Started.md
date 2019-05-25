@@ -64,7 +64,7 @@ On POSIX-like operating systems, with piecemeal downloads:
 git clone git@github.com:boostorg/boost.git # Check out only the super-project (without --recursive)
 cd boost
 git submodule update --init # Check out all the modules
-cd libs/accumalators
+cd libs/accumulators
 ```
 
 **NOTE:** Following Boost modularization and move to Git, header files were moved to their corresponding libraries, into an `include` subdirectory. For example, the header files of Boost.Filesystem are now in `/libs/filesystem/include`. For compatibility, `/boost` sub-directory is now a "virtual" directory, *containing links to the headers*. The command `b2 headers` creates or recreates the contents of this `/boost` directory.
