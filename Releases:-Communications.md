@@ -111,7 +111,7 @@ To be posted to boost@lists.boost.org
 
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
-> \<https://github.com/boostorg/boost/wiki/Release-Beta-Merge-Policy>
+> \<https://github.com/boostorg/boost/wiki/Releases%3A-Beta-Merge-Policy>
 
 ### [release] Boost n.nn.n Release Candidate N
 
