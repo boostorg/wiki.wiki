@@ -42,6 +42,8 @@ Note: files won't appear on download page until they're published.
 
 ## Update server
 
+_Note: Verify that the release notes are correct before proceeding with this step._
+
 ssh into server
 
     cd boost-tasks
