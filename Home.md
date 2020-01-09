@@ -14,4 +14,4 @@ Welcome to the Wiki for the free, peer reviewed, Boost C++ Libraries.
 * [Preparing Releases](Releases%3A-Preparing)
 
 ## Google Summer of Code with Boost C++
-* [Read our projects' proposals for 2018](Google-Summer-of-Code%3A-2018)
+* [Read our projects' proposals for 2020](Google-Summer-of-Code%3A-2020)
