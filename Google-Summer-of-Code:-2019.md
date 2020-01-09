@@ -224,7 +224,7 @@ All projects requires knowledge of C++ template metaprogramming techniques.
 
 ### Background
 
-Boost.Multiprecision (http://www.boost.org/doc/libs/1_72_0/libs/multiprecision/doc/html/index.html)
+Boost.Multiprecision http://www.boost.org/libs/multiprecision
 is a mathematical library that offers high-performance multiple precision integer,
 rational and floating-point types with precision vastly exceeding those
 of built-in float, double and long double.
@@ -241,8 +241,6 @@ in numerous areas, for instance to identify and correct numerical
 instability. It is also an important tool used extensively
 in climate and oceanic simulations, transportation, navigation,
 signal and image processing and in AI research.
-
-See http://www.boost.org/libs/multiprecision
 
 ### PROJECT 1. 
 
