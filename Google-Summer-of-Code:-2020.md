@@ -57,11 +57,13 @@ integral square root of an unsigned integer having 1024 bits or more.
 Print the result to `std::cout` in both decimal as well as hexadecimal
 representation.
 
-Use the existing Boost.Multiprecision documentation to find and extend the example
-that prints the extended-precision area of a circle. Extend this floating-point
-calculation to any other function you like such as a linear combination
-of elementary transcendental functions, a numerical derivative, a numerical integration
-or similar. Show your mastery of looping and handling iterative calculations.
-In this sense, tt would be good to select a computation that
-has enough depth to require an iterative loop such as a for loop. A Taylor series approximation
-or another kind of asymptotic approximation of your choice could be selected.
+Use the existing Boost.Multiprecision `cpp_bin_float` type to perform
+an extended-precision (say 50 decimal digits of precision)
+floating-point calculation of any function you like.
+This could be a linear combination of elementary transcendental functions,
+a numerical derivative, a numerical integration or similar.
+Show your mastery of looping and handling iterative calculations.
+In this sense, it would be good to select a computation that
+has enough depth to require an iterative loop such as a for loop. A Taylor series
+approximation or another kind of asymptotic approximation of your choice will
+be a good choice.
