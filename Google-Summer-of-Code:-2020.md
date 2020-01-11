@@ -8,9 +8,9 @@ Students may find examining past GSoC source code and commit histories of use.
 
 ## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): Multiprecision Big Number Types
 
-Potential mentors: Christopher Kormanyos
+Potential mentor: Christopher Kormanyos
 
-All projects requires knowledge of C++ template metaprogramming techniques.
+Project requires knowledge of modern C++ template metaprogramming techniques.
 
 ### Background
 
