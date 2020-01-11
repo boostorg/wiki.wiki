@@ -50,3 +50,18 @@ If time permits:
 * Begin with elementary functions such as log, exp and progress to selected special functions.
 * Optionally implement and test the PSQL algorithm to search for mathematical constants.
 
+### Programming competency test
+
+Using latest Boost.Multiprecision, calculate and print the real-valued,
+integral square root of an unsigned integer having 1024 bits or more.
+Print the result to `std::cout` in both decimal as well as hexadecimal
+representation.
+
+Use the existing Boost.Multiprecision documentation to find and extend the example
+that prints the extended-precision area of a circle. Extend this floating-point
+calculation to any other function you like such as a linear combination
+of elementary transcendental functions, a numerical derivative, a numerical integration
+or similar. Show your mastery of looping and handling iterative calculations.
+In this sense, tt would be good to select a computation that
+has enough depth to require an iterative loop such as a for loop. A Taylor series approximation
+or another kind of asymptotic approximation of your choice could be selected.
