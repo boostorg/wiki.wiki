@@ -64,6 +64,6 @@ This could be a linear combination of elementary transcendental functions,
 a numerical derivative, a numerical integration or similar.
 Show your mastery of looping and handling iterative calculations.
 In this sense, it would be good to select a computation that
-has enough depth to require an iterative loop such as a for loop. A Taylor series
-approximation or another kind of asymptotic approximation of your choice will
-be a good choice.
+has enough depth to require an iterative loop such as a `for`-loop.
+A Taylor series approximation or another kind of asymptotic approximation
+of your choice will be a good choice.
