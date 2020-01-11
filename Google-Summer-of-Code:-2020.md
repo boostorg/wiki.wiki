@@ -53,7 +53,7 @@ If time permits:
 ### Programming competency test
 
 Using latest Boost.Multiprecision, calculate and print the real-valued,
-integral square root of an unsigned integer having 1024 bits or more.
+positive integral square root of an unsigned integer having 1024 bits or more.
 Print the result to `std::cout` in both decimal as well as hexadecimal
 representation.
 
