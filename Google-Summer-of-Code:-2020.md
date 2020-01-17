@@ -76,7 +76,7 @@ All projects with Boost.GIL require knowledge of C++11 and at least a basic unde
 
 ### PROJECT 1: Image Processing Algorithms
 
-This proposal is continuation of [Image Processing Algorithms](https://github.com/boostorg/gil/projects/5) project submitted and developed by Miral Shah during GSoC 2019.
+This proposal is continuation of **Image Processing Algorithms** project [submitted](https://github.com/boostorg/gil/wiki/GSoC-2019) and [developed](https://github.com/boostorg/gil/projects/5) by Miral Shah during GSoC 2019.
 
 Boost.GIL provides core features for images and, thanks to Miral Shah's work, a collection of basic image processing algorithms. However, there still is more algorithms to be added to the collection.
  
