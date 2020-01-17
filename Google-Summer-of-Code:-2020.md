@@ -67,3 +67,46 @@ In this sense, it would be good to select a computation that
 has enough depth to require an iterative loop such as a `for`-loop.
 A Taylor series approximation or another kind of asymptotic approximation
 of your choice will be a good choice.
+
+## [Boost.GIL](https://github.com/boostorg/gil): Generic Image Library
+
+Potential mentor: Mateusz Loskot
+
+All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
+
+### PROJECT 1: Image Processing Algorithms
+
+This proposal is continuation of [Image Processing Algorithms](https://github.com/boostorg/gil/projects/5) project submitted and developed by Miral Shah during GSoC 2019.
+
+Boost.GIL provides core features for images and, thanks to Miral Shah's work, a collection of basic image processing algorithms. However, there still is more algorithms to be added to the collection.
+ 
+[**1. Mathematical Morphology**](https://www.cs.auckland.ac.nz/courses/compsci773s1c/lectures/ImageProcessing-html/topic4.htm)
+  - Dilation
+  - Erosion
+  - Blurring / Smoothing
+  - Sharpening
+
+[**2. Normalizing Channels**](http://www.aishack.in/tutorials/normalized-rgb/)
+
+[**3. De-Noising**](https://www.ijcaonline.org/volume9/number4/pxc3871846.pdf)
+  - Wiener filter
+  - Average filter
+  - Median filter
+
+[**4. Kernels and Convolutions**](http://www.aishack.in/tutorials/convolutions/)
+
+  - The GSoC 2019 project implemented lots of improvements and new features in the kernels and convolutions, but this area may still benefit from further development, optimisations and documenting.
+
+[**5. Integrating FFT**](https://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm)
+  - [GIL numeric exrension](https://github.com/boostorg/gil/tree/develop/include/boost/gil/extension/numeric)
+
+**6. Image Processing Documentation**
+
+   - We need a beautifully written and presented documentation of the image processing features in GIL
+   - For example, https://github.com/boostorg/gil/issues/396, describes an idea of the docs structure based on the "Principles of Digital Image Processing" book
+
+### Programming competency test
+
+Using latest Boost.GIL, implement a simple convolution filter and show its use in a test application to detect edges in a grayscale input image.
+
+Alternatively, choose a simple algorithm from any topic of image processing, preferably related to your interests regarding the GSoC project, and propose its implementation using latest Boost.GIL.
