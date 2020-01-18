@@ -141,3 +141,33 @@ Current status is described here:
 [2] Oliver Aberth. [Computable Calculus. Academic Press, 2001](https://books.google.ca/books?id=sDp0enu9iEUC&pg=PR4&lpg=PR4&dq=computable+calculus+library&source=bl&ots=I7MBVJZhEw&sig=b3ajmVjm74AATu4XhOEoXRCSbWw&hl=en&sa=X&ved=0ahUKEwix1Mqfg-fYAhWi7YMKHcbzB2QQ6AEIVTAH#v=onepage&q&f=false).
 
 [3] Vicino, Damián, Olivier Dalle, and Gabriel Wainer. [An advanced data type with irrational numbers to implement time in DEVS simulators](http://cell-devs.sce.carleton.ca/publications/2016/VDW16/irrational_time-final.pdf). Proceedings of the Symposium on Theory of Modeling & Simulation. Society for Computer Simulation International, 2016.
+
+## [Boost.Astronomy](https://github.com/BoostGSoC19/astronomy)
+
+Potential mentor: Pranam Lashkari
+
+### Background
+This project was first introduced in GSoC 2018 and then continued in 2019. This library is not yet released with boost and still in the development phase. All the project listed below targets to bring this library to a review ready state. This library tries to mitigate the problems with the astronomical coordinate system and FITS file which is the most commonly used file type to store the astronomical data.
+
+### Project 1: Coordinate transformation/conversion
+Currently, the skeleton for storing data of the different coordinate system is developed which involves ICRS, CIRS, Galactic, Supergalactic, Heliocentric, Geocentric and Alt-Az. This project involves the development of a generic system to convert these coordinate systems from one to another.
+
+### Programming Competency Test
+Develope a class for affine transformation which should take an affine matrix(3x3) as a parameter. Using this class object we must be able to transform [cartesian_representation](https://github.com/BoostGSoC19/astronomy/blob/develop/include/boost/astronomy/coordinate/cartesian_representation.hpp) vector. You can use any boost library if required. (Plus points if all representations can be transformed)
+
+> Note: A good fit for this project will be a student who has prior knowledge of astronomy, geometry and algebra apart from programming in C++
+
+
+### Project 2: FITS file handling
+This project involves developing user APIs. Basic parser[1] to read FITS[2] file has been already developed but there are no hight level APIs available which can make this FITS module easy for the user. (i.e: By calling a single function user should be able to read the file. Currently, the parser is divided into several parts and each part reads a particular type of data in file)
+
+### Programming Competency Test
+Develope a small class/function which will be able to read the primary header[3] of the FITS file. Also, provide a way to extract the desired header value from the primary header. You can use any boost library if required. You can find sample FITS file [here](https://fits.gsfc.nasa.gov/fits_samples.html) (Plus points for developing ways to enter the header-value in the primary header and writing into the file)
+
+> This project do not require any knowledge of astronomy or math but a good knowledge of file storage and file handling with C++
+
+[1] https://github.com/BoostGSoC19/astronomy/tree/develop/include/boost/astronomy/io
+
+[2] http://archive.stsci.edu/fits/users_guide/
+
+[3] http://archive.stsci.edu/fits/users_guide/node19.html#SECTION00511000000000000000
