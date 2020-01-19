@@ -171,3 +171,55 @@ Develope a small class/function which will be able to read the primary header[3]
 [2] http://archive.stsci.edu/fits/users_guide/
 
 [3] http://archive.stsci.edu/fits/users_guide/node19.html#SECTION00511000000000000000
+
+## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): Double-Double and Quad-Double Types
+
+Potential mentor: Christopher Kormanyos
+
+Project requires knowledge of modern C++ template metaprogramming techniques.
+
+### Background
+
+Boost.Multiprecision http://www.boost.org/libs/multiprecision
+is a mathematical library that offers high-performance multiple precision integer,
+rational and floating-point types with precision vastly exceeding those
+of built-in float, double and long double.
+
+We are looking for a student to assist with a feasibility study for realizing
+so-called _double-double_ and _quad-double_ floating-point types
+in the region of 20-100 decimal digits of precision.
+This will include implementing, testing, banchmarking and checking
+compatibility with Boost.Math.
+
+This is a challenging project with relatively large visibility.
+It will strengthen mathematical and algorithmic programming skills
+and is suited for students whose studies and interests include
+modern C++, high-performance mathematical programming, and advanced
+template and generic programming. The implementations of
+_double-double_ and _quad-double_ use existing hardware floating-point
+processor operations. Compared with traditional extended precision
+methods such as those of GMP, this can potentially offer improved
+performance in low-to-medium digit ranges of less than 100 decimal
+digits. The resulting work is can be of essential use for high-performance
+calculations such as many-body simulations, lattice calculations
+and other state-of-the-art areas branching into physics,
+climatology, communication, transportation, and others.
+
+### PROJECT 2.
+
+Implement a feasible realization of _double-double_ and possibly _quad-double_.
+This project is based on an existing, well-researched, modern
+[user request](http://github.com/boostorg/multiprecision/issues/184).
+
+Tasks include:
+* Wrap an existing implementation, such as [QD](http://www.davidhbailey.com/dhbsoftware).
+* Test the performance of this new type compared to Boost's existing wrapped version of [MPFR](http://www.mpfr.org).
+* Get a test system ready for strongly exercising these types in the relevant precision range.
+* Make specific math tests for this type and verify numerical correctness and proper C++ behavior.
+
+If time permits:
+* Extend _double-double_ and _quad-double_ to a generic multiple-quad-double of even higher precision.
+
+### Programming competency test
+
+See PROJECT 1 above.
