@@ -223,3 +223,35 @@ If time permits:
 ### Programming competency test
 
 See PROJECT 1 above.
+
+## [Boost.Geometry](https://github.com/boostorg/geometry): Generic Geometry Library
+
+Potential mentors: Vissarion Fysikopoulos, Adam Wulkiewicz
+
+All projects requires knowledge of C++ template metaprogramming techniques.
+
+### Background
+
+Boost.Geometry part of collection of the Boost C++ Libraries, defines concepts, primitives and algorithms for solving geometry problems.
+
+See http://www.boost.org/libs/geometry
+
+### PROJECT 1. 
+
+Implement algorithms for the concave hull problem (e.g. from [1][2] etc.). This is the POSTGIS related function https://postgis.net/docs/manual-2.5/ST_ConcaveHull.html See also: http://boost-geometry.203548.n3.nabble.com/concave-hull-td4026717.html
+
+### PROJECT 2. 
+Implement support for non-cartesian geometries in convex_hull() either by adapting existing algorithm and strategies (preferable) or implementing it as different algorithm. See:
+https://en.wikipedia.org/wiki/Convex_hull_algorithms
+
+### Programming competency test
+
+As mentioned above you may choose to either provide links to existing library you developed or take the competency test. In case of the latter the requirements are listed below.
+
+PROJECT 1, 2.
+Implement and test “Gift wrapping” convex hull algorithm for types adapted to Boost.Geometry MultiPoint concept.
+
+### References
+[1] Moreira, Adriano J. C. and Maribel Yasmina Santos. “Concave hull: A k-nearest neighbours approach for the computation of the region occupied by a set of points.” GRAPP (2007).
+
+[2] https://www.iis.sinica.edu.tw/page/jise/2012/201205_10.pdf
