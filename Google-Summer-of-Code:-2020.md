@@ -200,7 +200,7 @@ _double-double_ and _quad-double_ use existing hardware floating-point
 processor operations. Compared with traditional extended precision
 methods such as those of GMP, this can potentially offer improved
 performance in low-to-medium digit ranges of less than 100 decimal
-digits. The resulting work is can be of essential use for high-performance
+digits. The resulting work can be of essential use for high-performance
 calculations such as many-body simulations, lattice calculations
 and other state-of-the-art areas branching into physics,
 climatology, communication, transportation, and others.
