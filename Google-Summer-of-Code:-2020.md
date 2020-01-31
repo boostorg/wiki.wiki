@@ -115,6 +115,8 @@ Using latest Boost.GIL, implement a simple convolution filter and show its use i
 
 Alternatively, choose a simple algorithm from any topic of image processing, preferably related to your interests regarding the GSoC project, and propose its implementation using latest Boost.GIL.
 
+Alternatively, **bonus project** that allows you to show your C++ skills beyond usage of Boost.GIL: Using C++11 type traits and Boost.MP11, define `promote` metafunction that tries to promote (find) fundamental integral type `T` (e.g. `char`, `short`, etc.) to another integral type with size roughly twice the bit size of `T`. For example, for `using P = promote<char>::type` should assert the following `static_assert(std::is_same<P, short>::value)` or `static_assert(std::is_same<P, int>::value)`.
+
 ## Boost.Real
 Potential mentor: Damian Vicino
 
