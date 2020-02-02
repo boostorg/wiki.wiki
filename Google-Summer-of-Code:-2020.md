@@ -178,7 +178,7 @@ Develope a small class/function which will be able to read the primary header[3]
 
 [3] http://archive.stsci.edu/fits/users_guide/node19.html#SECTION00511000000000000000
 
-## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): Double-Double and Quad-Double Types
+## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): New Big-Double Backend Types
 
 Potential mentor: Christopher Kormanyos
 
@@ -191,11 +191,13 @@ is a mathematical library that offers high-performance multiple precision intege
 rational and floating-point types with precision vastly exceeding those
 of built-in float, double and long double.
 
-We are looking for a student to assist with a feasibility study for realizing
-so-called _double-double_ and _quad-double_ floating-point types
-in the region of 20-100 decimal digits of precision.
-This will include implementing, testing, banchmarking and checking
-compatibility with Boost.Math.
+We are looking for a student to assist with a feasibility study
+for realizing big-double backend types. There are several
+existing interesting backend options, including the 
+so-called _double-double_ and _quad-double_, _libbf_,
+or extending _libquadmath_ to a portable form. This GSoC
+project will include implementing, testing, banchmarking
+and checking compatibility with Boost.Math.
 
 This is a challenging project with relatively large visibility.
 It will strengthen mathematical and algorithmic programming skills
@@ -206,19 +208,23 @@ _double-double_ and _quad-double_ use existing hardware floating-point
 processor operations. Compared with traditional extended precision
 methods such as those of GMP, this can potentially offer improved
 performance in low-to-medium digit ranges of less than 100 decimal
-digits. The resulting work can be of essential use for high-performance
-calculations such as many-body simulations, lattice calculations
-and other state-of-the-art areas branching into physics,
-climatology, communication, transportation, and others.
+digits. Other potential backends such as _libbf_ offer other advantages
+in particular domains. The resulting work can be of essential use
+for high-performance calculations such as many-body simulations,
+lattice calculations and other state-of-the-art areas branching
+into physics, climatology, communication, transportation, and others.
 
 ### PROJECT 2.
 
-Implement a feasible realization of _double-double_ and possibly _quad-double_.
-This project is based on an existing, well-researched, modern
-[user request](http://github.com/boostorg/multiprecision/issues/184).
+Implement a feasible realization of _double-double_ and _quad-double_
+or _libbf_. This project is based on existing, well-researched, modern
+user requests such as
+[this one for _quad-double_](http://github.com/boostorg/multiprecision/issues/184).
+and [this one for _libbf_](http://github.com/boostorg/multiprecision/issues/147).
 
 Tasks include:
-* Wrap an existing implementation, such as [QD](http://www.davidhbailey.com/dhbsoftware).
+* Wrap an existing implementation, such as [QD](http://www.davidhbailey.com/dhbsoftware)
+or [libbf](http://bellard.org/libbf).
 * Test the performance of this new type compared to Boost's existing wrapped version of [MPFR](http://www.mpfr.org).
 * Get a test system ready for strongly exercising these types in the relevant precision range.
 * Make specific math tests for this type and verify numerical correctness and proper C++ behavior.
