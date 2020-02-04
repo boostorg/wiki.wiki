@@ -99,12 +99,9 @@ Check GIL's wiki page [Image Processing Algorithms](https://github.com/boostorg/
 
   - The GSoC 2019 project implemented lots of improvements and new features in the kernels and convolutions, but this area may still benefit from further development, optimisations and documenting.
 
-[**5. Integrating FFT**](https://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm)
-  - [GIL numeric exrension](https://github.com/boostorg/gil/tree/develop/include/boost/gil/extension/numeric)
+**5. Your favourite image processing algorithms**
 
-**6. Your favourite image processing algorithms**
-
-**7. Image Processing Documentation**
+**6. Image Processing Documentation**
 
    - We need a beautifully written and presented documentation of the image processing features in GIL
    - For example, https://github.com/boostorg/gil/issues/396, describes an idea of the docs structure based on the "Principles of Digital Image Processing" book
