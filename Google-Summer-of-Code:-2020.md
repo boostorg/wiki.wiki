@@ -106,6 +106,29 @@ Check GIL's wiki page [Image Processing Algorithms](https://github.com/boostorg/
    - We need a beautifully written and presented documentation of the image processing features in GIL
    - For example, https://github.com/boostorg/gil/issues/396, describes an idea of the docs structure based on the "Principles of Digital Image Processing" book
 
+### PROJECT 2: Histogram
+
+Histogram is one of essential tools in the image processing techniques.
+
+Although Boost.GIL presents how to compute histogram in the documentation, [Tutorial: Histogram](https://boostorg.github.io/gil/html/tutorial/histogram.html), as well some existing algorithms already compute histogram as in case of the [Otsu's thresholding](https://github.com/boostorg/gil/blob/40b0633db149965669f46e5c734f4cb70a6d0ae5/include/boost/gil/image_processing/threshold.hpp#L231), there is no functionality in GIL available via public interfaces for histogram computation and operations.
+
+This project proposal is about making histogram a first-class feature in GIL.
+List of topics suggested for consideration:
+
+- Computation of histogram
+- Cumulative histogram
+- Combined color histogram
+- 1D histogram (Grayscale)
+- 2D histogram (H and S of HSV)
+- Transformation of histogram - histogram-based image enhancement operations
+    - Normalization
+    - Contrast Stretching
+    - Equalization
+- Threshold - use of histogram in image segmentation
+- Binning of large histograms for high color depth images
+- Integration with [Boost.Histogram](https://www.boost.org/libs/histogram/)
+- GIL extension offering basic plotting of histogram (e.g. SVG) useful for testing and debugging (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html)).
+
 ### Programming competency test
 
 Using latest Boost.GIL, implement a simple convolution filter and show its use in a test application to detect edges in a grayscale input image.
