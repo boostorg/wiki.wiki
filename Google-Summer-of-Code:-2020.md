@@ -70,7 +70,7 @@ of your choice will be a good choice.
 
 ## [Boost.GIL](https://github.com/boostorg/gil): Generic Image Library
 
-Potential mentor: Mateusz Loskot, Pranam Lashkari
+Potential mentor: [Mateusz Loskot](https://github.com/mloskot/), [Pranam Lashkari](https://github.com/lpranam)
 
 All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
 
