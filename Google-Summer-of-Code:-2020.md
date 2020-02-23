@@ -139,7 +139,8 @@ List of suggested topics [1]:
     * 2D histogram scheme for colour image segmentation [7]
 * Integration with [Boost.Histogram](https://www.boost.org/libs/histogram/)
 * Histogram visualization - for testing and debugging purposes
-  * GIL extension for basic plotting of histogram in SVG format (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html))
+  * If there is support for Boost.Histogram, we can rely on its [ASCII 1D plots](https://github.com/boostorg/histogram/issues/74)
+  * GIL extension for basic plotting of histogram SVG (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html))
   * GIL extension based on a third-party plotting library
 
 References:
