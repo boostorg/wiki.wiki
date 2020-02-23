@@ -109,25 +109,34 @@ Check GIL's wiki page [Image Processing Algorithms](https://github.com/boostorg/
 ### PROJECT 2: Histogram
 
 Histogram is one of essential tools in the image processing techniques.
+Although it belongs to the image processing algorithms, we propose this as a separate self-contained project.
 
 Although Boost.GIL presents how to compute histogram in the documentation, [Tutorial: Histogram](https://boostorg.github.io/gil/html/tutorial/histogram.html), as well some existing algorithms already compute histogram as in case of the [Otsu's thresholding](https://github.com/boostorg/gil/blob/40b0633db149965669f46e5c734f4cb70a6d0ae5/include/boost/gil/image_processing/threshold.hpp#L231), there is no functionality in GIL available via public interfaces for histogram computation and operations.
 
 This project proposal is about making histogram a first-class feature in GIL.
-List of topics suggested for consideration:
 
-- Computation of histogram
-- Cumulative histogram
-- Combined color histogram
-- 1D histogram (Grayscale)
-- 2D histogram (H and S of HSV)
-- Transformation of histogram - histogram-based image enhancement operations
-    - Normalization
-    - Contrast Stretching
-    - Equalization
-- Threshold - use of histogram in image segmentation
-- Binning of large histograms for high color depth images
-- Integration with [Boost.Histogram](https://www.boost.org/libs/histogram/)
-- GIL extension offering basic plotting of histogram (e.g. SVG) useful for testing and debugging (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html)).
+List of suggested topics:
+
+* Computing histograms
+  * 1D histogram of single image (8-bit grayscale image)
+  * Histograms of images with more than 8 bits (Binning technique)
+  * Histogram of color images
+    * Intensity histogram (Luminance)
+    * Individual color channel histogram
+    * Combined color histogram
+    * 1D histogram of individual components of any color space of single image (HSV, RGB, XYZ)
+    * 2D [histogram projections](https://books.google.pl/books?id=YpzWCwAAQBAJ&pg=PA325&lpg=PA325&dq=histogram) of single image (e.g. H and S of HSV, R and B of RGB, etc.)
+    * 3D histogram of single image (e.g. [3D Color Inspector plug-in for ImageJ](https://imagej.nih.gov/ij/plugins/color-inspector.html))
+  * Cumulative histogram
+* Point operations - histogram transformations or histogram-based image enhancements
+  * Histogram Normalization
+  * Histogram Equalization
+  * Histogram Specification - adjusting an image to a given reference histogram
+  * Thresholding - use of new histogram computation in the GIL thresholding algorithms
+* Integration with [Boost.Histogram](https://www.boost.org/libs/histogram/)
+* Histogram visualization - for testing and debugging purposes
+  * GIL extension for basic plotting of histogram in SVG format (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html))
+  * GIL extension based on a third-party plotting library
 
 ### Programming competency test
 
