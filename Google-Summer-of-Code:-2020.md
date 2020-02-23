@@ -111,7 +111,7 @@ Check GIL's wiki page [Image Processing Algorithms](https://github.com/boostorg/
 Histogram is one of essential tools in the image processing techniques.
 Although it belongs to the image processing algorithms, we propose this as a separate self-contained project.
 
-Boost.GIL presents how to compute histogram in the documentation, [Tutorial: Histogram](https://boostorg.github.io/gil/html/tutorial/histogram.html), as well some existing algorithms already compute histogram as in case of the [Otsu's thresholding](https://github.com/boostorg/gil/blob/40b0633db149965669f46e5c734f4cb70a6d0ae5/include/boost/gil/image_processing/threshold.hpp#L231), bu tthere is no functionality in GIL available via public interfaces for histogram computation and operations.
+Boost.GIL presents how to compute histogram in the documentation, [Tutorial: Histogram](https://boostorg.github.io/gil/html/tutorial/histogram.html), as well some existing algorithms already compute histogram as in case of the [Otsu's thresholding](https://github.com/boostorg/gil/blob/40b0633db149965669f46e5c734f4cb70a6d0ae5/include/boost/gil/image_processing/threshold.hpp#L231), but there is no functionality in GIL available via public interfaces for histogram computation and operations.
 
 This project proposal is about making histogram a first-class feature in GIL.
 
