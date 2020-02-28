@@ -7,7 +7,7 @@ Students may find examining past GSoC source code and commit histories of use.
 
 **To any potential mentors, please add your projects here**
 
-**To any potential students, in addition to the list of project ideas, we don't discourage original ideas proposed by students.** See [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
+**To any potential students, in addition to the list of project ideas, we don't discourage original ideas proposed by students. If you have got one, please post your idea to the mailing list and ask mentors for comments.** See [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
 
 ## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): Multiprecision Big Number Types
 
