@@ -166,7 +166,7 @@ Alternatively, **bonus project** that allows you to show your C++ skills beyond 
 If you get stuck, don't hesitate to submit even partial solution.
 
 ## Boost.Real
-Potential mentor: Damian Vicino
+Potential mentor: Damian Vicino, Laouen Belloli  
 
 ### Background
 In 1936, Alan Turing introduced computable real numbers in his foundational paper ‘On Computable Numbers, with an Application to the Entscheidungsproblem’ [1]. He defines: ‘The computable numbers may be described briefly as the real numbers whose expressions as a decimal are calculable by finite means’. Different authors provided several equivalent definitions, for example, an alternative equivalent definition is 'a number is computable if there exists an algorithm to produce each digit of its decimal expansion and for any digit requested it finishes the execution successfully' [2]. 
