@@ -153,7 +153,7 @@ List of suggested topics [1]:
 * Histogram visualization - for testing and debugging purposes
   * If there is support for Boost.Histogram, we can rely on its [ASCII 1D plots](https://github.com/boostorg/histogram/issues/74)
   * GIL extension for basic plotting of histogram SVG (e.g. see [SVG in Boost.Geometry](https://www.boost.org/libs/geometry/doc/html/geometry/reference/io/svg/svg_mapper.html))
-  * GIL extension based on a third-party plotting library
+  * GIL extension based on a third-party plotting library (e.g. minimal integration with https://plot.ly API)
 
 References:
   * [1] [Principles of Digital Image Processing - Fundamental Techniques](https://link.springer.com/book/10.1007/978-1-84800-191-6) by Wilhelm Burger, Mark J. Burge
