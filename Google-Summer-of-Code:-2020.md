@@ -26,8 +26,14 @@ The description of this project is very simple: we want to migrate `Boost.uBlas`
 
 The student will have to go through the code base of uBlas, understand it and make proposals on how we can improve it with (up to) C++20. Becnhmark tests will be performed during the summer of code to monitor the progress in term of speed. Documentation will be written to show how to use a new modern uBlas.
 
-### Project 2
+### Project 2: Bring uBlas on par in term of features with R, Python and Julia
 Potential mentor: David Bellot
+In the field of data science, R, Julia and Python are presumably the most used languages to perform data analysis. They all come with many desirable features. Last year, a sucessful GSoC'19 student implemented data frames for uBlas. We want to take his project to another level and:
+1. finalize and productionize his implementation of data.frames for an immediate release in the next version of Boost
+2. add a collection of free form functions, and modern data analysis procedures (as found in the R tidyverse, in Python pandas/numpy, and in many other packages) based on the use of vector and matrices
+The goal of this project is to lay the foundation of uBlas as a new data science library and to see production-ready code being published by the end of the summer of code.
+
+The student will have to study the code base of uBlas first and build on top of the existing API. We are in favor of promoting a functional programming style in order to get all the benefits of laze evaluation to optimize the code as much as possible. Documentation must be written too for the project to be succesfull and production-ready by the end of the summer.
 
 ### Programming competency test
 You must write two simple C++ classes implementing a real-valued matrix for which only the two following operations will be available:
