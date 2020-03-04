@@ -10,14 +10,25 @@ Students may find examining past GSoC source code and commit histories of use.
 **To any potential students, in addition to the list of project ideas, we encourage original ideas proposed by students. If you have got one, please post your idea to the mailing list and ask mentors for comments.** See [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
 
 ## [Boost.uBlas](https://github.com/boostorg/ublas): Linear algebra, matrix and tensors computations
-Potential mentor: David Bellot
+Potential mentor: David Bellot, Cem Bassoy
 
 Project requires knowledge of modern C++ template metaprogramming techniques and linear algebra.
 
 ### Background
 uBLAS has been designed to support users with matrix computations for linear algebra applications. The design and implementation unify mathematical notation via operator overloading and efficient code generation via expression templates. We would like to improve the functionality of this library by adding new algorithms and functionality especially in the field of data analysis and machine learning using matrices and tensors.
 
-### Project 1
+### Project 1: convert uBlas to C++20 technologies
+Potential mentor: David Bellot
+
+The description of this project is very simple: we want to migrate `Boost.uBlas` to C++20 and make it a modern library. `uBlas` has been written many years ago and its core functionality are based on much older C++ techniques. So much progress has been made in term of compilation technology and features in C++ that uBlas lacks seriously behind. Without changing the API (too much), we want to make uBlas the most modern linear algebra library on the market. Since the first implementation of C++, we saw C++11,14,17 and now 20 coming and uBlas didn't catch on with most of the technologies. We therefore want to study and use in this project the latest features in C++ with two very-well identified goals in mind:
+* simplify the code base of uBlas making it much easier to use, maintain and develop by using the latest C++ techniques,
+* improve the speed of uBlas on single core which is a very common use case, even today.
+
+The student will have to go through the code base of uBlas, understand it and make proposals on how we can improve it with (up to) C++20. Becnhmark tests will be performed during the summer of code to monitor the progress in term of speed. Documentation will be written to show how to use a new modern uBlas.
+
+### Project 2
+Potential mentor: David Bellot
+
 ### Programming competency test
 You must write two simple C++ classes implementing a real-valued matrix for which only the two following operations will be available:
 * assignement of values with an initializer-list.
