@@ -35,7 +35,7 @@ The goal of this project is to lay the foundation of uBlas as a new data science
 
 The student will have to study the code base of uBlas first and build on top of the existing API. We are in favor of promoting a functional programming style in order to get all the benefits of laze evaluation to optimize the code as much as possible. Documentation must be written too for the project to be succesfull and production-ready by the end of the summer.
 
-### Project 3: add support to OpenBlas, Intel MKL and nVidia cuBLAS, and ... etc... et...
+### Project 3: add support to OpenBlas, Intel MKL and nVidia cuBLAS, and ... etc... etc...
 Potential mentor: David Bellot
 
 This is a funny project: we want to add support of the accelerated BLAS libraries to uBlas. There has been several attempts before the advent of GPU-based libraries. In this project we want to bring more modern libraries into uBlas. But... Boost.uBlas is a header-only library and Boost has no dependencies (apart from C++ itself). The difficulty of this project is to make an efficient yet optional support for the most modern hardware-accelerated libraries on the market and use the nice and easy-to-use API of uBlas. A lot of work will have to be done on kernelizing some functions of uBlas to make interoperability possible between uBlas and the other library. Of course, uBlas itself is the reference implementation. Benchmarks will be written to compare speed. Documentation must be provided too to make this project production-ready by the end of the summer of code.
