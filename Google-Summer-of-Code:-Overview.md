@@ -16,7 +16,7 @@ As a general rule, a well written and researched proposal to extend or improve a
 
 Potential mentors may add pre-canned project ideas with programming competency tests to this page below as GSoC approaches. These may prove useful in starting a discussion with potential mentor(s) whom the student should approach directly.
 
-Students may also find the [[Google Summer of Code: Advice-from Former Student Louis Dionne]] highly informative.
+Students may also find the [[Google Summer of Code: Advice-from Former Student Louis Dionne]] highly informative as well as pieces of advice posted by Boost developers and mentors to the mailing list, for example, [this one](https://lists.boost.org/boost-users/2020/02/90268.php) by Mateusz Loskot.
 
 # Github's for standalone GSoCs past and present
 
