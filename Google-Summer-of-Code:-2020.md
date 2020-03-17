@@ -234,7 +234,7 @@ Current status is described here:
 
 ## [Boost.Astronomy](https://github.com/BoostGSoC19/astronomy)
 
-Potential mentor: Pranam Lashkari
+Potential mentor: Pranam Lashkari, Sarthak Singhal
 
 ### Background
 This project was first introduced in GSoC 2018 and then continued in 2019. This library is not yet released with boost and still in the development phase. All the project listed below targets to bring this library to a review ready state. This library tries to mitigate the problems with the astronomical coordinate system and FITS file which is the most commonly used file type to store the astronomical data.
