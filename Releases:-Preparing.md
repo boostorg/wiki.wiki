@@ -27,6 +27,8 @@ This obviously is far from ideal, it would be better to fix the json upload.
 * Go to https://bintray.com/boostorg/beta/boost or https://bintray.com/boostorg/release/boost
 * Click  'New Version'
 * Enter something like `1.66.0.beta.1.rc1` or `1.66.0` (we didn't use to create separate versions for release candidates, but I think it's a good idea to, also makes it easy to delete the release candidates later if desired).
+* We've been inconsistent in the past in the naming. This makes it harder for people to find stuff.
+* We should use "1.78.2.beta1" for the beta releases, and "1.76.0" for the final release names.
 
 For all release candidates or releases:
 
@@ -34,6 +36,7 @@ For all release candidates or releases:
 * Click 'upload files'
 * Upload tarballs + json files - I've occasionally had trouble uploading all files at once, so it might be best to upload the large files separately.
 * Enter a path like: `1.66.0.beta.1/source` or `1.66.0/source` (we haven't been using separate paths for release candidates, I worry that it might break something if we change)
+* The paths should match the release name.
 * Click on 'Save Changes' - note that this can be slow to respond when there are large files, and there's little feedback, but there's usually something you can see on the browser e.g. on Chrome the 'stop' button appears rather the reload button, and at the bottom of the page it says 'Waiting for bintray.com...'.
 * Publish files once ready.
 * If necessary, also publish binary releases.
