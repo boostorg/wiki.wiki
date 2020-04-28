@@ -16,7 +16,7 @@ To be posted to boost@lists.boost.org at the beginning of each release cycle whe
 > 
 > Boost Calendar with the release schedule: http://www.boost.org/development/index.html
 > 
-> Release schedule explanation: https://github.com/boostorg/boost/wiki/Release-Schedule
+> Release schedule explanation: https://github.com/boostorg/wiki/wiki/Releases%3A-Schedule
 > 
 > Release practices for developers: http://svn.boost.org/trac/boost/wiki/ImprovingPractices
 > 
