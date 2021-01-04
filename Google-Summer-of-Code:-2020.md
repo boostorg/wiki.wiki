@@ -59,6 +59,7 @@ We expect the student to generate experimental `ublas::experimental::matrix` and
 
 ### Project 3: Finalize Dataframe Implementation
 Potential mentor: David Bellot
+
 In the field of data science, R, Julia and Python are presumably the most used languages to perform data analysis. They all come with many desirable features. Last year, a sucessful GSoC'19 student implemented data frames for uBlas. We want to take his project to another level and:
 1. finalize and productionize his implementation of data.frames for an immediate release in the next version of Boost
 2. add a collection of free form functions, and modern data analysis procedures (as found in the R tidyverse, in Python pandas/numpy, and in many other packages) based on the use of vector and matrices
