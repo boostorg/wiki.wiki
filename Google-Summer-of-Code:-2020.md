@@ -57,6 +57,15 @@ uBlas has been written many years ago using the C++03 standard using older templ
 
 We expect the student to generate experimental `ublas::experimental::matrix` and `ublas::experimental::vector` templates by specializing the `ublas::tensor_core` declared in [tensor_core.hpp](https://github.com/boostorg/ublas/blob/develop/include/boost/numeric/ublas/tensor/tensor_core.hpp) and implement the existing matrix and vector operations using the C++17 standard, see [operation overview](https://www.boost.org/doc/libs/1_75_0/libs/numeric/ublas/doc/operations_overview.html). Depending on the progress of the first project, we want the student to also implement `submatrix` and `subvector` types and provide a simple qr-decomposition. We expect the student to be motivated and to have a strong background in mathematics and algorithm design using generic programming techniques with C++17.
 
+### Project 3: Finalize Dataframe Implementation
+Potential mentor: David Bellot
+In the field of data science, R, Julia and Python are presumably the most used languages to perform data analysis. They all come with many desirable features. Last year, a sucessful GSoC'19 student implemented data frames for uBlas. We want to take his project to another level and:
+1. finalize and productionize his implementation of data.frames for an immediate release in the next version of Boost
+2. add a collection of free form functions, and modern data analysis procedures (as found in the R tidyverse, in Python pandas/numpy, and in many other packages) based on the use of vector and matrices
+The goal of this project is to lay the foundation of uBlas as a new data science library and to see production-ready code being published by the end of the summer of code.
+
+The student will have to study the code base of uBlas first and build on top of the existing API. We are in favor of promoting a functional programming style in order to get all the benefits of laze evaluation to optimize the code as much as possible. Documentation must be written too for the project to be succesfull and production-ready by the end of the summer.
+
 ### Competency test
 
 - Fork [uBlas](https://github.com/boostorg/ublas) and use the `develop` branch for your implementation
