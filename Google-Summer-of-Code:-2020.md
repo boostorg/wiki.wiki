@@ -50,7 +50,7 @@ auto tss = ts;
 
 The student shall improve the existing subtensor implementation and create during GSoC multiple pull requests with well tested code. Possible improvements could be the usage of a separate tag such as `ublas::subtensor_tag` in order to simplify the overall design and usage. The student should also experiment with the auxiliary types and functions to enhance maintainability. This is an important and a challenging project. We expect the student to be motivated and to have a strong background in mathematics and algorithm design using generic programming techniques with C++17.
 
-### [Project 2](https://github.com/boostorg/ublas/projects/12): Create experimental `matrix` and `vector` types 
+### [Project 2](https://github.com/boostorg/ublas/projects/12): Create new `matrix` and `vector` types 
 Potential mentor: David Bellot, Cem Bassoy, (Amit Singh)
 
 uBlas has been written many years ago using the C++03 standard using older template metaprogramming techniques. With the new uBlas `tensor` extension, we want to simplify the existing `ublas::matrix` and `ublas::vector` templates by using the tensor extension as a base implementation. 
