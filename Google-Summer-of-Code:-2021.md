@@ -64,3 +64,30 @@ If time permits:
 ### Programming competency test
 
 See (TBD).
+
+## [Boost.GIL](https://github.com/boostorg/gil): Generic Image Library
+
+Potential mentor: [Mateusz Loskot](https://github.com/mloskot/), [Pranam Lashkari](https://github.com/lpranam)
+
+All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
+
+### PROJECT 1: [2D Convolution and Correlation](https://github.com/boostorg/gil/blob/develop/include/boost/gil/extension/numeric/convolve.hpp)
+
+This proposal is a continuation of **Image Processing Algorithms** project [submitted](https://github.com/boostorg/gil/wiki/GSoC-2019) and [developed](https://github.com/boostorg/gil/projects/5) by Miral Shah during GSoC 2019.
+
+Boost.GIL provides core features for images and, thanks to Miral Shah's work, a collection of basic image processing algorithms. However, there still is more algorithms and basic structure to be added to the collection. As many of the algorithms require convolution or correlation to be used in the base, these become necessary algorithms to have.
+
+The GSoC 2019 project implemented lots of improvements and new features in the kernels and convolutions, but this area may still benefit from further development, optimisations and documenting.
+
+This project has 2 main goals:
+
+1. Align the implementation of the 2D convolution/correlation with the original GIL 1D convolution/correlation implementation and provide consistent API
+
+2. Optimise implementation of the 2D convolution (Ideally when you align 2D implementation with 1D it should automatically be optimised)
+
+
+### Programming competency test
+
+[TBD]
+
+If you get stuck, don't hesitate to submit even a partial solution.
