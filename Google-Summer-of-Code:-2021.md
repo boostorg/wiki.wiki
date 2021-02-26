@@ -28,9 +28,9 @@ the so-called _double-double_ library. This GSoC
 project will include implementing, testing, banchmarking
 and checking compatibility with Boost.Math.
 
-This is a challenging project with relatively large visibility.
-It will strengthen mathematical and algorithmic programming skills
-and is suited for students whose studies and interests include
+This challenging project with large visibility
+will strengthen mathematical and algorithmic programming skills.
+It is best suited for students whose studies and interests include
 modern C++, high-performance mathematical programming, and advanced
 template and generic programming. The implementations of
 _double-double_ and _quad-double_ use existing hardware floating-point
@@ -46,11 +46,9 @@ into physics, climatology, communication, transportation, and others.
 
 ### PROJECT 1.
 
-Implement a feasible realization of _double-double_ and _quad-double_
-or _libbf_. This project is based on existing, well-researched, modern
-user requests such as
-[this one for _quad-double_](http://github.com/boostorg/multiprecision/issues/184).
-and [this one for _libbf_](http://github.com/boostorg/multiprecision/issues/147).
+Implement a feasible realization of _double-double_ and _quad-double_.
+This project is based on an existing, well-researched, modern
+[community request for _quad-double_](http://github.com/boostorg/multiprecision/issues/184).
 
 Tasks include:
 * Wrap an existing implementation of [QD](http://www.davidhbailey.com/dhbsoftware).
@@ -60,10 +58,22 @@ Tasks include:
 
 If time permits:
 * Extend _quad-double_ down to _double-double_ or up (in precision) to a generic multiple-quad-double of even higher precision.
+* Extract the algorithms of _double-double_ and _quad-double_ from the docs of the libs and bring these to portable header-only Boost.Multiprecision.
 
 ### Programming competency test
 
-See (TBD).
+Use the latest Boost.Multiprecision, select a type such as
+`cpp_bin_float` or `cpp_dec_float` and perform
+any non-trivial extended-precision floating point calculation
+you like with, say, 50 or 100 decimal digits of precision.
+This could be any kind of well-known, exemplary
+linear combination of elementary transcendental functions,
+a series expansion, a numerical derivative,
+a numerical integration or similar.
+Use your imagination to create and describe your pretty example.
+Show your mastery of looping and handling iterative calculations.
+In this sense, it would be good to select a computation that
+has enough depth to require an iterative loop such as a `for`-loop.
 
 ## [Boost.GIL](https://github.com/boostorg/gil): Generic Image Library
 
