@@ -46,7 +46,7 @@ into physics, climatology, communication, transportation, and others.
 
 ### PROJECT 1.
 
-Implement a feasible realization of _double-double_ and _quad-double_.
+Implement a feasible realization of _quad-double_.
 This project is based on an existing, well-researched, modern
 [community request for _quad-double_](http://github.com/boostorg/multiprecision/issues/184).
 
@@ -62,7 +62,8 @@ If time permits:
 
 ### Programming competency test
 
-Use the latest Boost.Multiprecision, select a type such as
+Use the latest Boost.Multiprecision.
+Select a type such as
 `cpp_bin_float` or `cpp_dec_float` and perform
 any non-trivial extended-precision floating point calculation
 you like with, say, 50 or 100 decimal digits of precision.
