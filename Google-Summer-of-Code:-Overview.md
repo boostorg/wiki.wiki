@@ -3,6 +3,9 @@ Welcome to the Boost C++ Libraries' home page for Google Summer of Code (GSoC). 
 # Quick summary of policies and processes
 After many extremely successful years of GSoC at Boost during which even some of the old timers have been wowed by the C++ code some of the students have brought us, we are minded to keep in place the more rigorous candidate selection process which involves preferentially selecting over all others every GSoC Boost candidate who takes a C++ programming aptitude test or provides links to at least 1,000 lines (excluding comments and whitespace) non-coursework C++ library (not application nor solution) open source code. Note if following the second route, code should have been open sourced at least three months ago, and show a log of commits improving the library over time.
 
+#### *IMPORTANT NOTE*:
+We really appreciate your questions, but they should not invade anyone's privacy. We recommend not to approach any mentor, admin or any org member on their personal accounts(i.e: Facebook, Instagram, Linkedin, etc...). Opensource does not mean only the source code is public but it also involved discussions in public. So we suggest keeping discussions on the mailing list rather than having private email conversations unless something is really personal.
+
 ## What students should do now
 
 1. Students should review the [list of ideas from previous GSoC](https://svn.boost.org/trac10/wiki/SoCPrevious) and the archives of the [Boost developer's mailing list](http://www.boost.org/community/groups.html#main) relating to GSoC (tip: try searching boost-dev for subjects tagged `[gsoc]`, `[gsoc19]` or `[gsoc18]` etc). You may find this [searchable archive of boost-dev useful](http://boost.2283326.n4.nabble.com/Boost-Dev-f2600599.html).
