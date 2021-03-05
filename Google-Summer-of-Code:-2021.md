@@ -196,7 +196,7 @@ where API stabilization makes sense making them unsuitable for Boost. We can
 however focus on making the Lua API safer to use.
 
 The way to achieve that is to capture not a "wrapper object" but the program
-structure that manipulates the Lua VM as whole and them perform the Lua calls
+structure that manipulates the Lua VM as whole and then perform the Lua calls
 for this program. This can be done using Boost.Hana. Describe the structure
 using Boost.Hana data structures and a metaprogram to translate that into Lua
 API calls. For instance:
