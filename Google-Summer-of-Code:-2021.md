@@ -108,3 +108,130 @@ You can take on any algorithms you like from the list or suggest new algorithms 
 [TBD]
 
 If you get stuck, don't hesitate to submit even a partial solution.
+
+## [Boost.Python](https://www.boost.org/doc/libs/1_75_0/libs/python/doc/html/index.html): Write an asyncio event loop implementation using Boost.Asio
+
+Potential mentor: Vinícius dos Santos Oliveira
+
+### Background
+
+Python 3 comes with its own event loop abstractions. Developers that wish to use
+Python 3 async IO ecosystem within a Boost.Asio-based applications can benefit
+from such implementation.
+
+From Python documentation:
+
+* https://docs.python.org/3/library/asyncio-eventloop.html
+* https://docs.python.org/3/library/asyncio-policy.html
+
+### Project
+
+* Implement the [Python `asyncio.AbstractEventLoop`
+  interface](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.AbstractEventLoop).
+* Implement a [Python event loop policy
+  object](https://docs.python.org/3/library/asyncio-policy.html).
+* Python event loop should run inside a Boost.Asio strand.
+
+### Programming competency test
+
+The competency test for this project is a two-part project.
+
+* Read [Kohlhoff's Executors and Asynchronous Operations
+  paper](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0113r0.html).
+* Implement the `MyEventLoop` interface defined below. A Boost.Asio strand must
+  be created such that every callback is scheduled through this strand even thou
+  `MyEventLoop` consumers have no knowledge of this strand. Send an email to the
+  Boost mailing list or to the potential mentors listed for this project if you
+  have questions.
+
+```cpp
+class MyEventLoop
+{
+public:
+    virtual ~MyEventLoop();
+
+    virtual void call_soon(std::function<void(MyEventLoop&)> f) = 0;
+    virtual void call_when_fd_ready(
+        int fd, std::function<void(MyEventLoop&)> f) = 0;
+};
+```
+
+The second part of this project consists of using Boost.Python to call the
+function `hello()` from some Python file when the signal `SIGUSR1` is received
+by the process. The signal should be watched using Boost.Asio async interfaces.
+
+## Boost.XML
+
+Potential mentor: Vinícius dos Santos Oliveira
+
+Write a new library from the ground-up to parse and generate XML stream. There
+is no need for high-level features in this project. Only parse and generating
+low-level events should be good enough.
+
+### Background
+
+XML became commonplace enought to dismiss any need for introductions. This
+section instead focuses on the project goals:
+
+* Boost lacks a good library for XML handling.
+* By the end of the project, a basic XML facility in the likes of
+  <https://www.copperspice.com/docs/cs_api/xml-streaming.html> should be
+  available. Classes to read and write XML streams. There is no need for DOM or
+  any high-level components in this project.
+
+### Programming competency test
+
+Write a pull parser for CSV files. It's not very useful, but it's a simple task
+that shouldn't take much of your time. You'll be judged by the decisions to
+store the parser state and how flexible it is to wrap this parser in other
+scenarios.
+
+## Boost.Lua: zero-overhead Boost binding
+
+Potential mentor: Vinícius dos Santos Oliveira
+
+There are plenty of Lua wrappers for C++ out there. All of them will add some
+overhead over plain Lua API calls. Furthermore none of them will reach a point
+where API stabilization makes sense making them unsuitable for Boost. We can
+however focus on making the Lua API safer to use.
+
+The way to achieve that is to capture not a "wrapper object" but the program
+structure that manipulates the Lua VM as whole and them perform the Lua calls
+for this program. This can be done using Boost.Hana. Describe the structure
+using Boost.Hana data structures and a metaprogram to translate that into Lua
+API calls. For instance:
+
+```cpp
+int my_lua_callback(lua_State *L)
+{
+    return boost::lua::program(
+        L,
+        boost::lua::return_, 1234
+    );
+}
+```
+
+That would translate into:
+
+```c
+int my_lua_callback(lua_State *L)
+{
+    lua_pushinteger(L, 1234);
+    return 1;
+}
+```
+
+This AST-like layout allows to perform some of the traditional compiler
+optimizations and also to ensure safety regarding Lua specifics
+(e.g. `lua_checkstack()`).
+
+There is no way the whole project could be finished in just one GSoC. Therefore
+this first project has humble goals: a hello world with the basic
+infrastructure. It'll also be a research project so be ready to explore and
+experiment.
+
+### Programming competency test
+
+You should implement some basic metaprogram (you choose the algorithm) to prove
+you're very familiar with Boost.Hana. Be prepared to make adjustments as we
+judge your solution.
