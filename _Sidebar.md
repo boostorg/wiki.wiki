@@ -13,9 +13,9 @@
     * [Submission Template](./Google-Summer-of-Code%3A-Submission-Template)
     * [Former Student's Advice](./Google-Summer-of-Code%3A-Advice-From-Former-Student-Louis-Dionne)
     * [2021](./Google-Summer-of-Code:-2021)
-    * [2020](./Google-Summer-of-Code%3A-2020)
-    * [2019](./Google-Summer-of-Code%3A-2019)
-    * [2018](./Google-Summer-of-Code%3A-2018)
+    * [2020](./Google-Summer-of-Code:-2020)
+    * [2019](./Google-Summer-of-Code:-2019)
+    * [2018](./Google-Summer-of-Code:-2018)
   * Google Season of Docs
     * [Overview](./Google-Season-of-Docs%3A-Overview)
     * [2019](./Google-Season-of-Docs-2019)
