@@ -10,6 +10,101 @@ Students may find examining past GSoC source code and commit histories of use.
 
 **To any potential students, in addition to the list of project ideas, we encourage original ideas proposed by students. If you have got one, please post your idea to the mailing list and ask mentors for comments.** See [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
 
+## [Boost.uBlas](https://github.com/boostorg/ublas): Matrix and Tensor Computations
+Potential mentor: David Bellot, Cem Bassoy
+
+### Requirements
+- hands on experience with modern C++ template metaprogramming techniques
+- basic knowledge in matrix and tensor computations
+- strong mathematical background
+
+
+### Background
+
+Boost.uBlas has been initially designed to support users with matrix computations for linear algebra applications. The design and implementation unify mathematical notation via operator overloading and efficient code generation using expression templates. Starting with the [GSoC 2018 project](https://github.com/BoostGSoC18/tensor/wiki), uBlas has been extended by a flexible tensor data type and basic tensor operations supporting general tensor contractions and the Einstein notation. The goal of the new tensor extension is to support the implementation of algorithms for e.g. **machine learning** and **quantum computing** applications. A very good introduction is given by Tamara Kolda on [Youtube](https://www.youtube.com/watch?v=L8uT6hgMt00). GSoC students genaralized and extended the tensor typein [GSoC 2019](https://github.com/BoostGSoC19/tensor/wiki). Last year, GSoC students added Github Actions and Clang analyzers and sanitizers as part of [GSoC 2020](https://github.com/BoostGSoC20/ublas/wiki) .
+
+We propose two projects from [project list](https://github.com/boostorg/ublas/projects) that will further increase Boost.uBlas capabilities:
+
+### [Project 1](https://github.com/boostorg/ublas/projects/2): Finalize and improve the `subtensor` type
+Potential mentor: Cem Bassoy, David Bellot, (Amit Singh)
+
+Subtensors, i.e. views of tensors, are used in many numerical algorithms in which specified array sections are accessed. Subtensors, however, do not own but refer to the tensor data. An extensions for subtensors is already available in the subtensor feature [branch](https://github.com/boostorg/ublas/tree/features/subtensor) such as [subtensor.hpp](https://github.com/boostorg/ublas/blob/features/subtensor/include/boost/numeric/ublas/tensor/subtensor.hpp). A simple example of tensor and subtensor creation and usage is for instance:
+
+```cpp
+using tensor = boost::numeric::ublas::dynamic_tensor<float>;
+using slice  = boost::numeric::ublas::sliced_span;
+using end    = boost::numeric::ublas::span::end;
+
+// Create tensor t of order 3 and dimensions 4,3 and 5
+auto t   = tensor{4,3,5};
+
+// Create subtensor ts where ts references the domain specified by the slices
+// Subtensor ts has the same order 3 but the dimensions 3,2,1
+// Tensor elements are not copied
+auto ts  = t ( slice(1,3), slice(1,end), end-1 ); 
+
+// Create a copy tss of subtensor ts
+// Both instances have the same order and dimensions
+// Tensor elements are not copied
+auto tss = ts;
+```
+
+The student shall improve the existing subtensor implementation and create during GSoC multiple pull requests with well tested code. Possible improvements could be the usage of a separate tag such as `ublas::subtensor_tag` in order to simplify the overall design and usage. The student should also experiment with the auxiliary types and functions to enhance maintainability. This is an important and a challenging project. We expect the student to be motivated and to have a strong background in mathematics and algorithm design using generic programming techniques with C++17.
+
+### [Project 2](https://github.com/boostorg/ublas/projects/12): Create new `matrix` and `vector` types 
+Potential mentor: David Bellot, Cem Bassoy, (Amit Singh)
+
+uBlas has been written many years ago using the C++03 standard using older template metaprogramming techniques. With the new uBlas `tensor` extension, we want to simplify the existing `ublas::matrix` and `ublas::vector` templates by using the tensor extension as a base implementation. 
+
+We expect the student to generate experimental `ublas::experimental::matrix` and `ublas::experimental::vector` templates by specializing the `ublas::tensor_core` declared in [tensor_core.hpp](https://github.com/boostorg/ublas/blob/develop/include/boost/numeric/ublas/tensor/tensor_core.hpp) and implement the existing matrix and vector operations using the C++17 standard, see [operation overview](https://www.boost.org/doc/libs/1_75_0/libs/numeric/ublas/doc/operations_overview.html). Depending on the progress of the first project, we want the student to also implement `submatrix` and `subvector` types and provide a simple qr-decomposition. We expect the student to be motivated and to have a strong background in mathematics and algorithm design using generic programming techniques with C++17.
+
+### Project 3: Finalize Dataframe Implementation
+Potential mentor: David Bellot
+
+In the field of data science, R, Julia and Python are presumably the most used languages to perform data analysis. They all come with many desirable features. Last year, a sucessful GSoC'19 student implemented data frames for uBlas. We want to take his project to another level and:
+1. finalize and productionize his implementation of data.frames for an immediate release in the next version of Boost
+2. add a collection of free form functions, and modern data analysis procedures (as found in the R tidyverse, in Python pandas/numpy, and in many other packages) based on the use of vector and matrices
+The goal of this project is to lay the foundation of uBlas as a new data science library and to see production-ready code being published by the end of the summer of code.
+
+The student will have to study the code base of uBlas first and build on top of the existing API. We are in favor of promoting a functional programming style in order to get all the benefits of laze evaluation to optimize the code as much as possible. Documentation must be written too for the project to be succesfull and production-ready by the end of the summer.
+
+### Competency test
+
+- Fork [uBlas](https://github.com/boostorg/ublas) and use the `develop` branch for your implementation
+- Create a `matrix` folder in
+  - `include/boost/numeric/ublas` for your implementation
+  - `test` for the unit-tests
+  - `examples` for the QR decomposition example
+- Provide a new `matrix` and `vector` C++17 implementation with a functionality similar to:
+  - `A = zeros(3,2);`
+  - `C = A+B`, `C = 2*A`, etc. for elementwise matrix operations
+  - `C = A*B` for matrix multiplication
+  - `C = A'` for matrix transposition
+  - `A==B` for elementwise comparision
+  - `c = A[3]` for accessing elements with a single zero-based index
+  - `c = A(3,2)` or `A(3,5) = c` for accessing elements with a two zero-based indices
+  - `C = A(1:2,1:3)` to generate a `matrix` instance that contains data of `A` referenced by the ranges `1:2` and `1:3`
+- Use the C++ standard library for your matrix implementation wherever possible (e.g. use `std::tuple` and `std::tie`)
+- Implement auxiliary types such as `range`/`span` and helper functions such as `zeros`, `size`, `norm` to offer maximum readibility
+- Modify the `README.md` for Github Actions usage
+- Implement a C++ `qr` function QR-decomposing a matrix with a **minimal number of code lines** based on the following Matlab code
+- Implement a C++ `main` function showing with`A == Q*R` that your `qr` decomposition works correctly
+- Once you are finished, place the link of your repository inside your GSoC proposal. **DO NOT POST/SEND** your repo link
+
+```
+function [Q,R] = qr(A)
+  [m, n] = size(A);
+  Q = zeros(m,n);
+  R = zeros(n,n);
+  for k = 1:n
+    R(1:k-1,k) = Q(:,1:k-1)' * A(:,k);
+    v = A(:,k) - Q(:,1:k-1) * R(1:k-1,k);
+    R(k,k) = norm(v);
+    Q(:,k) = v / R(k,k);
+  end
+end
+```
+
 ## [Boost.Multiprecision](https://github.com/boostorg/multiprecision): New Quad-Double Backend Type
 
 Potential mentor: Christopher Kormanyos
