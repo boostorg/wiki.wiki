@@ -84,4 +84,4 @@ After checking that the documentation is on the website, run `site-tools/set-rel
 
 ## Email mailing list
 
-Templates at the [release communications](https://github.com/boostorg/boost/wiki/Release-Communications) page.
+Templates at the [release communications](https://github.com/boostorg/wiki/wiki/Releases%3A-Communications) page.
