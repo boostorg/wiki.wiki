@@ -200,7 +200,7 @@ You can take on any algorithms you like from the list or suggest new algorithms 
 
 ### Programming competency test
 
-[TBD]
+Choose a simple algorithm from any topic of image processing, preferably related to your interests regarding the GSoC project, and propose its implementation using the latest Boost.GIL.
 
 If you get stuck, don't hesitate to submit even a partial solution.
 
