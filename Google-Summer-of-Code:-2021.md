@@ -174,7 +174,7 @@ has enough depth to require an iterative loop such as a `for`-loop.
 
 ## [Boost.GIL](https://github.com/boostorg/gil): Generic Image Library
 
-Potential mentor: [Mateusz Loskot](https://github.com/mloskot/), [Pranam Lashkari](https://github.com/lpranam)
+Potential mentor: [Pranam Lashkari](https://github.com/lpranam)
 
 All projects with Boost.GIL require knowledge of C++11 and at least a basic understanding of image processing algorithms.
 
