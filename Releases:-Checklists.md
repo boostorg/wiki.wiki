@@ -6,8 +6,11 @@
 
 * In boost super-project branch develop, change version number in:
     * root/Jamroot (1 place)
-    * root/more/getting_started/detail/release-variables.rst (4 places)
-    * In root/more/getting_started, run b2.
+    * root/CMakeLists.txt (1 place)
+
+* In more branch, change version number in:
+    * root/getting_started/detail/release-variables.rst (4 places)
+    * In root/getting_started, run b2.
     * Inspect results.
 
 * Commit version number and Getting Started doc changes:
