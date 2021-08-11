@@ -31,7 +31,7 @@ ssh into server
     cd var/data/repos/website
     git diff
 
-'release-from-artifactory' should have installed the documentation for the website and updated the repo.
+`release-from-artifactory` should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website.
 
 If necessary, manually edit `generated/state/release.txt` in website repo to add link to windows binary download, and run `site-tools/update-pages.php` to regenerate pages with link. Look for record starting with something like `(boost-1.66.0 beta1` or `(boost-1.66.0`, and to the end of the record:
