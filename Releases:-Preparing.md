@@ -8,7 +8,7 @@ In release tools:
 
 (The directory is just for local organization, you can handle it differently)
 
-[Note: `publish_release.py` uses the JFrog command-line tool. You'll need to install it and configure it. See the text at the top of `publish_release.py` ]
+[ _Note: `publish_release.py` uses the JFrog command-line tool. You'll need to install it and configure it. See the text at the top of `publish_release.py`_ ]
 
 The `publish_release.py` has options for other kinds of releases
     ../release-tools/publish_release.py 1_78_0 -r 1 # 1_18_0_rc1 (release candidate 1)
