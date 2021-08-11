@@ -27,13 +27,11 @@ Verify that the release notes are correct before proceeding with this step.
 ssh into server
 
     cd boost-tasks
-    ./release-from-bintray 1.66.0.beta1.rc1
+    ./release-from-artifactory 1.78.0
     cd var/data/repos/website
     git diff
 
-Sometimes this fails with the exception `Unable to find file to download`, this means that the file isn't in the location the script expects (e.g. the script checks in beta for the release candidates, but we usually put them in beta). Can pass the URL to web interface in the second parameter, e.g. `./release-from-bintray 1.67.0.rc1 https://bintray.com/boostorg/release/boost/1.67.0.rc1`. The logic for finding the correct directory is in `boost-tasks/src/BoostTasks/BinTrayCache.php`, in the function `fetchDetails`.
-
-'release-from-bintray' should have installed the documentation for the website and updated the repo.
+'release-from-artifactory' should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website.
 
 If necessary, manually edit `generated/state/release.txt` in website repo to add link to windows binary download, and run `site-tools/update-pages.php` to regenerate pages with link. Look for record starting with something like `(boost-1.66.0 beta1` or `(boost-1.66.0`, and to the end of the record:
@@ -43,8 +41,6 @@ If necessary, manually edit `generated/state/release.txt` in website repo to add
     -third_party.windows.url
     "https://dl.bintray.com/boostorg/beta/1.nn.n/binaries/
 
-TODO: `release-from-bintray` expected the release candidate to be in the beta page, but I've been doing it in the release page. To get it to work I used: `./release-from-bintray 1.66.0.rc1 https://bintray.com/boostorg/release/boost/1.66.0`. Maybe `release-from-bintray` should just check multiple locations?
-
 TODO: Very minor bug, when releasing a library, a historical entry is left for the beta, as it has a different value for `boost-version`. Works fine though.
 
 ## For beta/full release - set as released on website
@@ -52,12 +48,12 @@ Don't do this for release candidates.
 
 Tag the release in git. Make sure the correct versions of the super project and submodules are checked out, and then do something like:
 
-    git tag boost-1.68.0
-    git submodule foreach 'git tag boost-1.68.0'
-    git push origin boost-1.68.0
-    git submodule foreach 'git push origin boost-1.68.0'
+    git tag boost-1.78.0
+    git submodule foreach 'git tag boost-1.78.0'
+    git push origin boost-1.78.0
+    git submodule foreach 'git push origin boost-1.78.0'
 
-After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.66.0.beta1`
+After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.78.0` [_Is this still necessary?_]
 
 ## Email mailing list
 
