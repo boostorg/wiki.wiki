@@ -12,9 +12,9 @@ In release tools:
 
 The `publish_release.py` has options for other kinds of releases:
 
-    ../release-tools/publish_release.py 1_78_0 -r 1 # 1_18_0_rc1 (release candidate 1)
-    ../release-tools/publish_release.py 1_78_0 -b 23 # 1_18_0_b23 (beta 23)
-    ../release-tools/publish_release.py 1_78_0 -b 23 -r 34 # 1_18_0_b23_rc34 (beta 23 candidate 34)
+    ../release-tools/publish_release.py 1_78_0 -r 1        # --> 1_78_0_rc1 (release candidate 1)
+    ../release-tools/publish_release.py 1_78_0 -b 23       # --> 1_78_0_b23 (beta 23)
+    ../release-tools/publish_release.py 1_78_0 -b 23 -r 34 # --> 1_78_0_b23_rc34 (beta 23 candidate 34)
 
 This script downloads the snapshots, creates the JSON artifacts, and uploads them to Artifactory.
 
