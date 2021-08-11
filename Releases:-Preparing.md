@@ -1,47 +1,21 @@
-## Download snapshot
+## Build releases and upload to Artifactory
 
 In release tools:
 
-    mkdir files-1.66.0.b1.rc1
-    cd files-1.66.0.b1.rc1
-    ../download_snaphot.sh 1_66_0 _b1_rc1
+    mkdir files-1.78.0
+    cd files-1.78.0
+    ../release-tools/publish_release.py 1_78_0
 
-(The directory is just for local organisation, you can handle it differently)
+(The directory is just for local organization, you can handle it differently)
 
-Often, one of the json files fails to upload. It's possible that the script (`ci_boost_release.py`) can be tweaked to avoid this. So I modified the script a little so that it doesn't die when the json file is missing, but that also means that the tarball's signature hasn't been checked. So I check it's okay and then fake the json file (not very secure!).
+[Note: `publish_release.py` uses the JFrog command-line tool. You'll need to install it and configure it. See the text at the top of `publish_release.py` ]
 
-For 1.67.0.rc1, I was missing the tar.gz.json file, this is how I handled it:
+The `publish_release.py` has options for other kinds of releases
+    ../release-tools/publish_release.py 1_78_0 -r 1 # 1_18_0_rc1 (release candidate 1)
+    ../release-tools/publish_release.py 1_78_0 -b 23 # 1_18_0_b23 (beta 23)
+    ../release-tools/publish_release.py 1_78_0 -b 23 -r 34 # 1_18_0_b23_rc34 (beta 23 candidate 34)
 
-* Get the sha256 sum from the bintray api at https://api.bintray.com/packages/boostorg/master/snapshot/files
-* Check it's the same as the local sum, using 'sha256sum.exe boost_1_67_0_rc1.tar.gz`
-* Copy the json file from another file 'cp boost_1_67_0_rc1.tar.bz2.json boost_1_67_0_rc1.tar.gz.json`
-* Edit `boost_1_67_0_rc1.tar.gz.json`, changing the sha256 hash, and the filename
-* Double check that all the json files are correct (e.g. carefully check that the filename and sha256 values are correct in the output of `sha256sum boost_1_67_0_rc1.* && tail -vn +1 boost_1_67_0_rc1.*.json`).
-* For further confirmation, unzip the two files with the same line endings and use `diff -r` to check they're identical (if the json upload failed for both, probably best to rerun the snapshot build in circleci). This can be done as the files are uploading.
-
-This obviously is far from ideal, it would be better to fix the json upload.
-
-## Upload to bintray
-
-* Go to https://bintray.com and sign in.
-* Go to https://bintray.com/boostorg/beta/boost or https://bintray.com/boostorg/release/boost
-* Click  'New Version'
-* Enter something like `1.66.0.beta.1.rc1` or `1.66.0` (we didn't use to create separate versions for release candidates, but I think it's a good idea to, also makes it easy to delete the release candidates later if desired).
-* We've been inconsistent in the past in the naming. This makes it harder for people to find stuff.
-* We should use "1.78.2.beta1" for the beta releases, and "1.76.0" for the final release names.
-
-For all release candidates or releases:
-
-* Go to version page
-* Click 'upload files'
-* Upload tarballs + json files - I've occasionally had trouble uploading all files at once, so it might be best to upload the large files separately.
-* Enter a path like: `1.66.0.beta.1/source` or `1.66.0/source` (we haven't been using separate paths for release candidates, I worry that it might break something if we change)
-* The paths should match the release name.
-* Click on 'Save Changes' - note that this can be slow to respond when there are large files, and there's little feedback, but there's usually something you can see on the browser e.g. on Chrome the 'stop' button appears rather the reload button, and at the bottom of the page it says 'Waiting for bintray.com...'.
-* Publish files once ready.
-* If necessary, also publish binary releases.
-
-Note: files won't appear on download page until they're published.
+This script downloads the snapshots, creates the JSON artifacts, and uploads them to Artifactory.
 
 ## Update server
 
