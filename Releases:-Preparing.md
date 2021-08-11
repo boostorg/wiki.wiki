@@ -31,6 +31,8 @@ ssh into server
     cd var/data/repos/website
     git diff
 
+[_Note: As of today (8/2021) the only place a working set up of this exists is in '/home/mclow/boost-tasks2'. This needs to be fixed._]
+
 `release-from-artifactory` should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website.
 
