@@ -45,7 +45,9 @@ Note: files won't appear on download page until they're published.
 
 ## Update server
 
-_Note: Verify that the release notes are correct before proceeding with this step._
+Verify that the release notes are correct before proceeding with this step.
+* The `[purpose]` section should have the New Libraries and Updated Libraries specified.
+* The `[section Compilers Tested]` section should have the compiler versions listed.
 
 ssh into server
 
