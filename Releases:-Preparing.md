@@ -10,7 +10,8 @@ In release tools:
 
 [ _Note: `publish_release.py` uses the JFrog command-line tool. You'll need to install it and configure it. See the text at the top of `publish_release.py`_ ]
 
-The `publish_release.py` has options for other kinds of releases
+The `publish_release.py` has options for other kinds of releases:
+
     ../release-tools/publish_release.py 1_78_0 -r 1 # 1_18_0_rc1 (release candidate 1)
     ../release-tools/publish_release.py 1_78_0 -b 23 # 1_18_0_b23 (beta 23)
     ../release-tools/publish_release.py 1_78_0 -b 23 -r 34 # 1_18_0_b23_rc34 (beta 23 candidate 34)
