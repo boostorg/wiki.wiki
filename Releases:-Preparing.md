@@ -23,6 +23,7 @@ This script downloads the snapshots, creates the JSON artifacts, and uploads the
 Verify that the release notes are correct before proceeding with this step.
 * The `[purpose]` section should have the New Libraries and Updated Libraries specified.
 * The `[section Compilers Tested]` section should have the compiler versions listed.
+* Make sure that the list of updated libraries is correct.
 
 ssh into server
 
