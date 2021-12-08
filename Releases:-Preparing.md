@@ -62,7 +62,7 @@ After checking that the documentation is on the website, run `site-tools/set-rel
 
 Tom Kent stages the windows binaries.  They need to be copied into place.
 
-    jfrog rt cp main/staging/1.78.0/binaries/ main/release/1.78.0/binaries/
+    jfrog rt cp --flat=true main/staging/1.78.0/binaries/\* main/release/1.78.0/binaries/
 
 ## Email mailing list
 
