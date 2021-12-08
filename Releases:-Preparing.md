@@ -58,6 +58,12 @@ Tag the release in git. Make sure the correct versions of the super project and 
 
 After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.78.0` [_Is this still necessary?_]
 
+## Updating the windows binaries
+
+Tom Kent stages the windows binaries.  They need to be copied into place.
+
+    jfrog rt cp main/staging/1.78.0/binaries/ main/release/1.78.0/binaries/
+
 ## Email mailing list
 
 Templates at the [release communications](https://github.com/boostorg/wiki/wiki/Releases%3A-Communications) page.
