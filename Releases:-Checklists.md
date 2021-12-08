@@ -41,7 +41,7 @@ git push
 
 * Update the Google calendar as described in ReleaseSchedule so that it is always several releases ahead. This is really important; it causes endless trouble if the calendar isn't updated.
 
-There's a tool in `release-tools` that generates CSV that can be imported into Google Calendar:
+There's a tool in `release-tools` that generates a year's worth of CSV that can be imported into Google Calendar:
 
 ~~~
 generate_boost_calendar.py -y 2022 -r 79
