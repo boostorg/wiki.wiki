@@ -6,8 +6,16 @@
     * [Cheat Sheet](./Getting-Started%3A-Cheat-Sheet)
     * [Using Git](./Getting-Started%3A-Using-Git)
     * [Working With Boost Documentation](./Getting-Started%3A-Working-With-Boost-Documentation)
-  * Guidelines
+  * Development Guidelines
     * [Warnings](Guidelines%3A-Warnings)
+  * Releases
+    * [Beta Merge Policy](Releases%3A-Beta-Merge-Policy)
+    * [Checklists](Releases%3A-Checklists)
+    * [Communications](Releases%3A-Communications)
+    * [Preparing](Releases%3A-Preparing)
+    * [Schedule](Releases%3A-Schedule)
+  * Community
+    * [Community Maintenance](Community-Maintenance)
   * Google Summer of Code
     * [Overview](./Google-Summer-of-Code%3A-Overview)
     * [Submission Template](./Google-Summer-of-Code%3A-Submission-Template)
@@ -19,9 +27,3 @@
   * Google Season of Docs
     * [Overview](./Google-Season-of-Docs%3A-Overview)
     * [2019](./Google-Season-of-Docs-2019)
-  * Releases
-    * [Beta Merge Policy](Releases%3A-Beta-Merge-Policy)
-    * [Checklists](Releases%3A-Checklists)
-    * [Communications](Releases%3A-Communications)
-    * [Preparing](Releases%3A-Preparing)
-    * [Schedule](Releases%3A-Schedule)
