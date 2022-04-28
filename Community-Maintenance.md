@@ -16,7 +16,7 @@ Also, a long term goal of the CMT is to find maintainers for these libraries.
 
 ### Libraries maintained by the CMT
 
-​* [boostorg/assign](https://github.com/boostorg/assign)
+* ​[boostorg/assign](https://github.com/boostorg/assign)
 * ​[boostorg/concept_check](https://github.com/boostorg/concept_check)
 * ​[boostorg/disjoint_sets](https://github.com/boostorg/disjoint_sets)
 * ​[boostorg/dynamic_bitset](https://github.com/boostorg/dynamic_bitset)
