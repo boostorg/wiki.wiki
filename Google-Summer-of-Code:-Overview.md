@@ -25,10 +25,14 @@ Students may also find the [[Google Summer of Code: Advice-from Former Student L
 
 Since 2013 with Boost's transition to git we have kept a single umbrella org on GitHub for those GSoCs which are fairly self standing. Incremental extensions to existing libraries usually enter that library's main git repo as an experimental branch. Here are those orgs:
 
+* In 2023, as the time of writing, we are candidates again!!!
+* In 2022 Boost wasn't part of GSoC
+* [GSoC 2021](https://github.com/BoostGSoC21)
+* [GSoC 2020](https://github.com/BoostGSoC20)
 * [GSoC 2019](https://github.com/BoostGSoC19)
 * [GSoC 2018](https://github.com/BoostGSoC18)
 * [GSoC 2017](https://github.com/BoostGSoC17)
-* In 2016 Boost's GSoC application was rejected by Google, so we ran a _Boost Summer of Code_ instead.
+* In 2016 Boost wasn't part of GSoC, so we ran a _Boost Summer of Code_ instead.
 * [GSoC 2015](https://github.com/BoostGSoC15)
 * [GSoC 2014](https://github.com/BoostGSoC14)
 * [GSoC 2013](https://github.com/BoostGSoC13)
