@@ -8,11 +8,11 @@ We really appreciate your questions, but they should not invade anyone's privacy
 
 ## What students should do now
 
-1. Students should review the [list of ideas from previous GSoC](https://svn.boost.org/trac10/wiki/SoCPrevious) and the archives of the [Boost developer's mailing list](http://www.boost.org/community/groups.html#main) relating to GSoC (tip: try searching boost-dev for subjects tagged `[gsoc]`, `[gsoc19]` or `[gsoc18]` etc). You may find this [searchable archive of boost-dev useful](http://boost.2283326.n4.nabble.com/Boost-Dev-f2600599.html).
+1. Students should review the [list of ideas from previous GSoC](https://svn.boost.org/trac10/wiki/SoCPrevious) and the archives of the [Boost developer's mailing list](http://www.boost.org/community/groups.html#main) relating to GSoC (tip: try searching boost-dev for subjects tagged `[gsoc]`, `[gsoc21]` or `[gsoc20]`, etc). You may find this [searchable archive of boost-dev useful](http://boost.2283326.n4.nabble.com/Boost-Dev-f2600599.html).
 
 2. If you wish to proceed, you need to join the Boost Developer's mailing list and find a mentor who will be an experienced Boost developer in one of the Boost libraries listed at [http://www.boost.org/doc/libs/](http://www.boost.org/doc/libs/). Read the [Boost Discussion Policy in full](http://www.boost.org/community/policy.html), and once read in full go to [http://lists.boost.org/mailman/listinfo.cgi/boost](http://lists.boost.org/mailman/listinfo.cgi/boost) and subscribe.
 
-3. After as an absolute minimum reading all posts tagged **[gsoc20]** and **[gsoc]**, students should write a well researched and intelligent message with **[gsoc20]** at the front of the subject line to that developer's mailing list seeking a mentor, and be as flexible as possible in finding a topic that both they and the mentor is interested in upon which to base a GSoC project proposal text to be submitted to Google.
+3. After as an absolute minimum reading all posts tagged **[gsoc]** (or [gsoc21], [gsoc20], etc...), students should write a well researched and intelligent message with **[gsoc]** at the front of the subject line to that developer's mailing list seeking a mentor, and be as flexible as possible in finding a topic that both they and the mentor is interested in upon which to base a GSoC project proposal text to be submitted to Google.
 As a general rule, a well written and researched proposal to extend or improve an existing mature Boost library is likely to be much better received than student originated ideas for new libraries or facilities.
 
 4. Once a potential mentor and project idea is found, the student must write a project proposal which should follow [[Google Summer of Code: Submission Template]].
