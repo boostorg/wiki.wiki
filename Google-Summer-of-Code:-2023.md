@@ -26,7 +26,7 @@ Kqueue can be configured to receive IO completion events for operations initiate
 Potential mentor: Vinícius Oliveira
 
 ### Requirements
-- Solid knowledge on basic C++
+- 2 years of experience with C++
 - A little bit of templates (you should at least understand what type traits, and partial template specialization).
 - It isn't afraid to spend a whole day reading manpages
 - Experience with threads
