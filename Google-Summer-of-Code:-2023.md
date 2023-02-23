@@ -39,5 +39,5 @@ This project will expose an io_uring-specific API in Boost.Asio so programs can 
 
 ### Competency test
 
-1. Write a C program that copies the contents of a source file to a destination file. The program must use a buffer of just 1024 bytes. Input files may be larger than 1024 bytes. You must use io_uring.
+1. Implement sleep-sort using io_uring.
 2. Write a document explaining the program flow for Boost.Asio to schedule an operation against an io_uring queue and to consume the result back. Hint: grep for `io_uring_cqe_get_data()` and that should give you the point where Boost.Asio demuxes and dispatches the result of the operations that it scheduled. Walk your way from there and document your findings.
