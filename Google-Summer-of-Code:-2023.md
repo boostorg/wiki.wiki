@@ -28,7 +28,6 @@ Potential mentor: Vinícius Oliveira
 ### Requirements
 - 2 years of experience with C++
 - A little bit of templates (you should at least understand type traits, and partial template specialization).
-- It isn't afraid to spend a whole day reading manpages
 - Experience with threads
 
 ### Background
