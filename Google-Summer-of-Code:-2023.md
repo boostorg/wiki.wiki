@@ -7,7 +7,7 @@ Potential mentor: Vinícius Oliveira
 
 ### Requirements
 - Solid knowledge on basic C++
-- Experience with some event-oriented IO framework (e.g. epoll(), kqueue, IOCP)
+- Experience with some event-oriented IO framework (e.g. select(), epoll(), kqueue, IOCP)
 - Basic experience with C++ templates
 - It isn't afraid to spend a whole day reading manpages
 
