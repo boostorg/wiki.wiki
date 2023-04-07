@@ -58,6 +58,11 @@ Tag the release in git. Make sure the correct versions of the super project and 
 
 After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.78.0` [_Is this still necessary?_]
 
+## Updating the web site
+
+The web site gets updated from the git repo at 1 minute past the hour every hour.
+If you have to do it manually, you can `sudo /root/bin/updateBoost.sh > /tmp/updateBoost.log 2>&1`.
+
 ## Updating the windows binaries
 
 Tom Kent stages the windows binaries.  They need to be copied into place.
