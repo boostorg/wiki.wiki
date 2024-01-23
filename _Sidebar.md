@@ -20,6 +20,7 @@
     * [Overview](./Google-Summer-of-Code%3A-Overview)
     * [Submission Template](./Google-Summer-of-Code%3A-Submission-Template)
     * [Former Student's Advice](./Google-Summer-of-Code%3A-Advice-From-Former-Student-Louis-Dionne)
+    * [2023](./Google-Summer-of-Code:-2024)
     * [2023](./Google-Summer-of-Code:-2023)
     * [2021](./Google-Summer-of-Code:-2021)
     * [2020](./Google-Summer-of-Code:-2020)
