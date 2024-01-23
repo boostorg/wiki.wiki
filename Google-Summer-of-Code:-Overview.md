@@ -1,5 +1,9 @@
 Welcome to the Boost C++ Libraries' home page for Google Summer of Code (GSoC). This page provides general information relating to projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with Boost.
 
+**[GSoC 2024 Project Ideas](https://github.com/boostorg/wiki/wiki/Google-Summer-of-Code:-2024)**
+
+***
+
 # Quick summary of policies and processes
 After many extremely successful years of GSoC at Boost during which even some of the old timers have been wowed by the C++ code some of the students have brought us, we are minded to keep in place the more rigorous candidate selection process which involves preferentially selecting over all others every GSoC Boost candidate who takes a C++ programming aptitude test or provides links to at least 1,000 lines (excluding comments and whitespace) non-coursework C++ library (not application nor solution) open source code. Note if following the second route, code should have been open sourced at least three months ago, and show a log of commits improving the library over time.
 
