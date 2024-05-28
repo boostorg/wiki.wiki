@@ -49,7 +49,11 @@ TODO: Very minor bug, when releasing a library, a historical entry is left for t
 ## For beta/full release - set as released on website
 Don't do this for release candidates.
 
-Tag the release in git. Make sure the correct versions of the super project and submodules are checked out, and then do something like:
+Tag the release in git. Make sure the correct versions of the super project and submodules are checked out:
+
+    git submodule update --init --recursive --checkout
+
+Then do something like:
 
     git tag boost-1.78.0
     git submodule foreach 'git tag boost-1.78.0'
