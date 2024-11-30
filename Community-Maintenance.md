@@ -18,7 +18,7 @@ Also, a long term goal of the CMT is to find maintainers for these libraries.
 
 * ​[boostorg/assign](https://github.com/boostorg/assign)
 * ​[boostorg/concept_check](https://github.com/boostorg/concept_check)
-* ​[boostorg/disjoint_sets](https://github.com/boostorg/disjoint_sets)
+* ​[boostorg/disjoint_sets](https://github.com/boostorg/disjoint_sets) (was folded into Boost.Geometry and removed)
 * ​[boostorg/dynamic_bitset](https://github.com/boostorg/dynamic_bitset)
 * ​[boostorg/interval](https://github.com/boostorg/interval)
 * ​[boostorg/iostreams](https://github.com/boostorg/iostreams)
@@ -28,7 +28,7 @@ Also, a long term goal of the CMT is to find maintainers for these libraries.
 * ​[boostorg/property_map](https://github.com/boostorg/property_map)
 * ​[boostorg/ptr_container](https://github.com/boostorg/ptr_container)
 * ​[boostorg/rational](https://github.com/boostorg/rational)
-* ​[boostorg/signals](https://github.com/boostorg/signals) (deprecated since 1.54.0 and scheduled for removal in 1.69.0 - please migrate to [boostorg/signals2](https://github.com/boostorg/signals2))
+* ​[boostorg/signals](https://github.com/boostorg/signals) (was removed in 1.69.0; replaced by signals2)
 * ​[boostorg/statechart](https://github.com/boostorg/statechart)
 * ​[boostorg/tokenizer](https://github.com/boostorg/tokenizer)
 
