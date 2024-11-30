@@ -18,7 +18,7 @@ Also, a long term goal of the CMT is to find maintainers for these libraries.
 
 * ​[boostorg/assign](https://github.com/boostorg/assign)
 * ​[boostorg/concept_check](https://github.com/boostorg/concept_check)
-* ​[boostorg/disjoint_sets](https://github.com/boostorg/disjoint_sets) (was folded into Boost.Geometry and removed)
+* ​[boostorg/disjoint_sets](https://github.com/boostorg/disjoint_sets) (was folded into Boost.Graph and removed)
 * ​[boostorg/dynamic_bitset](https://github.com/boostorg/dynamic_bitset)
 * ​[boostorg/interval](https://github.com/boostorg/interval)
 * ​[boostorg/iostreams](https://github.com/boostorg/iostreams)
