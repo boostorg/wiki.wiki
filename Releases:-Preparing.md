@@ -1,3 +1,7 @@
+## Disable the CI bot that merges changes into the super project.
+
+On the ["Actions secrets and variables" page for the superproject](https://github.com/boostorg/boost/settings/variables/actions), create a new repository variable named "BLOCK_MASTER". Give it a value (the value doesn't matter - I use 'yes')
+
 ## Build releases and upload to Artifactory
 
 In release tools:
