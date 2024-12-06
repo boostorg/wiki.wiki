@@ -2,8 +2,6 @@
 
 ## Release cycle initialization
 
-* Update Trac milestones:  [https://svn.boost.org/trac/boost/admin/ticket/milestones](https://svn.boost.org/trac/boost/admin/ticket/milestones)
-
 * In boost super-project branch develop, change version number in:
     * root/Jamroot (1 place)
     * root/CMakeLists.txt (1 place)
