@@ -1,5 +1,9 @@
 # Release Manager Checklists
 
+## Enable the CI bot that merges changes into the super project.
+
+On the ["Actions secrets and variables" page for the superproject](https://github.com/boostorg/boost/settings/variables/actions), delete the repository variable named "BLOCK_MASTER".
+
 ## Release cycle initialization
 
 * In boost super-project branch develop, change version number in:
