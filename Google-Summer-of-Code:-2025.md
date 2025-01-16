@@ -56,13 +56,14 @@ quality considerations and the power of modern CI/CD
 
 It is best suited for students whose studies have included
 modern, high-performance mathematical programming.
-Interest, experience and/or willingness to learn
+Interest in, and experience in and/or willingness to learn
 advanced template and generic programming is certainly helpful,
-but not mandatory.
+but not explicitly mandatory.
 
-A strong quality mindset and the drive to further
-our practical user-domain and strengthen high-profile client
-acceptance of Boost.Math is key to success here.
+A strong quality mindset with the goal to improve practical quality
+in our extremely diverse user-domain combined with the drive
+to strengthen high-profile client acceptance of Boost.Math
+is key to success here.
 
 ### Programming competency test
 
