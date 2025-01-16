@@ -12,6 +12,12 @@ such as [https://github.com/BoostGSoC21](https://github.com/BoostGSoC21).
 
 ### PROJECT 1.
 
+## [Boost.Math](https://github.com/boostorg/math) and [Boost.Multiprecision](https://github.com/boostorg/multiprecision): New quality levels and client acceptance
+
+Potential mentor: Christopher Kormanyos
+
+Project requires knowledge of modern C++ template metaprogramming techniques.
+
 This GSoC project will handle enhancing quality and visibility
 of [Boost.Math](http://www.boost.org/libs/math)
 and/or [Boost.Multiprecision](http://www.boost.org/libs/multiprecision).
