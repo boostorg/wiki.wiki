@@ -75,9 +75,10 @@ from Boost.Math and exercise the function for `float`,
 one of our multiprecision types in the companion repository
 Boost.Multiprecision. Show your mastery of this kind
 of generic programming. Compute something like a
-gamma function, a Bessel function or a polynomial.
-Maybe do something a little more complicated like
-showcase a real-world application of the chosen function.
+gamma function, a Bessel function, or a Zeta function or a polynomial
+or any other available function.
+Maybe also do something a more complicated and practically meaninglful
+like showcase a real-world application based on the chosen function.
 
 Describe how you used templates to achieve numerical
 scalability to a variety of numerical types.
