@@ -12,19 +12,19 @@ such as [https://github.com/BoostGSoC21](https://github.com/BoostGSoC21).
 
 ### PROJECT 1.
 
-Boost.Math http://www.boost.org/libs/math
+This GSoC project will handle enhancing quality and visibility
+of [Boost.Math](http://www.boost.org/libs/math).
+
+[Boost.Math](http://www.boost.org/libs/math)
 is a large mathematical library that offers high-performance
 functions of pure and applied mathematics such as
 floating-point utilities, special functions,
 statistical functions, iterative equation-solving tools,
 integration routines and much more.
 
-[Boost.Math](https://github.com/boostorg/math) is a very well-established
+Our mathematical library is a very well-established
 project in the open-source community and is used by some
 very strong clients who, themselves, have huge user communities.
-
-This GSoC project will handle enhancing quality and visibility
-of Boost.Math.
 
 This challenging project is all about efficiency, quality
 and continuous integration and deployment (CI/CD)
