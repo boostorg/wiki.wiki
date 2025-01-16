@@ -37,18 +37,22 @@ very strong clients who, themselves, have huge user communities.
 
 Project goals:
 * Improve code coverage.
-* Obtain higher efficientcy where possible.
+* Obtain higher efficiency where possible.
 * Find code dead-spots or hot spots and treat them properly in the sense of efficiency and reliability.
 * Optionally experiment with new fuzzing CI/CD runs and assess their benefits.
+* Reduce high-level compilation warnings.
 
 This project has _high_ _result_ _visibilty_ since our coverage
 statuses are published on our repo-front-page-docs and updated
 in every single CI/CD run.
 
 This challenging project is all about efficiency, quality
-and continuous integration and deployment (CI/CD)
+and continuous integration and deployment (CI/CD).
 Furthermore, this project will strengthen mathematical and algorithmic
 programming skills in template-based C++.
+I twill also expose the student to real-world, practical
+quality considerations and the power of modern CI/CD
+(all very trending topics).
 
 It is best suited for students whose studies have included
 modern, high-performance mathematical programming.
