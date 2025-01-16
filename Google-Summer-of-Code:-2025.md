@@ -70,11 +70,14 @@ is key to success here.
 Show familiarity with both C++ template programming
 and the ability to use Boost.Math.
 Select a special function of applied mathematical programming
-from Boost.Math and implement it for `float`,
+from Boost.Math and exercise the function for `float`,
 `double` and also (if possible for extra credit)
 one of our multiprecision types in the companion repository
 Boost.Multiprecision. Show your mastery of this kind
-of generic programming.
+of generic programming. Compute something like a
+gamma function, a Bessel function or a polynomial.
+Maybe do something a little more complicated like
+showcase a real-world application of the chosen function.
 
 Describe how you used templates to achieve numerical
 scalability to a variety of numerical types.
