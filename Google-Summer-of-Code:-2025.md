@@ -10,10 +10,52 @@ such as [https://github.com/BoostGSoC21](https://github.com/BoostGSoC21).
 
 **To any potential students, in addition to the list of project ideas, we encourage original ideas proposed by students. If you have got one, please post your idea to the mailing list and ask mentors for comments.** See [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
 
-## [Boost.Whatever](https://github.com/boostorg/math): Some cool math
+### PROJECT 1.
+
+Boost.Math http://www.boost.org/libs/math
+is a large mathematical library that offers high-performance
+functions of pure and applied mathematics such as
+floating-point utilities, special functions,
+statistical functions, iterative equation-solving tools,
+integration routines and much more.
+
+[Boost.Math](https://github.com/boostorg/math) is a very well-established
+project in the open-source community and is used by some
+very strong clients who, themselves, have huge user communities.
+
+This GSoC project will handle enhancing quality and visibility
+of Boost.Math.
+
+This challenging project is all about efficiency, quality
+and continuous integration and deployment (CI/CD)
+Furthermore, this project will strengthen mathematical and algorithmic
+programming skills in template-based C++.
+
+It is best suited for students whose studies have included
+modern, high-performance mathematical programming.
+Interest, experience and/or willingness to learn
+advanced template and generic programming is certainly helpful,
+but not mandatory.
+
+A strong quality mindset and the drive to further
+our practical user-domain and strengthen high-profile client
+acceptance of Boost.Math is key to success here.
+
+### Programming competency test
+
+Show familiarity with both C++ template programming
+and the ability to use Boost.Math.
+Select a special function of applied mathematical programming
+from Boost.Math and implement it for `float`,
+`double` and also (if possible for extra credit)
+one of our multiprecision types in the companion repository
+Boost.Multiprecision. Show your mastery of this kind
+of generic programming.
+
+Describe how you used templates to achieve numerical
+scalability to a variety of numerical types.
 
 ### Requirements
 - hands on experience with modern C++ template metaprogramming techniques
 - basic knowledge or interest in in high-performance mathematical computations
 - strong interest in mathematics and high-quality software
-
