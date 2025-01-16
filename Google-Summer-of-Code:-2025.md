@@ -50,7 +50,7 @@ This challenging project is all about efficiency, quality
 and continuous integration and deployment (CI/CD).
 Furthermore, this project will strengthen mathematical and algorithmic
 programming skills in template-based C++.
-I twill also expose the student to real-world, practical
+It will also expose the student to real-world, practical
 quality considerations and the power of modern CI/CD
 (all very trending topics).
 
@@ -81,4 +81,4 @@ scalability to a variety of numerical types.
 ### Requirements
 - hands on experience with modern C++ template metaprogramming techniques
 - basic knowledge or interest in in high-performance mathematical computations
-- strong interest in mathematics and high-quality software
+- strong interest in CI/CD, high-quality software and mathematics
