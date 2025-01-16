@@ -77,7 +77,7 @@ Boost.Multiprecision. Show your mastery of this kind
 of generic programming. Compute something like a
 gamma function, a Bessel function, or a Zeta function or a polynomial
 or any other available function.
-Maybe also do something a more complicated and practically meaninglful
+Maybe also do something more practically meaninglful
 like showcase a real-world application based on the chosen function.
 
 Describe how you used templates to achieve numerical
