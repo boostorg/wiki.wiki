@@ -26,6 +26,15 @@ Our mathematical library is a very well-established
 project in the open-source community and is used by some
 very strong clients who, themselves, have huge user communities.
 
+Project goals:
+* Improve code coverage.
+* Obtain higher efficientcy where possible.
+* Find code dead-spots or hot spots and treat them properly in the sense of efficiency and reliability.
+* Optionally experiment with new fuzzing CI/CD runs and assess their benefits.
+
+This project has _high_ _result_ _visibilty_ since our coverage
+status is published on our front poage docs and updated in every single CI/CD run.
+
 This challenging project is all about efficiency, quality
 and continuous integration and deployment (CI/CD)
 Furthermore, this project will strengthen mathematical and algorithmic
