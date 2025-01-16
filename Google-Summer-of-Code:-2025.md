@@ -13,17 +13,20 @@ such as [https://github.com/BoostGSoC21](https://github.com/BoostGSoC21).
 ### PROJECT 1.
 
 This GSoC project will handle enhancing quality and visibility
-of [Boost.Math](http://www.boost.org/libs/math).
+of [Boost.Math](http://www.boost.org/libs/math)
+and/or [Boost.Multiprecision](http://www.boost.org/libs/multiprecision).
 
 [Boost.Math](http://www.boost.org/libs/math)
-is a large mathematical library that offers high-performance
+and the companion big-number collection
+[Boost.Multiprecision](http://www.boost.org/libs/multiprecision)
+are large mathematical libraries. They offer high-performance
 functions of pure and applied mathematics such as
 floating-point utilities, special functions,
 statistical functions, iterative equation-solving tools,
 integration routines and much more.
 
-Our mathematical library is a very well-established
-project in the open-source community and is used by some
+Our mathematical libraries are very well-established
+projects in the open-source community. They are used by some
 very strong clients who, themselves, have huge user communities.
 
 Project goals:
@@ -33,7 +36,8 @@ Project goals:
 * Optionally experiment with new fuzzing CI/CD runs and assess their benefits.
 
 This project has _high_ _result_ _visibilty_ since our coverage
-status is published on our front poage docs and updated in every single CI/CD run.
+statuses are published on our repo-front-page-docs and updated
+in every single CI/CD run.
 
 This challenging project is all about efficiency, quality
 and continuous integration and deployment (CI/CD)
