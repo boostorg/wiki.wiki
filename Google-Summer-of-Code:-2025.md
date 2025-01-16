@@ -12,7 +12,7 @@ such as [https://github.com/BoostGSoC21](https://github.com/BoostGSoC21).
 
 See also [Finding the Right Project](https://google.github.io/gsocguides/student/finding-the-right-project) in the Google Summer of Code Guides.
 
-## [Boost.Math](https://github.com/boostorg/math) and [Boost.Multiprecision](https://github.com/boostorg/multiprecision): New quality levels and client acceptance
+## [Boost.Math](https://github.com/boostorg/math) and [Boost.Multiprecision](https://github.com/boostorg/multiprecision): CI/CD quality and improved client acceptance
 
 Potential mentor: Christopher Kormanyos
 
