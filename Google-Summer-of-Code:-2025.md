@@ -40,7 +40,7 @@ Project goals:
 * Obtain higher efficiency where possible.
 * Find code dead-spots or hot spots and treat them properly in the sense of efficiency and reliability.
 * Optionally experiment with new fuzzing CI/CD runs and assess their benefits.
-* Reduce high-level compilation warnings.
+* Resolve warnings issued under high warning levels (i.e., `/W4` or `/Wall` in MSVC, `-Wall`, or `-Wextra` in GCC/Clang).
 
 This project has _high_ _result_ _visibilty_ since our coverage
 statuses are published on our repo-front-page-docs and updated
@@ -87,3 +87,4 @@ scalability to a variety of numerical types.
 - hands on experience with modern C++ template metaprogramming techniques
 - basic knowledge or interest in in high-performance mathematical computations
 - strong interest in CI/CD, high-quality software and mathematics
+- general knowledge of Git
