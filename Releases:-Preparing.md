@@ -32,13 +32,13 @@ Verify that the release notes are correct before proceeding with this step.
 ssh into server
 
     cd boost-tasks
-    ./release-from-artifactory 1.78.0
+    ./release-from-fastly 1.78.0
     cd var/data/repos/website
     git diff
 
 [_Note: As of today (8/2021) the only place a working set up of this exists is in '/home/mclow/boost-tasks3'. This needs to be fixed._]
 
-`release-from-artifactory` should have installed the documentation for the website and updated the repo.
+`release-from-fastly` should have installed the documentation for the website and updated the repo.
 Check git output, add new release notes if appropriate, commit and push - this will update the website.
 
 If necessary, manually edit `generated/state/release.txt` in website repo to add link to windows binary download, and run `site-tools/update-pages.php` to regenerate pages with link. Look for record starting with something like `(boost-1.66.0 beta1` or `(boost-1.66.0`, and to the end of the record:
@@ -53,7 +53,9 @@ TODO: Very minor bug, when releasing a library, a historical entry is left for t
 ## For beta/full release - set as released on website
 Don't do this for release candidates.
 
-Tag the release in git. Make sure the correct versions of the super project and submodules are checked out:
+Tag the release in git. 
+_[ Update August 2025: The tagging is now done by the `publish_release.py` script if you pass `--git-tag` ]_
+Make sure the correct versions of the super project and submodules are checked out:
 
     git submodule update --init --recursive --checkout
 
