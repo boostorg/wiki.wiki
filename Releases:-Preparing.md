@@ -25,6 +25,8 @@ Don't do this for release candidates.
 
 Tag the release in git. 
 _[ Update August 2025: The tagging is now done by the `publish_release.py` script if you pass `--git-tag` or `-g`]_
+
+
 Make sure the correct versions of the super project and submodules are checked out:
 
     git submodule update --init --recursive --checkout
