@@ -2,7 +2,7 @@
 
 On the ["Actions secrets and variables" page for the superproject](https://github.com/boostorg/boost/settings/variables/actions), create a new repository variable named "BLOCK_MASTER". Give it a value (either 'YES' or 'yes' is fine)
 
-## Build releases and upload to `archives.boost.io
+## Build releases and upload to `archives.boost.io`
 
 ssh to `admin-server.boost.cpp.al`.
 
