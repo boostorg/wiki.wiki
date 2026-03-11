@@ -36,11 +36,9 @@ Then do something like:
     git push origin boost-1.78.0
     git submodule foreach 'git push origin boost-1.78.0'
 
-After checking that the documentation is on the website, run `site-tools/set-release-status.php 1.78.0` [_Is this still necessary?_]
-
 ## Updating the windows binaries
 
-Tom Kent stages the windows binaries.  They need to be copied into place.  `publish_release.py` does this now_
+Tom Kent stages the windows binaries.  They need to be copied into place.  _[ Update August 2025: `publish_release.py` does this now ]_
 
     jfrog rt cp --flat=true main/staging/1.78.0/binaries/\* main/release/1.78.0/binaries/
 
