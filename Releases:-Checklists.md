@@ -2,7 +2,7 @@
 
 ## Enable the CI bot that merges changes into the super project.
 
-On the ["Actions secrets and variables" page for the superproject](https://github.com/boostorg/boost/settings/variables/actions), delete the repository variable named "BLOCK_MASTER".
+On the ["Actions secrets and variables" page for the superproject](https://github.com/boostorg/boost/settings/variables/actions), change the value to anything other than "YES" - I use "NO"
 
 ## Release cycle initialization
 
