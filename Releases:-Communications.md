@@ -138,13 +138,15 @@ To be posted to boost@lists.boost.org, boost-users@lists.boost.org, boost-announ
 > 
 > -- The Boost Release Team
 
-### [release] n.nn.n post-beta merges
+### [release] n.nn.n post-beta merges: master open for bug fixes
 
 To be posted to boost@lists.boost.org
 
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
-> \<https://github.com/boostorg/wiki/wiki/Releases%3A-Beta-Merge-Policy>
+> \<https://github.com/boostorg/wiki/wiki/Releases%3A-Beta-Merge-Policy>:
+>
+> Summary: Release open for bug fixes and documentation updates. Other changes by permission of a release manager.
 >
 > Boost Calendar with the release schedule: https://www.boost.org/calendar/
 >
