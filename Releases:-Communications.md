@@ -114,7 +114,7 @@ To be posted to boost@lists.boost.org
 
 ### [release] Boost n.nn.n Beta x
 
-To be posted to boost@lists.boost.org, boost-users@lists.boost.org
+To be posted to boost@lists.boost.org, boost-users@lists.boost.org, boost-announce@lists.boost.org
 
 > Boost n.nn.n beta x is now available at:
 > 
