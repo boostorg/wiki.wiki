@@ -14,11 +14,11 @@ To be posted to boost@lists.boost.org at the beginning of each release cycle whe
 > In other words, merging *does not* require permission from a release manager,
 > except for new libraries.
 > 
-> Boost Calendar with the release schedule: http://www.boost.org/development/index.html
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
 > 
-> Release schedule explanation: https://github.com/boostorg/wiki/wiki/Releases%3A-Schedule
+> Release process: https://www.boost.org/doc/contributor-guide/release-process.html
 > 
-> Release practices for developers: http://svn.boost.org/trac/boost/wiki/ImprovingPractices
+> Development practices for developers: https://www.boost.org/doc/contributor-guide/best-practices.html
 > 
 > -- The Boost Release Team
 
@@ -30,6 +30,8 @@ To be posted to boost@lists.boost.org one week before branches/release closes fo
 
 > One week from today master will closed for new libraries and breaking changes.
 > 
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
 > Thanks,
 > 
 > -- The Boost Release Team
@@ -42,10 +44,12 @@ To be posted to boost@lists.boost.org
 > changes, and will be closing for major changes in a week and
 > closed for the beta in two weeks.
 > 
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
 > Also, if you're ready, you can also add your libraries' changes to the
 > release notes at:
 > 
-> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
+> \<https://github.com/boostorg/website-v2-docs/blob/develop/release-notes/boost_n_nn_n.adoc>
 > 
 > Thanks,
 > 
@@ -58,9 +62,11 @@ To be posted to boost@lists.boost.org
 > The master branch is now closed for major changes and will be closed
 > for the beta in a week.
 > 
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
 > Also, you can also add your libraries' changes to the release notes at:
 > 
-> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
+> \<https://github.com/boostorg/website-v2-docs/blob/develop/release-notes/boost_n_nn_n.adoc>
 > 
 > Thanks,
 > 
@@ -73,32 +79,59 @@ To be posted to boost@lists.boost.org
 > The master branch is now closed for all changes except by permission
 > for the Beta release.
 > 
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
 > Also, remember to add your libraries' changes to the release notes at:
 > 
-> \<https://github.com/boostorg/website/blob/master/feed/history/boost_n_nn_n.qbk>
+> \<https://github.com/boostorg/website-v2-docs/blob/develop/release-notes/boost_n_nn_n.adoc>
 > 
 > Thanks,
 > 
 > -- The Boost Release Team
 
-### [release] Boost n.nn.n Beta n
+### [release] Boost n.nn.n Beta x Release Candidate y
 
-To be posted to boost@lists.boost.org, boost-users@lists.boost.org
+To be posted to boost@lists.boost.org
 
-> Boost release n.nn.n beta n is now available at:
+> Boost n.nn.n beta x Release Candidate y is now available at:
 > 
-> \<https://dl.bintray.com/boostorg/beta/n.nn.n.beta.n/source/>
+> \<https://archives.boost.io/beta/n.nn.n.betax/>
 > 
 > The SHA256 checksums are as follows:
 > 
-> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.7z
-> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.tar.bz2
-> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.tar.gz
-> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_rcx.zip
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx_rcy.7z
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx_rcy.tar.bz2
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx_rcy.tar.gz
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx_rcy.zip
 > 
-> For details of what's in the release, see
-> \<http://www.boost.org/users/history/version_n_nn_n.html>.
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
+> Please download the beta RC, give it a try, and report any problems you encounter.
 > 
+> Thanks,
+> 
+> -- The Boost Release Team
+
+### [release] Boost n.nn.n Beta x
+
+To be posted to boost@lists.boost.org, boost-users@lists.boost.org
+
+> Boost n.nn.n beta x is now available at:
+> 
+> \<https://archives.boost.io/beta/n.nn.n.betax/>
+> 
+> The SHA256 checksums are as follows:
+> 
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx.7z
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx.tar.bz2
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx.tar.gz
+> 0000000000000000000000000000000000000000000000000000000000000000 boost\_n\_nn\_n\_bx.zip
+> 
+> For details of what's in the release, see the changelog available at:
+> \<https://www.boost.org/releases/n_nn_n.betax/>.
+> 
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
 > Please download the beta, give it a try, and report any problems you encounter.
 > 
 > Thanks,
@@ -111,15 +144,21 @@ To be posted to boost@lists.boost.org
 
 > The master branch is is now open for post-beta merges, but only as described in the
 > Post-Beta Merge Policy. See
-> \<https://github.com/boostorg/boost/wiki/Releases%3A-Beta-Merge-Policy>
+> \<https://github.com/boostorg/wiki/wiki/Releases%3A-Beta-Merge-Policy>
+>
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
+> Thanks,
+> 
+> -- The Boost Release Team
 
-### [release] Boost n.nn.n Release Candidate N
+### [release] Boost n.nn.n Release Candidate x
 
 To be posted to boost@lists.boost.org
 
 > The release candidates for the n.nn.n release are now available at:
 > 
-> \<https://dl.bintray.com/boostorg/release/n.nn.n/source/>
+> \<https://archives.boost.io/release/n.nn.nbetax/>
 > 
 > The SHA256 checksums are as follows:
 > 
@@ -131,6 +170,12 @@ To be posted to boost@lists.boost.org
 > As always, the release managers would appreciate it if you download
 > the candidate of your choice and give building it a try. Please report
 > both success and failure, and anything else that is noteworthy.
+>
+> Boost Calendar with the release schedule: https://www.boost.org/calendar/
+>
+> Thanks,
+> 
+> -- The Boost Release Team
 
 ### [release] Boost n.nn.n
 
@@ -146,13 +191,13 @@ To be posted to boost@lists.boost.org, boost-users@lists.boost.org, boost-announ
 > existing libraries.
 > 
 > For details, including download links, see
-> \<http://www.boost.org/users/news/version_n.nn.n>
+> \<https://www.boost.org/releases/n.nn.n/>
 > 
 > You can also download directly from:
-> \<https://dl.bintray.com/boostorg/release/n.nn.n/>
+> \<https://archives.boost.io/release/n.nn.n/>
 > 
 > To install this release on your system, see
-> \<http://www.boost.org/doc/libs/release/more/getting_started/index.html>
+> \<https://www.boost.org/doc/user-guide/getting-started.html>
 > 
 > Thanks to everyone who participated in this release.
 > 
@@ -160,4 +205,4 @@ To be posted to boost@lists.boost.org, boost-users@lists.boost.org, boost-announ
 > 
 > -- The Boost Release Team
 > 
->   Vladimir Prus, Marshall Clow, Eric Niebler, Daniel James, Beman Dawes
+>   Marshall Clow, Glen Fernandes and Ion Gaztañaga
